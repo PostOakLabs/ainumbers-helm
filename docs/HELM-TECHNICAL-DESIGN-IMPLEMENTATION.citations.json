@@ -1,7 +1,7 @@
 {
   "_comment": "Anti-drift stamp for HELM-TECHNICAL-DESIGN-IMPLEMENTATION.md. Each entry is a file the doc cites, digested as of the last time a human re-read the doc's claims against that code. Enforced by scripts/check-techdoc-citations.mjs. Re-stamp with scripts/stamp-techdoc-citations.mjs, by hand, in the same pull request that re-verifies the prose. Never automatically.",
   "doc": "docs/HELM-TECHNICAL-DESIGN-IMPLEMENTATION.md",
-  "stampedAtSha": "7e0e04f596877175faf6b4a07b3c9e842df35776",
+  "stampedAtSha": "3c9e8314b9c75aa613cf538b29b9b0335bb359ba",
   "files": [
     {
       "path": "bin/helmd.mjs",
@@ -37,7 +37,7 @@
     },
     {
       "path": "hub/bundle.mjs",
-      "sha256": "cb52d8b20492e1b1d932ec40d83449adc3fb4348700564a8d18b735d476c8250"
+      "sha256": "e60ef76894b94545c904cef2717025f1382be6028e24462eda342731bb67bb48"
     },
     {
       "path": "hub/checkpoint.mjs",
