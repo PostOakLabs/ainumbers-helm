@@ -119,6 +119,34 @@ test("TAMPERED-BUNDLE: a checkpoint the manifest references but that never verif
   assert.ok(result.reasons.some((r) => r.startsWith("checkpoint_missing") || r.startsWith("checkpoint_envelope_invalid") || r === "manifest_predicate_mismatch"));
 });
 
+test("HELM-VERIFY-FIRST-BAD-1: verifyBundle names the first bad entry index and the failure class (all 7 classes, both verifiers: ui/lib/verify-bundle.test.mjs)", () => {
+  const mk = () => structuredClone(assembleBundle({
+    bundleId: "bundle-fb", runId: RUN_ID, workflowManifestDigest: WF_DIGEST, specs: fixtureSpecs(), keys,
+  }));
+  const del = mk();
+  del.objects.splice(1, 1);
+  const deleted = verifyBundle(del, publicKeys);
+  assert.equal(deleted.ok, false);
+  assert.equal(deleted.first_bad_index, 1);
+  assert.equal(deleted.failure, "deleted");
+  assert.ok(deleted.reasons[0].startsWith("entry_object_missing:"), "existing reason string kept");
+
+  const ins = mk();
+  ins.objects.push({ ...ins.objects[0], digest: "sha256:" + "9".repeat(64) });
+  const inserted = verifyBundle(ins, publicKeys);
+  assert.equal(inserted.first_bad_index, 2);
+  assert.equal(inserted.failure, "inserted");
+
+  const bad = mk();
+  const sig = bad.objects[0].envelope.signatures[0].sig;
+  bad.objects[0].envelope.signatures[0].sig = sig.slice(0, -6) + (sig[sig.length - 6] === "A" ? "B" : "A") + sig.slice(-5);
+  const badSig = verifyBundle(bad, publicKeys);
+  assert.equal(badSig.first_bad_index, 0);
+  assert.equal(badSig.failure, "bad_signature");
+
+  assert.deepEqual(verifyBundle(mk(), publicKeys), { valid: true, reasons: [] });
+});
+
 test("assembleBundle: presenter (HELM-P4-J2) rides along as an unsigned sibling field, invisible to verifyBundle()", () => {
   const bundle = assembleBundle({
     bundleId: "bundle-7", runId: RUN_ID, workflowManifestDigest: WF_DIGEST, specs: fixtureSpecs(), keys,
