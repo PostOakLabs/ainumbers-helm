@@ -13,7 +13,7 @@ import { assertIJson } from "./vendored/ocg/kernels/_hash.mjs";
 import { recordCanonV1 } from "./record-canon-v1.mjs"; // helm record canonicalization v1 (frozen) — HELM-CANON-SPLIT-1
 import { buildStatement, emitEnvelope, verifyEnvelope, helmPredicateType } from "./envelope.mjs";
 import { validate } from "../scripts/lib/schema-validator.mjs";
-import { verifyBundle as verifyBundleOffline, verifyAnchorBinding, EVIDENCE_ENVELOPE_RECEIPT_KIND } from "../ui/lib/verify-bundle.mjs";
+import { verifyBundle as verifyBundleOffline, verifyAnchorBinding, firstBad, EVIDENCE_ENVELOPE_RECEIPT_KIND } from "../ui/lib/verify-bundle.mjs";
 import { envelopeDigest as envelopeDigestOffline } from "../ui/lib/verify-envelope.mjs";
 import { buildStandaloneVerifierHtml } from "../ui/lib/standalone-verifier.mjs";
 import { buildAuditorHtml } from "../ui/lib/auditor-pdf.mjs";
@@ -168,47 +168,81 @@ export function assembleBundle({ bundleId, runId, workflowManifestDigest, specs,
 // and the whole bundle passes the redaction backstop. Returns
 // { valid, reasons[] } — never throws on a bad bundle (that's what a
 // TAMPERED-BUNDLE fixture asserts against).
+//
+// HELM-VERIFY-FIRST-BAD-1: a failing bundle also carries { ok:false,
+// first_bad_index, failure } — see firstBad() in ui/lib/verify-bundle.mjs
+// (shared, so this verifier and the browser one agree on every fixture). A
+// valid bundle still returns exactly { valid:true, reasons:[] }.
 export function verifyBundle(bundle, publicKeys) {
   const reasons = [];
+  const events = [];
+  const flag = (failure, index, rank, reason) => {
+    reasons.push(reason);
+    events.push({ failure, index, rank });
+  };
+  const done = () => ({ valid: reasons.length === 0, reasons, ...firstBad(events) });
+  const tryVerify = (envelope) => {
+    try { return verifyEnvelope(envelope, publicKeys); } catch { return { valid: false }; }
+  };
 
-  const manifestResult = verifyEnvelope(bundle.manifest.envelope, publicKeys);
+  const manifestResult = tryVerify(bundle.manifest.envelope);
   if (!manifestResult.valid) {
-    reasons.push("manifest_envelope_invalid");
-    return { valid: false, reasons };
+    flag("bad_signature", null, 0, "manifest_envelope_invalid");
+    return done();
   }
   const predicate = manifestResult.statement.predicate;
   const schemaErrs = validate(MANIFEST_SCHEMA, predicate);
-  if (schemaErrs.length) reasons.push(`manifest_schema_invalid: ${schemaErrs.join("; ")}`);
+  if (schemaErrs.length) flag("malformed", null, 0, `manifest_schema_invalid: ${schemaErrs.join("; ")}`);
   if (jcsDigestHex(predicate) !== jcsDigestHex(bundle.manifest.predicate)) {
-    reasons.push("manifest_predicate_mismatch");
+    let at = null;
+    const signedEntries = predicate.entries ?? [];
+    const copyEntries = bundle.manifest.predicate?.entries ?? [];
+    for (let i = 0; i < Math.max(signedEntries.length, copyEntries.length); i++) {
+      if (jcsDigestHex(signedEntries[i] ?? null) !== jcsDigestHex(copyEntries[i] ?? null)) { at = i; break; }
+    }
+    flag("chain_break", at, at ?? 0, "manifest_predicate_mismatch");
   }
 
   const objectsByDigest = new Map(bundle.objects.map((o) => [o.digest, o]));
-  for (const entry of predicate.entries) {
+  for (const [idx, entry] of predicate.entries.entries()) {
     const obj = objectsByDigest.get(entry.digest);
-    if (!obj) { reasons.push(`entry_object_missing:${entry.digest}`); continue; }
-    if (obj.kind !== entry.kind) { reasons.push(`entry_kind_mismatch:${entry.digest}`); continue; }
-    if (obj.trust_label !== entry.trust_label) { reasons.push(`entry_trust_label_mismatch:${entry.digest}`); continue; }
-    const objResult = verifyEnvelope(obj.envelope, publicKeys);
-    if (!objResult.valid) { reasons.push(`entry_envelope_invalid:${entry.digest}`); continue; }
-    if (envelopeDigest(obj.envelope) !== entry.digest) { reasons.push(`entry_digest_mismatch:${entry.digest}`); continue; }
+    if (!obj) { flag("deleted", idx, idx, `entry_object_missing:${entry.digest}`); continue; }
+    if (obj.kind !== entry.kind) { flag("edited", idx, idx, `entry_kind_mismatch:${entry.digest}`); continue; }
+    if (obj.trust_label !== entry.trust_label) { flag("edited", idx, idx, `entry_trust_label_mismatch:${entry.digest}`); continue; }
+    const objResult = tryVerify(obj.envelope);
+    if (!objResult.valid) {
+      let cls;
+      try {
+        cls = envelopeDigest(obj.envelope) !== entry.digest ? "edited" : "bad_signature";
+      } catch {
+        cls = "malformed";
+      }
+      flag(cls, idx, idx, `entry_envelope_invalid:${entry.digest}`);
+      continue;
+    }
+    if (envelopeDigest(obj.envelope) !== entry.digest) { flag("edited", idx, idx, `entry_digest_mismatch:${entry.digest}`); continue; }
     try {
       assertRedacted(objResult.statement.predicate);
     } catch {
-      reasons.push(`entry_redaction_violated:${entry.digest}`);
+      flag("malformed", idx, idx, `entry_redaction_violated:${entry.digest}`);
     }
   }
 
-  const checkpointDigests = new Set((bundle.checkpoints ?? []).map((cp) => envelopeDigest(cp.envelope)));
-  for (const ref of predicate.checkpoints_ref) {
-    if (!checkpointDigests.has(ref)) { reasons.push(`checkpoint_missing:${ref}`); continue; }
-  }
-  for (const cp of bundle.checkpoints ?? []) {
-    const cpResult = verifyEnvelope(cp.envelope, publicKeys);
-    if (!cpResult.valid) reasons.push(`checkpoint_envelope_invalid:${envelopeDigest(cp.envelope)}`);
+  const entryDigests = new Set(predicate.entries.map((e) => e.digest));
+  for (const [j, o] of bundle.objects.entries()) {
+    if (!entryDigests.has(o.digest)) flag("inserted", j, 1e6 + j, `object_not_in_manifest:${o.digest}`);
   }
 
-  return { valid: reasons.length === 0, reasons };
+  const checkpointDigests = new Set((bundle.checkpoints ?? []).map((cp) => envelopeDigest(cp.envelope)));
+  for (const [k, ref] of predicate.checkpoints_ref.entries()) {
+    if (!checkpointDigests.has(ref)) flag("truncated", k, 2e6 + k, `checkpoint_missing:${ref}`);
+  }
+  for (const [k, cp] of (bundle.checkpoints ?? []).entries()) {
+    const cpResult = tryVerify(cp.envelope);
+    if (!cpResult.valid) flag("bad_signature", k, 3e6 + k, `checkpoint_envelope_invalid:${envelopeDigest(cp.envelope)}`);
+  }
+
+  return done();
 }
 
 // Node KeyObject/Uint8Array keypair (loadOrCreateKeys() shape) -> the base64

@@ -135,3 +135,90 @@ test("verifyBundle's additive maxDepth option rejects a pathologically nested en
   assert.equal(overCapped.valid, false);
   assert.ok(overCapped.reasons.some((r) => r.startsWith("entry_redaction_violated")));
 });
+
+// HELM-VERIFY-FIRST-BAD-1: one fixture per failure class, each run through BOTH
+// the browser verifier (this module) and hub/bundle.mjs; the two must agree on
+// valid, first_bad_index and failure. first_bad_index is a 0-based entry index.
+import { createHash } from "node:crypto";
+import { generateKeys, publicKeysOf } from "../../hub/keys.mjs";
+import { assembleBundle, verifyBundle as hubVerifyBundle, browserPublicKeys } from "../../hub/bundle.mjs";
+import { buildStatement, emitEnvelope, helmPredicateType } from "../../hub/envelope.mjs";
+import { cgCanon, assertIJson } from "../../hub/vendored/ocg/kernels/_hash.mjs";
+
+function hubJcsDigestHex(obj) {
+  assertIJson(obj);
+  return createHash("sha256").update(JSON.stringify(cgCanon(obj))).digest("hex");
+}
+
+const FB_KEYS = generateKeys();
+const FB_WF = "sha256:" + "c".repeat(64);
+const fbSpecs = () => [0, 1, 2].map((i) => ({
+  kind: "step_result",
+  subject: [{ name: "execution_hash", digest: { sha256: String(i).repeat(64) } }],
+  predicate: { run_id: "fb-run", step_id: `nodes:n${i}`, output_digest: "sha256:" + String(i).repeat(64) },
+}));
+function fbCheckpoint() {
+  const streams = [{ stream_id: "s1", journal_seq: 1, rh: "deadbeef".repeat(4) }];
+  const root = hubJcsDigestHex(streams);
+  const statement = buildStatement({
+    subject: [{ name: "journal_root", digest: { sha256: root } }],
+    predicateType: helmPredicateType("checkpoint"),
+    predicate: { checkpoint_seq: 1, streams, journal_root_digest: root, anchors: [] },
+  });
+  return { checkpointSeq: 1, journalRootDigest: root, envelope: emitEnvelope(statement, FB_KEYS) };
+}
+const fbBundle = (extra = {}) => assembleBundle({ bundleId: "fb", runId: "fb-run", workflowManifestDigest: FB_WF, specs: fbSpecs(), keys: FB_KEYS, ...extra });
+const flipSig = (s) => s.slice(0, -6) + (s[s.length - 6] === "A" ? "B" : "A") + s.slice(-5);
+
+const FB_CLASSES = {
+  edited(b) {
+    const st = JSON.parse(Buffer.from(b.objects[1].envelope.payload, "base64").toString());
+    st.predicate = { forged: 1 };
+    b.objects[1].envelope.payload = Buffer.from(JSON.stringify(st)).toString("base64");
+    return [b, 1];
+  },
+  deleted(b) { b.objects.splice(1, 1); return [b, 1]; },
+  inserted(b) {
+    b.objects.push({ ...structuredClone(b.objects[0]), digest: "sha256:" + "9".repeat(64) });
+    return [b, 3];
+  },
+  chain_break(b) { b.manifest.predicate.entries[2].trust_label = "human_attested"; return [b, 2]; },
+  bad_signature(b) {
+    b.objects[2].envelope.signatures[0].sig = flipSig(b.objects[2].envelope.signatures[0].sig);
+    return [b, 2];
+  },
+  malformed(b) { b.objects[1].envelope.payload = "!!not-base64-json"; return [b, 1]; },
+  truncated(b) { b.checkpoints = []; return [b, 0]; },
+};
+
+for (const [failure, mutate] of Object.entries(FB_CLASSES)) {
+  test(`first-bad: ${failure} — both verifiers report first_bad_index and failure="${failure}"`, async () => {
+    const base = failure === "truncated" ? fbBundle({ checkpoints: [fbCheckpoint()] }) : fbBundle();
+    const [bundle, index] = mutate(structuredClone(base));
+    const hub = hubVerifyBundle(bundle, publicKeysOf(FB_KEYS));
+    const ui = await verifyBundle(bundle, browserPublicKeys(FB_KEYS));
+    for (const [who, r] of [["hub", hub], ["ui", ui]]) {
+      assert.equal(r.valid, false, who);
+      assert.equal(r.ok, false, who);
+      assert.equal(r.first_bad_index, index, `${who} first_bad_index`);
+      assert.equal(r.failure, failure, `${who} failure`);
+      assert.ok(r.reasons.length > 0, `${who} keeps its reason strings`);
+    }
+    assert.deepEqual(hub.reasons.slice().sort(), ui.reasons.slice().sort(), "reason strings agree");
+  });
+}
+
+test("first-bad: lowest entry index wins when several entries are bad, and a golden bundle gains no extra keys", async () => {
+  const bundle = fbBundle();
+  const clean = hubVerifyBundle(bundle, publicKeysOf(FB_KEYS));
+  assert.deepEqual(clean, { valid: true, reasons: [] });
+  const broken = structuredClone(bundle);
+  broken.objects.splice(2, 1);
+  broken.objects[0].envelope.signatures[0].sig = flipSig(broken.objects[0].envelope.signatures[0].sig);
+  const hub = hubVerifyBundle(broken, publicKeysOf(FB_KEYS));
+  const ui = await verifyBundle(broken, browserPublicKeys(FB_KEYS));
+  assert.equal(hub.first_bad_index, 0);
+  assert.equal(hub.failure, "bad_signature");
+  assert.equal(ui.first_bad_index, 0);
+  assert.equal(ui.failure, "bad_signature");
+});
