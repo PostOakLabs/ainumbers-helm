@@ -150,39 +150,74 @@ export async function verifyAnchorFull(anchor, expectedHashHex) {
 export async function verifyBundle(bundle, publicKeys, opts = {}) {
   const { maxDepth = Infinity } = opts;
   const reasons = [];
+  const events = []; // HELM-VERIFY-FIRST-BAD-1: { failure, index, rank } per failing check
+  const flag = (failure, index, rank, reason) => {
+    reasons.push(reason);
+    events.push({ failure, index, rank });
+  };
   const detail = { manifest: null, entries: [], checkpoints: [] };
+  const done = () => ({ valid: reasons.length === 0, reasons, ...firstBad(events), detail });
 
-  const manifestResult = await verifyEnvelope(bundle.manifest.envelope, publicKeys);
+  let manifestResult;
+  try {
+    manifestResult = await verifyEnvelope(bundle.manifest.envelope, publicKeys);
+  } catch {
+    manifestResult = { valid: false };
+  }
   detail.manifest = { ed25519: manifestResult.ed25519, mldsa44: manifestResult.mldsa44 };
   if (!manifestResult.valid) {
-    reasons.push("manifest_envelope_invalid");
-    return { valid: false, reasons, detail };
+    flag("bad_signature", null, 0, "manifest_envelope_invalid");
+    return done();
   }
   const predicate = manifestResult.statement.predicate;
   const schemaErrs = validate(EVIDENCE_BUNDLE_MANIFEST_SCHEMA, predicate);
-  if (schemaErrs.length) reasons.push(`manifest_schema_invalid: ${schemaErrs.join("; ")}`);
+  if (schemaErrs.length) flag("malformed", null, 0, `manifest_schema_invalid: ${schemaErrs.join("; ")}`);
   if ((await jcsDigestHex(predicate)) !== (await jcsDigestHex(bundle.manifest.predicate))) {
-    reasons.push("manifest_predicate_mismatch");
+    // first entry whose unsigned copy differs from the signed one (null if the edit is elsewhere)
+    let at = null;
+    const signedEntries = predicate.entries ?? [];
+    const copyEntries = bundle.manifest.predicate?.entries ?? [];
+    for (let i = 0; i < Math.max(signedEntries.length, copyEntries.length); i++) {
+      if ((await jcsDigestHex(signedEntries[i] ?? null)) !== (await jcsDigestHex(copyEntries[i] ?? null))) { at = i; break; }
+    }
+    flag("chain_break", at, at ?? 0,"manifest_predicate_mismatch");
   }
 
   const objectsByDigest = new Map(bundle.objects.map((o) => [o.digest, o]));
-  for (const entry of predicate.entries) {
+  for (const [idx, entry] of predicate.entries.entries()) {
     const obj = objectsByDigest.get(entry.digest);
     const row = { digest: entry.digest, kind: entry.kind, trust_label: entry.trust_label, valid: false };
     if (!obj) {
-      reasons.push(`entry_object_missing:${entry.digest}`);
+      flag("deleted", idx, idx, `entry_object_missing:${entry.digest}`);
       detail.entries.push(row);
       continue;
     }
-    if (obj.kind !== entry.kind) { reasons.push(`entry_kind_mismatch:${entry.digest}`); detail.entries.push(row); continue; }
-    if (obj.trust_label !== entry.trust_label) { reasons.push(`entry_trust_label_mismatch:${entry.digest}`); detail.entries.push(row); continue; }
-    const objResult = await verifyEnvelope(obj.envelope, publicKeys);
-    if (!objResult.valid) { reasons.push(`entry_envelope_invalid:${entry.digest}`); detail.entries.push(row); continue; }
-    if ((await envelopeDigest(obj.envelope)) !== entry.digest) { reasons.push(`entry_digest_mismatch:${entry.digest}`); detail.entries.push(row); continue; }
+    if (obj.kind !== entry.kind) { flag("edited", idx, idx, `entry_kind_mismatch:${entry.digest}`); detail.entries.push(row); continue; }
+    if (obj.trust_label !== entry.trust_label) { flag("edited", idx, idx, `entry_trust_label_mismatch:${entry.digest}`); detail.entries.push(row); continue; }
+    let objResult;
+    try {
+      objResult = await verifyEnvelope(obj.envelope, publicKeys);
+    } catch {
+      objResult = { valid: false };
+    }
+    if (!objResult.valid) {
+      // payload no longer hashes to the manifest digest = edited; hashes fine but
+      // the signature fails = bad_signature; payload cannot be decoded = malformed
+      let cls;
+      try {
+        cls = (await envelopeDigest(obj.envelope)) !== entry.digest ? "edited" : "bad_signature";
+      } catch {
+        cls = "malformed";
+      }
+      flag(cls, idx, idx, `entry_envelope_invalid:${entry.digest}`);
+      detail.entries.push(row);
+      continue;
+    }
+    if ((await envelopeDigest(obj.envelope)) !== entry.digest) { flag("edited", idx, idx, `entry_digest_mismatch:${entry.digest}`); detail.entries.push(row); continue; }
     try {
       assertRedacted(objResult.statement.predicate, "$", 0, maxDepth);
     } catch {
-      reasons.push(`entry_redaction_violated:${entry.digest}`);
+      flag("malformed", idx, idx, `entry_redaction_violated:${entry.digest}`);
       detail.entries.push(row);
       continue;
     }
@@ -196,25 +231,49 @@ export async function verifyBundle(bundle, publicKeys, opts = {}) {
       row.evidence_envelope = receiptResult;
       if (!receiptResult.valid) {
         row.valid = false;
-        reasons.push(`entry_evidence_envelope_invalid:${entry.digest}`);
+        flag("malformed", idx, idx, `entry_evidence_envelope_invalid:${entry.digest}`);
       }
     }
     detail.entries.push(row);
   }
 
+  // An object the signed manifest never listed was inserted after signing.
+  const entryDigests = new Set(predicate.entries.map((e) => e.digest));
+  for (const [j, o] of bundle.objects.entries()) {
+    if (!entryDigests.has(o.digest)) flag("inserted", j, 1e6 + j, `object_not_in_manifest:${o.digest}`);
+  }
+
   const checkpointDigests = new Set();
-  for (const cp of bundle.checkpoints ?? []) {
+  for (const [k, cp] of (bundle.checkpoints ?? []).entries()) {
     const digest = await envelopeDigest(cp.envelope);
     checkpointDigests.add(digest);
     const cpResult = await verifyCheckpointOffline(cp, publicKeys);
     detail.checkpoints.push({ digest, checkpointSeq: cp.checkpointSeq, ...cpResult });
-    if (!cpResult.valid) reasons.push(`checkpoint_envelope_invalid:${digest}`);
+    if (!cpResult.valid) {
+      const cls = cpResult.reason === "envelope" ? "bad_signature" : "malformed";
+      flag(cls, k, 3e6 + k, `checkpoint_envelope_invalid:${digest}`);
+    }
   }
-  for (const ref of predicate.checkpoints_ref ?? []) {
-    if (!checkpointDigests.has(ref)) reasons.push(`checkpoint_missing:${ref}`);
+  for (const [k, ref] of (predicate.checkpoints_ref ?? []).entries()) {
+    if (!checkpointDigests.has(ref)) flag("truncated", k, 2e6 + k, `checkpoint_missing:${ref}`);
   }
 
-  return { valid: reasons.length === 0, reasons, detail };
+  return done();
+}
+
+// HELM-VERIFY-FIRST-BAD-1: collapse the failing checks into the ONE position a
+// reader should look at first. `first_bad_index` is a 0-based index (never a file
+// line) into the array that failed: manifest entries[] for edited/deleted/
+// chain_break/bad_signature/malformed entries, bundle.objects[] for inserted,
+// checkpoints_ref[] for truncated, checkpoints[] for a bad checkpoint. null when
+// the failure has no position (manifest signature or schema). Lowest rank wins,
+// so hub/bundle.mjs and this verifier agree whatever order they ran checks in.
+// A valid bundle gets no extra keys (existing deepEqual callers stay green).
+export function firstBad(events) {
+  if (events.length === 0) return {};
+  const indexed = events.filter((e) => e.index !== null);
+  const pick = indexed.length ? indexed.reduce((a, b) => (b.rank < a.rank ? b : a)) : events[0];
+  return { ok: false, first_bad_index: pick.index, failure: pick.failure };
 }
 
 export { assertRedacted, statementOf };
