@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-699-x402-permit2-evidence-recomputer",
-        "kernel_digest": "sha256:0c36a136f75d75a9dbc83a6d6230e082a4d33eb3fb43c2c52de58b9dcc2b39f9"
+        "kernel_digest": "sha256:c2895e7c77861730a6f1f61a60112007f1900a756740e836b72b33afafcca12a"
       },
       {
         "node_id": "n2",
@@ -30,7 +30,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:8432f9143836f8fc4a4a01d1194d399828ccfd4f2b6eb63ac15ca2d464a9607f",
+  "workflow_manifest_digest": "sha256:a3b433d0c666aeaa4dd2dfc8a09d0e82fe706d51d30f9cea2510c3996c27fced",
   "declared_inputs": [],
   "steps_meta": [
     {
