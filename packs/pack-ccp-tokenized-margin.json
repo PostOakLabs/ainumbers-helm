@@ -1,0 +1,49 @@
+{
+  "workflow_id": "pack-ccp-tokenized-margin",
+  "name": "CCP Tokenized-Margin Acceptance Evidence",
+  "outcome": "Three-step composed evidence chain for a clearing member posting tokenized collateral as margin to a central counterparty. Step 1 applies the caller's versioned acceptable-collateral haircut table, for example a CCP's published schedule, to the tokenized items and returns the haircut-adjusted collateral total and net exposure. Step 2 builds the conditional-relief collateral receipt: a per-condition PASS/FAIL/UNDECIDABLE verdict against the caller's own versioned condition set, such as the CFTC tokenized-collateral guidance, a CFTC no-action letter or the SEC staff no-action letter to DTC, plus a version-staleness check, the applicable capital charge and the revocation-exposure figure. Step 3 compares two central counterparties' published quantitative disclosures. Every input is caller-asserted: the chain shows the declared conditions were checked against the declared facts, not that the facts are true.",
+  "spec_version": "ocg-control-plane@1",
+  "manifest": {
+    "manifest_version": "1",
+    "workflow_id": "pack-ccp-tokenized-margin",
+    "trigger": {
+      "type": "manual"
+    },
+    "nodes": [
+      {
+        "node_id": "n1",
+        "kernel_id": "art-444-collateral-haircut-engine",
+        "kernel_digest": "sha256:1d708d8172b54b003ff2da60df4711a8999f6e0d8f327a28ef3538e1eae84cb7"
+      },
+      {
+        "node_id": "n2",
+        "kernel_id": "art-514-conditional-relief-collateral-receipt",
+        "kernel_digest": "sha256:b4e574eae79a1ae5d3d37e79cb155af73e2d4d9a14b9e346737a1b9c144daefa"
+      },
+      {
+        "node_id": "n3",
+        "kernel_id": "art-528-cross-ccp-pqd-comparator",
+        "kernel_digest": "sha256:fd251101f928b941bade8919f9fc8215154f87e82c9ec9e6953ea483c95b82f1"
+      }
+    ],
+    "connectors": [],
+    "gates": [],
+    "actions": []
+  },
+  "workflow_manifest_digest": "sha256:cdbda11ff7d01758e579b2d6b84a9d95f3bfc2ab4885fb6cf7c5853a18c528b1",
+  "declared_inputs": [],
+  "steps_meta": [
+    {
+      "node_id": "n1",
+      "data_classification": "compute"
+    },
+    {
+      "node_id": "n2",
+      "data_classification": "compute"
+    },
+    {
+      "node_id": "n3",
+      "data_classification": "compute"
+    }
+  ]
+}
