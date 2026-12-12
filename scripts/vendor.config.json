@@ -1,7 +1,7 @@
 {
   "sourceRepo": "https://github.com/PostOakLabs/ainumbers.git",
   "license": "MIT License, Copyright (c) 2026 PostOakLabs (same license/holder as this repo; see this repo's own LICENSE for full terms; no third-party code in this vendored subtree)",
-  "pinnedSha": "7ec8216181bf63b73dd3c06558b0d72d0249eb12",
+  "pinnedSha": "f748b8191efc3185cfc95d3ea8c9d4f9f0dcb058",
   "paths": [
     "chaingraph/kernels",
     "chaingraph/standard/SPEC.md",
