@@ -30,6 +30,7 @@ const { buildCheckpoint, verifyCheckpoint } = await import("./checkpoint.mjs");
 const { verifyAnchorBinding } = await import("../ui/lib/verify-bundle.mjs");
 const { validate } = await import("../scripts/lib/schema-validator.mjs");
 const { liveTest } = await import("../test-support/live.mjs");
+const { anchorWithFallback } = await import("../test-support/live-tsa.mjs");
 const { verifyRfc3161, FREETSA_ROOT_PEM, extractMessageImprintHex } = await import("./vendored/ocg/kernels/_rfc3161.mjs");
 const { derSeq, derInt, derEnc } = await import("./vendored/ocg/kernels/_anchor-testutil.mjs");
 const { loadAnchorQueue } = await import("./anchor-queue.mjs");
@@ -40,9 +41,12 @@ function digestOf(text) {
   return createHash("sha256").update(text).digest("hex");
 }
 
-liveTest("anchor round-trip: rfc3161 relay returns a verifiable-shaped TimeStampResp", { timeout: 40_000 }, async () => {
+// Tries freetsa, digicert, sectigo in order (test-support/live-tsa.mjs): an
+// upstream failure prints SKIP-UPSTREAM and moves on, our own failures fail
+// at once, all three down fails.
+liveTest("anchor round-trip: rfc3161 relay returns a verifiable-shaped TimeStampResp", { timeout: 120_000 }, async (t) => {
   const hash = digestOf(`helm-h3-rfc3161-fixture-${Date.now()}`);
-  const anchor = await anchorRfc3161(hash, { ca: "freetsa" });
+  const anchor = await anchorWithFallback(t, hash);
   assert.equal(anchor.type, "rfc3161");
   assert.equal(anchor.anchored_hash, `sha256:${hash}`);
   assert.ok(RELAY_CA_LIST.includes(anchor.ca));

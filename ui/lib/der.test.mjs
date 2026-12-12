@@ -4,13 +4,15 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { anchorRfc3161 } from "../../hub/anchor-client.mjs";
+import { anchorWithFallback } from "../../test-support/live-tsa.mjs";
 import { parseRfc3161MessageImprint } from "../vendored/der.mjs";
 import { liveTest } from "../../test-support/live.mjs";
 
-liveTest("parseRfc3161MessageImprint binds a live FreeTSA token to the digest it was requested for", { timeout: 40_000 }, async () => {
+// The token comes from the first relay CA that answers (freetsa, digicert,
+// sectigo; SKIP-UPSTREAM diagnostic for each upstream failure).
+liveTest("parseRfc3161MessageImprint binds a live relay token to the digest it was requested for", { timeout: 120_000 }, async (t) => {
   const hash = createHash("sha256").update(`helm-u3-der-fixture-${Date.now()}`).digest("hex");
-  const anchor = await anchorRfc3161(hash, { ca: "freetsa" });
+  const anchor = await anchorWithFallback(t, hash);
   const { hashedMessageHex, genTime, policyOid } = parseRfc3161MessageImprint(anchor.der);
   assert.equal(hashedMessageHex, hash);
   assert.match(genTime, /^\d{14}Z$/);
