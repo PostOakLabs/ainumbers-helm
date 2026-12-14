@@ -18,19 +18,19 @@
       {
         "node_id": "n2",
         "kernel_id": "art-225-va-funding-fee-residual",
-        "kernel_digest": "sha256:0a2c6c768159e004a4be516f27462520d1e1459d4323169d1530a336a0172053"
+        "kernel_digest": "sha256:52839265deb24dc2be97cf5989b855943fd76cb4f12f9b388b697b74f4ea2007"
       },
       {
         "node_id": "n3",
         "kernel_id": "art-224-fha-mip-eligibility",
-        "kernel_digest": "sha256:0188afefdc40d10dd5d1058b02fdf32126f50994c6cdfc0389f7e1cf93cfe295"
+        "kernel_digest": "sha256:8257ae604d436206da388e25f36c23b402f261513261e8b6aff18251e40d6006"
       }
     ],
     "connectors": [],
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:6f12d798a56763dbe5f33993716021114a0031fdf75edabcd420b0edd4723409",
+  "workflow_manifest_digest": "sha256:00364d568d34b83e627ba8bfd2002010fc02dd1f1f5811511c3bdfdbbf3c2556",
   "declared_inputs": [],
   "steps_meta": [
     {

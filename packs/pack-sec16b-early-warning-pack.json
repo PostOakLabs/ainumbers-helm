@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-573-section16b-short-swing-profit-recompute",
-        "kernel_digest": "sha256:ea37874e6b84c67d4d36a81673d0124380615956df289786362627e98fb08f8a"
+        "kernel_digest": "sha256:2b8a2b67617255cc908516ef65813af26b45985e60d59fe8f8eb6cd9e0a820da"
       },
       {
         "node_id": "n2",
@@ -25,7 +25,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:2f593f9b24bf3abdc97938d154158ed50c8ac209c9018a7c5550434ddf8ecae9",
+  "workflow_manifest_digest": "sha256:1e8ff5d4d6d221313d744c2fc676e5206959f454163e1d04be6334e9ea086437",
   "declared_inputs": [],
   "steps_meta": [
     {

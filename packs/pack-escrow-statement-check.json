@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "732-borrower-escrow-auditor",
-        "kernel_digest": "sha256:b9e2ac19f3a7bba67b8bef47d7c1ef77a631ed51cb3d865f9859117e790164cd"
+        "kernel_digest": "sha256:d7aa86f41b8825ea65b966b0859af245c71de3a24449bafcad20e6102ff8bedf"
       },
       {
         "node_id": "n2",
@@ -25,7 +25,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:3a3e42dcd8a3eb7ec46dbf171134f5c5a31f2674150c83011a947b7876d06e52",
+  "workflow_manifest_digest": "sha256:78d8d1f859121bd7e9cc7c0816cfd764096be73b92a008a6ebb1ecb6f7b02537",
   "declared_inputs": [],
   "steps_meta": [
     {

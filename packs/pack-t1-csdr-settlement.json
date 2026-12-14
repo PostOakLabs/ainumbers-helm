@@ -35,7 +35,7 @@
       {
         "node_id": "n5",
         "kernel_id": "art-78-csdr-penalty-calculator",
-        "kernel_digest": "sha256:696b46349d69a4f615727264f5a7a59492a6dfc1eb9b73e631af142a6d436a80"
+        "kernel_digest": "sha256:5e89957af45f716814a542481ffd3fc1b0b8a9cecc4342fd6c902b48118f9348"
       },
       {
         "node_id": "n6",
@@ -70,7 +70,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:e3b70090b992f14d5248510dbfe36e4b6b13e23e2bb999877c296526fc311dda",
+  "workflow_manifest_digest": "sha256:1c3a11fe17c17eb814a4100e1dfd3b0aeee0702699e3452ce8689545711056f4",
   "declared_inputs": [
     {
       "from": "art-77-t1-settlement-readiness-diagnostic",
