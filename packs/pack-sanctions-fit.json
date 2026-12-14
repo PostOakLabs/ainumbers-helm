@@ -13,14 +13,14 @@
       {
         "node_id": "n1",
         "kernel_id": "art-90-sanctions-screening-fit-diagnostic",
-        "kernel_digest": "sha256:38748fbbd98786a5c965a54c809622a7dd0d1f193507e321aa3ad9fa9f06c178"
+        "kernel_digest": "sha256:4ff0f992048c920bdf0f1a263b97280f499548429f760fffcee84c9f95f5b58a"
       }
     ],
     "connectors": [],
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:0ca7a5e398750d753b3f5a4725aa4a6a41802108683c572a6b81b944fbef181a",
+  "workflow_manifest_digest": "sha256:48545d0aefd6903a8381bf610e8c811afe36abab4703d382a2af8b74a0fa425a",
   "declared_inputs": [],
   "steps_meta": [
     {

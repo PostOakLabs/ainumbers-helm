@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-467-dora-incident-classifier",
-        "kernel_digest": "sha256:2f4fe65161e59aee68e9609258e251c1a571a671f2167a00a2d0dc1c514ac4a7"
+        "kernel_digest": "sha256:21b86de2652fef9679bd836389347b59d3a8d622d7bc5f513c87d3be82b6335f"
       },
       {
         "node_id": "n2",
@@ -23,7 +23,7 @@
       {
         "node_id": "n3",
         "kernel_id": "art-428-cyber-incident-clock",
-        "kernel_digest": "sha256:6bbd5af5d5a8f8a001a6b5e62fde257a5a22943d218e038ce6c4ae78bb142c8e"
+        "kernel_digest": "sha256:6f5bc263adbee20aed06ee695f06ca5b2cd0590c13964315d6c5c68803d210e9"
       },
       {
         "node_id": "n4",
@@ -35,7 +35,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:c41a2adfcd44286573346b2524c45d9bcd0ce51f682c90fadae9a61ae238c00e",
+  "workflow_manifest_digest": "sha256:c0ef3beb492cee6bea8e0e2b00359ecd3d0f3ecc1b53c3d5128eb5bf4c235d96",
   "declared_inputs": [],
   "steps_meta": [
     {

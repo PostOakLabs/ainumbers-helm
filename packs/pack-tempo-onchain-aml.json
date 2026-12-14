@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-37-tempo-stablecoin-issuance",
-        "kernel_digest": "sha256:8a69e4f528386042c0313042e7aaf02e47a2332a7db9eb710b91e13f85467d4c"
+        "kernel_digest": "sha256:b50174681be7269346117e00d23e463f3b3af98961b75ddb199eaecf19ae3c1d"
       },
       {
         "node_id": "n2",
@@ -30,7 +30,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:3d11fafbd6fe48acb264172f963a8548f992b5f2843db9cebfa07169226d4ca5",
+  "workflow_manifest_digest": "sha256:01b49c1bcd26216035a581fa095f3b5f571f509b3bb2e496ed3169f4959dd934",
   "declared_inputs": [
     {
       "from": "art-34-tempo-fit-diagnostic",
