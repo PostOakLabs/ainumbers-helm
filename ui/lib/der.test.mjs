@@ -15,7 +15,7 @@ liveTest("parseRfc3161MessageImprint binds a live relay token to the digest it w
   const anchor = await anchorWithFallback(t, hash);
   const { hashedMessageHex, genTime, policyOid } = parseRfc3161MessageImprint(anchor.der);
   assert.equal(hashedMessageHex, hash);
-  assert.match(genTime, /^\d{14}Z$/);
+  assert.match(genTime, /^\d{14}(?:\.\d+)?Z$/);
   assert.ok(policyOid.length > 0);
 });
 
