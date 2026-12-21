@@ -2,30 +2,32 @@
   "type": "ZkVmReceipt",
   "system": "risc0",
   "receiptFormat": "groth16-bn254",
-  "imageId": "sha256:a1a0bc89b5b1febaeda3519f6dbade0fa5ac16beeb143c4e1b01689573567bc6",
-  "seal": "E23uw8nhnSct3/ECNcLSis5OfZmVE+JeI+HCosMzA3YlUteQTFfzcEwlvgQUu398/KFRwAOSI4DWr7l6nPO84yy1zIJGyul5h9YffvgZ5pYnVRPFxddGqDAXdy/gvj9vAwBnC7UAz7lORGNp99mNgxXVOV0JIuylUM2LTt2jfOgByOzhK+OOr/De74JAE3/idyUN/h5RPnXyJsXWv97IOxepzzwFiurUYOBF8eQBndx5iXYfsxgBegDdUnBLXSHjB7087K3hoijGYPcjd1bG601x8lsCJp5oMO+Jq3r5ViIdOdFjBE23soQxs19TtHZUAlkxFslQJ1dtTq2ZqB/sTQ==",
+  "imageId": "sha256:bc07da19c899768781e91e439961b7c4da40bb103fcedba161f93fb5ccaa6d68",
+  "seal": "JkAaBtyh37CrthCtkr2tgSlwvE0BQF5BHI9H7aqeEgsPWOWTAvgsNHWBjtT1TR22EtknbgKSzOTdCHZ5UDkEqiwlGtjHHXlXfYETFkxNjLDOUBX3vSC32sOphOC1Y1T+GaaRd4BlkvMql9q4GRZZXU8+b8K59r84O+eudIA8tu4pK7ADsBZZJAi/oLoneG5TzsTTtaEJtRZZGNWUSET36RFTf13VloxcDTGD1DNhS5JukaW9ZDoxbDe3uhsATCw7CN0BqL5SZEagijy5ussdJ6eEvVffqFx795TO4rMZAB0tb+NQTN1wH3ODvQ5qQ22N8EoeRiEfV/y9SPEGeXk49w==",
   "journal": {
     "chaingraph_version": "0.4.0",
-    "kernel_digest": "sha256:696b46349d69a4f615727264f5a7a59492a6dfc1eb9b73e631af142a6d436a80",
+    "kernel_digest": "sha256:5cf9066ee37f3643e03073de0e2464da2e119581eaf8e4c8d11fed501da5b5c2",
     "output": {
       "asset_class": "equity",
       "batch_detail": null,
+      "batch_items": null,
       "batch_total_exposure": 0,
       "daily_rate_bps": 1,
       "fail_days": 1,
-      "note": "DECISION-SUPPORT DRAFT — not a regulatory penalty notice. Penalty calculation is based on the versioned rate table; verify against current CSDR Delegated Reg. 2017/389 and ESMA RTS (13 Oct 2025). Partial-settlement credit applies proportionally. Reference price may differ from notional — use transaction reference price per CSDR methodology.",
+      "note": "Decision-support estimate, not a regulatory penalty notice. Applies the caller-selected Annex rate to the declared market-value basis and chargeable days. Check the CSD calendar, cut-off, unsettled amount and cash-rate convention.",
       "notional": 0,
       "partial_credit": 0,
       "partial_settled_pct": 0,
       "penalty_amount": 0,
       "penalty_type": "sefp",
-      "rate_table_version": "CSDR-RTS-2025-10",
+      "rate_table_version": "CSDR-DR-2017-389-ANNEX",
       "reference": {
-        "note": "Penalty rates: verify current edition at https://www.esma.europa.eu/. RTS Oct 2025 updated rate schedule — confirm rates in force.",
-        "regulation": "CSDR Reg. (EU) 909/2014 Art 7; Delegated Reg. 2017/389 as amended",
-        "rts": "ESMA CSDR SDR RTS — Final Report 13 Oct 2025 (ESMA74-2119945926-3430)"
+        "note": "The 15 January 2020 corrigendum applies to Spanish recital 10 and Latvian Annex row 8. The Latvian correction aligns its wording with the existing zero floor; it does not change the English Annex rate table.",
+        "regulation": "CSDR Reg. (EU) 909/2014 Art 7; Commission Delegated Reg. (EU) 2017/389 Annex (penalty rates applicable to settlement fails)",
+        "rts": "Rates are the Annex of Delegated Reg. (EU) 2017/389, original text, https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017R0389"
       },
-      "reference_price": 0
+      "reference_price": 0,
+      "warnings": []
     }
   }
 }

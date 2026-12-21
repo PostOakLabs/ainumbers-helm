@@ -18,7 +18,7 @@
       {
         "node_id": "n2",
         "kernel_id": "art-433-call-report-rcr-capital",
-        "kernel_digest": "sha256:c62ba6456819dce8756770a395024a9508cf9685dd9d3ca1409ebe2d6e01546c"
+        "kernel_digest": "sha256:fad4a486bb246337f3bb0edbf3bf5a386ff79d704fbedd5fed54c4891a7a2a6a"
       },
       {
         "node_id": "n3",
@@ -30,7 +30,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:8076f5779e4a066e502d8b0ddb3283d8290628392b963de3867f54ed68cd98c9",
+  "workflow_manifest_digest": "sha256:fbf21a417eec2ca51a2af8dc94817d40762773cd3749674d0a87c43c7a0fa7b3",
   "declared_inputs": [],
   "steps_meta": [
     {

@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-543-csdr-penalty-recompute",
-        "kernel_digest": "sha256:b2b0ccaae79b05facefac2e7c9a2294abd353bd1978a163471dc45d28a8ed371"
+        "kernel_digest": "sha256:1df69a141445ea8850287ee7f3b93d7cade802623af90dda066e9bbdcdf6c823"
       },
       {
         "node_id": "n2",
@@ -30,7 +30,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:93862968d2d4253ab56f25eef229e7e658d24d3a6ad596c7a41ac8eb4f2d6f4b",
+  "workflow_manifest_digest": "sha256:cf79da527a9d8fca0355d31f83d1b6c661fc34b173a75a61dc6914fb644d6e40",
   "declared_inputs": [],
   "steps_meta": [
     {

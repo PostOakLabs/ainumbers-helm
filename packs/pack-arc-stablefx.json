@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-42-arc-fit-diagnostic",
-        "kernel_digest": "sha256:84cf3e4b4dd77ad8ed4f6425d9a623c51ae75b4855e2fb629505f1485387cee1"
+        "kernel_digest": "sha256:f0b5d198eae45fcfa4c4bed5aa51d71806f8d981d6de43ed2dc2a9d368a9c445"
       },
       {
         "node_id": "n2",
@@ -25,7 +25,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:cb06339e319d730c01325e9aff8905a1fd4e81d07bc21d07bba2ae63946c9e74",
+  "workflow_manifest_digest": "sha256:636c2b00353c4ea2a5d2656a9c82ccb236899bd0c2584471fd6bcd72be7d81a3",
   "declared_inputs": [],
   "steps_meta": [
     {

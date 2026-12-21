@@ -18,12 +18,12 @@
       {
         "node_id": "n2",
         "kernel_id": "art-69-cbam-embedded-emissions-calculator",
-        "kernel_digest": "sha256:41700ba84727c6ac4cb1f9fb130ed565723c48eb48cd03b94b3f3ac31e4d6f00"
+        "kernel_digest": "sha256:d14dce995de7998cf02de8c9bdae67c858fcfc45ac9b6beab8c062cc5bacd712"
       },
       {
         "node_id": "n3",
         "kernel_id": "art-71-cbam-certificate-cost-engine",
-        "kernel_digest": "sha256:b17a4d4c2d75fa70d54b818c6fad1e1d5fac3413d1ed2bd5e7b0e3ee36bbf8db"
+        "kernel_digest": "sha256:8820e2d15846795ee4cfabec1cf09b6b89c65576bc6204ab9ec25cffa701ae14"
       },
       {
         "node_id": "n4",
@@ -35,7 +35,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:b2e2947146d33b556a2b324bbfdf1ff2f68c06bac5ada30877eaa5e8480d6832",
+  "workflow_manifest_digest": "sha256:60a92f6f321d21297bd8ba43244c8a94718dfb823faa51d1861883ed3223e116",
   "declared_inputs": [
     {
       "from": "art-68-carbon-compliance-fit-diagnostic",
