@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-259-compute-multilateral-netting",
-        "kernel_digest": "sha256:b7089aa25886b5b582762b25cc7ac53e5df80ad74303d473ee1f0a86788e6b9d"
+        "kernel_digest": "sha256:6ed47405352444d2e98f9b7fd5486afed2ced49a686e5d5dd65ef7e0e7b02e75"
       },
       {
         "node_id": "n2",
@@ -25,7 +25,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:99493a53e6327baf816a5a507dd965847eb997bb3799df529330b19f255a17ca",
+  "workflow_manifest_digest": "sha256:95f01fe8881e61203abe6b65a694c033f976eacec2add46a84c47af5be238c04",
   "declared_inputs": [],
   "steps_meta": [
     {
