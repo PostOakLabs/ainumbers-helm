@@ -23,14 +23,14 @@
       {
         "node_id": "n3",
         "kernel_id": "art-97-sanctions-screening-quality-scorer",
-        "kernel_digest": "sha256:2e0ba6416081ea51d9652a6c147199662063a9ba489b68691dc07d76f0701983"
+        "kernel_digest": "sha256:0fe3998ee4bc89c3c46dfeb6d7776a975b8e7e0fb5f586b284e0715da03238f1"
       }
     ],
     "connectors": [],
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:9b1bae3d01e7630f5ddf96b36c155de663a951ec55ce3f9873b99bff033557d0",
+  "workflow_manifest_digest": "sha256:d136e9166b9d4e1da920c5b8937e0b2373592a67f4eacce317724cb1c2351f96",
   "declared_inputs": [
     {
       "from": "art-90-sanctions-screening-fit-diagnostic",

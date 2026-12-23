@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "733-servicing-compliance-clock",
-        "kernel_digest": "sha256:e7eac9a4322542b6e39434f60df84cdc6eb24ceee9887b282aadc16f319bb4ea"
+        "kernel_digest": "sha256:e0d9717a05f71958da63f2950f2dcfbc49463bd47a7849307780a7c6b58c3b32"
       },
       {
         "node_id": "n2",
@@ -30,7 +30,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:388c31e99d5a429d71d4cf3475a7dbe2ddec9567a53f5d36c3b31f0c54aa2155",
+  "workflow_manifest_digest": "sha256:bd0afcd3b64bea00a0257257f1c5f7645c154967740c58fa5410e4121e582644",
   "declared_inputs": [],
   "steps_meta": [
     {

@@ -19,11 +19,16 @@ export const meta = {
 //
 // Version-pinned fixture table with Federal Register citations.
 // This node exists because agents reliably hallucinate current-year thresholds.
+//
+// Fail closed: a year that is given but not in the table below is refused with
+// year_not_in_table (no fallback to the 2026 tiers); an omitted year defaults to 2026.
+// A missing or non-numeric loan_amount / points_and_fees is refused with
+// missing_required_input, never scored as zero.
 
 // VERSION-PINNED QM POINTS-AND-FEES TIER TABLE
 // Source: CFPB annual threshold updates under §1026.43(e)(3)(ii), published in
-// the Federal Register each January. Thresholds indexed to CPI-W.
-// History includes 2021-2026; update in a new yearly session.
+// the Federal Register each January. Thresholds indexed to CPI-U.
+// History includes 2021-2027; update in a new yearly session.
 //
 // CONVERGED (REGZ-ART218-TABLE-CONVERGE-1, rides PR #1679): this table is the
 // same regulatory schedule art-220-reg-z-threshold-lookup vendors (flat
@@ -101,6 +106,17 @@ const QM_TIERS_BY_YEAR = {
       { threshold_max: 17244.99, limit_type: 'pct', limit_pct: 8.0, label: '< $17,245: 8%' },
     ],
   },
+  2027: {
+    fr_citation: 'FR 2026-25165, 91 FR 80837',
+    effective: '2027-01-01',
+    tiers: [
+      { threshold_min: 143215, limit_type: 'pct', limit_pct: 3.0, label: '>= $143,215: 3%' },
+      { threshold_min: 85929, threshold_max: 143214.99, limit_type: 'fixed', limit_fixed: 4296, label: '$85,929 - $143,214.99: $4,296' },
+      { threshold_min: 28643, threshold_max: 85928.99, limit_type: 'pct', limit_pct: 5.0, label: '$28,643 - $85,928.99: 5%' },
+      { threshold_min: 17902, threshold_max: 28642.99, limit_type: 'fixed', limit_fixed: 1432, label: '$17,902 - $28,642.99: $1,432' },
+      { threshold_max: 17901.99, limit_type: 'pct', limit_pct: 8.0, label: '< $17,902: 8%' },
+    ],
+  },
 };
 
 // Single-writer export (REGZ-TABLE-SINGLE-WRITER-3): the node page's QM_TABLES block is
@@ -109,7 +125,38 @@ const QM_TIERS_BY_YEAR = {
 export const THRESHOLD_TABLES = QM_TIERS_BY_YEAR;
 
 function safeNum(v, def) { const n = Number(v); return Number.isFinite(n) ? n : def; }
+function isNumeric(v) {
+  if (typeof v === 'number') return Number.isFinite(v);
+  return typeof v === 'string' && v.trim() !== '' && Number.isFinite(Number(v));
+}
 function r2(v) { return Number.isFinite(v) ? Math.round(v * 100) / 100 : 0; }
+
+// Exact "do not exceed" comparison in scaled integers (BigInt), immune to binary-float
+// noise: each amount is read as its decimal value to 10 places (toFixed removes the
+// ~1e-13 representation error of a value such as 4140.01) and scaled by 1e10.
+//   pct tier:   fees <= loan * pct / 100   <=>   fees_s * 10000 <= loan_s * (pct * 100)
+//   fixed tier: fees <= limit_fixed
+// Amounts too large for toFixed to print positionally fall back to the plain float compare.
+const SCALE_DIGITS = 10;
+function scaled(v) {
+  if (!Number.isFinite(v) || Math.abs(v) >= 1e15) return null;
+  const s = v.toFixed(SCALE_DIGITS);
+  const neg = s.startsWith('-');
+  const [ip, fp] = (neg ? s.slice(1) : s).split('.');
+  const n = BigInt(ip + fp);
+  return neg ? -n : n;
+}
+function withinCapExactly(points_and_fees, loan_amount, tier) {
+  const feesS = scaled(points_and_fees);
+  if (tier.limit_type === 'pct') {
+    const loanS = scaled(loan_amount);
+    if (feesS === null || loanS === null) return points_and_fees <= loan_amount * tier.limit_pct / 100;
+    return feesS * 10000n <= loanS * BigInt(Math.round(tier.limit_pct * 100));
+  }
+  const capS = scaled(tier.limit_fixed);
+  if (feesS === null || capS === null) return points_and_fees <= tier.limit_fixed;
+  return feesS <= capS;
+}
 
 function findTier(loan_amount, tiers) {
   for (const tier of tiers) {
@@ -123,11 +170,41 @@ function findTier(loan_amount, tiers) {
 export function compute(pp) {
   pp = pp || {};
 
-  const loan_amount = safeNum(pp.loan_amount, 0);
-  const points_and_fees = safeNum(pp.points_and_fees, 0);
-  const year = Math.round(safeNum(pp.year, 2026));
+  // Fail closed on a missing answer (the manifest requires loan_amount and
+  // points_and_fees): an absent, null or non-numeric amount is never scored as zero,
+  // which would silently report a pass.
+  const missing = [];
+  if (!isNumeric(pp.loan_amount)) missing.push('loan_amount');
+  if (!isNumeric(pp.points_and_fees)) missing.push('points_and_fees');
+  if (missing.length > 0) {
+    return {
+      output_payload: {
+        pass: false, error: 'missing_required_input', missing,
+        note: 'loan_amount and points_and_fees must each be a finite number; a missing answer is never treated as zero.',
+      },
+      compliance_flags: ['QM_REQUIRED_INPUT_MISSING'],
+    };
+  }
 
-  const yearData = QM_TIERS_BY_YEAR[year] || QM_TIERS_BY_YEAR[2026];
+  // Both amounts were validated above, so Number() cannot yield NaN here.
+  const loan_amount = Number(pp.loan_amount);
+  const points_and_fees = Number(pp.points_and_fees);
+  // The default year (absent or null) is 2026. A year that is given must be in the
+  // table: no fallback to another year's tiers (art-220 year_not_in_table shape).
+  const yearRaw = pp.year ?? 2026;
+  const year = isNumeric(yearRaw) ? Math.round(Number(yearRaw)) : null;
+
+  const yearData = year === null ? null : QM_TIERS_BY_YEAR[year];
+  if (!yearData) {
+    const available_years = Object.keys(QM_TIERS_BY_YEAR).map(Number).sort((a, b) => a - b);
+    return {
+      output_payload: {
+        pass: false, error: 'year_not_in_table', year, available_years,
+        note: 'Only years ' + available_years[0] + '-' + available_years[available_years.length - 1] + ' are in this version-pinned table.',
+      },
+      compliance_flags: ['LOOKUP_YEAR_UNAVAILABLE'],
+    };
+  }
   const tier = findTier(loan_amount, yearData.tiers);
 
   if (!tier) {
@@ -140,11 +217,15 @@ export function compute(pp) {
     };
   }
 
+  // A covered transaction is not a qualified mortgage unless total points and fees
+  // "do not exceed" the cap (see the node metadata for the rule). The cap is compared EXACTLY: no
+  // nearest-cent rounding of the cap and no half-cent slack. `limit` below is the
+  // cent-rounded DISPLAY of the cap only; it never decides pass.
   const limit = tier.limit_type === 'pct'
     ? r2(loan_amount * tier.limit_pct / 100)
     : tier.limit_fixed;
 
-  const pass = points_and_fees <= limit + 0.005; // 0.5-cent rounding tolerance
+  const pass = withinCapExactly(points_and_fees, loan_amount, tier);
   const headroom = r2(limit - points_and_fees);
 
   const compliance_flags = [];
