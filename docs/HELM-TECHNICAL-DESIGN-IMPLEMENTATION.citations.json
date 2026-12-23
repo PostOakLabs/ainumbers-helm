@@ -1,7 +1,7 @@
 {
   "_comment": "Anti-drift stamp for HELM-TECHNICAL-DESIGN-IMPLEMENTATION.md. Each entry is a file the doc cites, digested as of the last time a human re-read the doc's claims against that code. Enforced by scripts/check-techdoc-citations.mjs. Re-stamp with scripts/stamp-techdoc-citations.mjs, by hand, in the same pull request that re-verifies the prose. Never automatically.",
   "doc": "docs/HELM-TECHNICAL-DESIGN-IMPLEMENTATION.md",
-  "stampedAtSha": "3c9e8314b9c75aa613cf538b29b9b0335bb359ba",
+  "stampedAtSha": "1d455adfced6845f54ed6e9fa8793acc7605938c",
   "files": [
     {
       "path": "bin/helmd.mjs",
@@ -98,6 +98,10 @@
     {
       "path": "hub/kernel-runner.mjs",
       "sha256": "b49305d47f03912463872c3ab030f4d848b758bd2fbaa6b7dff821e1d104125b"
+    },
+    {
+      "path": "hub/mcp.mjs",
+      "sha256": "88efdaca75760d2125d741180136adf40f9351495b376db0c327cd6ca612e7f5"
     },
     {
       "path": "hub/oauth-pkce.mjs",
@@ -222,6 +226,10 @@
     {
       "path": "ui/lib/decision-table.mjs",
       "sha256": "e54ab337139bdeb4ab8b86269457017ba104c965630f67a504f26be46c5068d5"
+    },
+    {
+      "path": "ui/views/agents.mjs",
+      "sha256": "f17267f81ef106de99a9fb6b41f8ea615d12979d8b84b17160dd01f38ce57983"
     }
   ]
 }

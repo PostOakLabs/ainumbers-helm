@@ -3,7 +3,7 @@
 **Audience:** an engineer, security reviewer, or diligence reader deciding whether this is real.
 **Not a marketing document.** The marketing surface is `helm.html` on ainumbers.co, which lives in a different repository.
 
-Every claim below was read off the code in this repository at commit `8cddd4a`, not recalled. Where the code and an existing spec or board row disagree, the code wins and the disagreement is written down (see §10). Where something is designed but not built, it says so.
+Every claim below was first read off the code in this repository at commit `8cddd4a`. Later corrections were read off the code at the commit that made them, and a citation record beside this document holds a digest of every source file cited here. Where the code and an existing spec or board row disagree, the code wins and the disagreement is written down (see §9). Where something is designed but not built, it says so.
 
 ---
 
@@ -232,7 +232,9 @@ A connector result is labeled `connector_asserted`: it claims only that an autho
 
 There is a ruling on record that **bulk evidence export does not belong inside a capability tier named "read"**. The wording is that `evidence.export` sitting inside a capability boundary named READ/RUN is bulk exfiltration behind a gate called read, and that export must be split out of the read tier before any agent-facing surface ships it.
 
-**Status: the ruling exists, the surface it constrains does not.** There is no MCP endpoint in this repository today. The Agents and MCP navigation slot ships disabled, with no route reachable. The point of recording the ruling here is that the constraint is on the record before the surface is built, not after.
+**Status: the endpoint exists and applies the ruling.** `POST /mcp` is a local, stateless MCP endpoint behind the gate in §3 (`hub/mcp.mjs`, routed at `hub/server.mjs:1331`). It lists eight tools (`hub/mcp.mjs:122-135`). Seven search the catalog, describe a workflow, return its manifest, start a dry run or a real run, and read or re-verify a run's artifact. The eighth, `evidence.export`, refuses to run without a ticket that lasts five minutes and works once (`hub/mcp.mjs:230-233`, `hub/token.mjs:118-132`). No tool authorizes a connector, and a run started over MCP cannot reach one (`hub/run-actions.mjs:129-131`). The "AI agents" tab in the UI explains how to connect a client (`ui/views/agents.mjs`).
+
+The ticket is minted by `POST /evidence/export/ticket`, a separate route that is not an MCP tool (`hub/server.mjs:388-396`). A client limited to MCP tool calls therefore cannot mint its own. Limitation 7 in §9 states what the ticket does not protect against.
 
 The general principle it expresses is already load-bearing elsewhere in the design: a capability name is a promise about blast radius, and "read" implies bounded, targeted access. An operation that hands over the entire evidence corpus in one call is not a read, whatever the verb in its name.
 
@@ -359,14 +361,16 @@ Published deliberately. A reader finding these is worse than a reader being told
 
 6. **Review states are not in this engine.** The run lifecycle here is a Phase 1 subset; review states are named in the spec and not reachable through this executor (`hub/run.mjs:23-28`).
 
-7. **No agent-facing MCP endpoint exists.** The navigation slot ships disabled. The read-tier ruling in §5 constrains a surface that has not been built.
+7. **The MCP export ticket does not stop a program that holds the bearer token.** The route that mints the ticket uses the same bearer check as the rest of the API and does not verify that a person agreed (`hub/server.mjs:388-396`). A local program with the token can call it directly over HTTP. The consent prompt that is meant to come first has no screen in the UI yet, so today a ticket can only be obtained by calling the route.
 
-### Two limitations on record elsewhere that the code no longer supports
+### Limitations on record elsewhere that the code no longer supports
 
-Both are recorded here because the accuracy rule requires the disagreement to be written down rather than silently resolved.
+These are recorded here because the accuracy rule requires the disagreement to be written down rather than silently resolved.
 
 - **"Journal corruption crashes rather than degrades" is no longer true.** It was true when it was written. `hub/recovery.mjs` and the boot path at `hub/index.mjs:161-183` now quarantine the broken state directory with a timestamp, never delete it, carry `config.json` forward, write a crash log into the quarantined copy, and re-enter boot against fresh state, announcing all of it in the banner. The residual risk is different and smaller: an install whose journal breaks starts over fresh (carrying nothing but that boot's own `helmd_uptime` heartbeat, §2 above), and the old data is preserved only as a quarantined directory a human must go look at.
 
 - **"`exportBpmn` is unreachable" is no longer true.** It is reachable from the CLI: `helmd export-bpmn <workflow_id> [out.bpmn]` dispatches to `scripts/export-bpmn.mjs`, which loads a compiled pack and calls `exportBpmn` from `hub/bpmn-export.mjs` (`bin/helmd.mjs:31`, `165-166`). It is documented in `helmd --help` and listed among the stable verbs (`bin/helmd.mjs:58`, `122`). **Update:** the "CLI-only" residual is also gone. `GET /workflows/:id/export?format=bpmn` (`hub/server.mjs`) and an "Export BPMN diagram" button on the canvas view now reach it too.
 
 - **"`hub/vendored/ocg/MANIFEST.json` records no license field" is no longer true.** The vendor config was fixed at its source, so `vendor.mjs` now writes a `license` field into the vendor manifest the same way the Anchor Suite manifest already did; both manifests state their license inline.
+
+- **"No agent-facing MCP endpoint exists" is no longer true.** Earlier versions of this document said so in §5 and in this section. The endpoint shipped on 30 July 2026, and §5 now describes it.
