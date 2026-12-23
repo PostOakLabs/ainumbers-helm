@@ -23,7 +23,7 @@
       {
         "node_id": "n3",
         "kernel_id": "art-455-globe-sbie-topup",
-        "kernel_digest": "sha256:f883e9af5be1a09cf3f90e6d98b8452905bbef712f381adef50876f7ee4a44ab"
+        "kernel_digest": "sha256:36faac79b97cc8151280a7c80ba1881dde2992e9285134a4aa546b37eb66a91d"
       },
       {
         "node_id": "n4",
@@ -35,7 +35,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:eb8f887aa2d6ae4e14b6f67db301332f13b5dc267ae07374136ec0eaa28e207a",
+  "workflow_manifest_digest": "sha256:72308ddbd18cbb90f0b52de7379b2cd8bb8b9abf43a0f34f64fe9cd2362c853e",
   "declared_inputs": [],
   "steps_meta": [
     {

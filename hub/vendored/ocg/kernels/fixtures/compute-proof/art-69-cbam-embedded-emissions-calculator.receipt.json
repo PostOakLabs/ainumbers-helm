@@ -2,13 +2,18 @@
   "type": "ZkVmReceipt",
   "system": "risc0",
   "receiptFormat": "groth16-bn254",
-  "imageId": "sha256:a1a0bc89b5b1febaeda3519f6dbade0fa5ac16beeb143c4e1b01689573567bc6",
-  "seal": "JhrC0AONiv5FSlW/14oRar22WIvPRdp9PyxukC/p61UZIeIIR0InXgU/vMefG1weJJ0KmE6s13M7HVQ9vNlG+h4nE8kaHwaWILTn7F457o1CeXac/FIGIqJGmscKXKiUBTa7yXk5wIYWJ2C8mZIvt/G6A8yCcbqewMdlp9BJQGgFAwSEJsSwpeyvlnsLuJ2VL5UeC3nEAwIbdX9ZbBFjLy40nMI/Fqjaq/k87JO2k2NNYfWHsjzowQHk9FwD1/GnIRduLNOjDBqHzUD0jOQVSKYDq4px9F/WPKcX5w1Iw6grCGUmLQcIJ5SK5v5lpBTWEza5HgjuKWUq2m69XZVjHg==",
+  "imageId": "sha256:bc07da19c899768781e91e439961b7c4da40bb103fcedba161f93fb5ccaa6d68",
+  "seal": "Fa+Gf4YvLtlaUBhGg+NQPIQF1r2g55isP1WnBmmuJ+YBKQmBl/CcwUDc6BlYGCyjkxCNUQc4YuOMmVQh6qQrhw2fARqh2eBwspJ1jYgZfb3or5g+Qf9epT9OeZGfVnWVJhvdElYC/NL5XCPu5m4lr89ystbpEffVv+F6/9Rv2RwtvwHV7impCYimqURtkKNCirAF1zrwiAHb0zlzlskuIwbqyZBe2nJheelepJ/JPkiLz3wfM3KWfgpvprLEXAAWEb3kpgCDJQMX5fBhqkPSi7I+RtbqXx4xhZbSIVhd+ecu4PNSY9VDBIUnVNU3YgU96QQuOXw2oImwoWE6vDMF9Q==",
   "journal": {
     "chaingraph_version": "0.4.0",
-    "kernel_digest": "sha256:41700ba84727c6ac4cb1f9fb130ed565723c48eb48cd03b94b3f3ac31e4d6f00",
+    "kernel_digest": "sha256:d14dce995de7998cf02de8c9bdae67c858fcfc45ac9b6beab8c062cc5bacd712",
     "output": {
       "basis": "default",
+      "caveats": [
+        "DEFAULT_VALUES_USED",
+        "PRECURSOR_DATA_MISSING",
+        "ZERO_QUANTITY"
+      ],
       "cn_code": "",
       "country_of_origin": "",
       "data_quality_flag": "DEFAULT_VALUES",
@@ -23,8 +28,8 @@
         "note": "DECISION-SUPPORT DRAFT — not a filed CBAM declaration. Verify all emission factors and methodology rules against the current CBAM Implementing Regulation before use in any official declaration."
       },
       "see_direct": 1.894,
-      "see_indirect": 0.188,
-      "see_total": 2.082,
+      "see_indirect": 0,
+      "see_total": 1.894,
       "total_embedded_emissions_tco2e": 0
     }
   }

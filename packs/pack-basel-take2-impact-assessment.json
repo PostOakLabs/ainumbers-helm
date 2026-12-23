@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-355-erba-standardized-rwa-calculator",
-        "kernel_digest": "sha256:99791def46ab9a59fb40a172849acf5aa989fe19c873d272759c2ddf8bcfd80d"
+        "kernel_digest": "sha256:4d30abe12fbbe0fe6f570f3f68b78cbea5b50d06a12cf79151ee5de6fbcb512a"
       },
       {
         "node_id": "n2",
@@ -35,7 +35,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:34b3e566404dd86c4fe24fd436bd0505e56c4c82c0ae2c59d7f1b53a6e6f2660",
+  "workflow_manifest_digest": "sha256:e00b57040ccf4b431b98a853819e17c49e5fb0a4399f43c4d950b4b8c857b2b4",
   "declared_inputs": [],
   "steps_meta": [
     {
