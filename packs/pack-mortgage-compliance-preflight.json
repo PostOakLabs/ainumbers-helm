@@ -23,7 +23,7 @@
       {
         "node_id": "n3",
         "kernel_id": "art-218-qm-points-and-fees",
-        "kernel_digest": "sha256:bf3100793d1d3480208df28e8a6e20238cb59334219cb7f49cfaf7d75995b726"
+        "kernel_digest": "sha256:36f84e7ba68624513c874bfd09a6592f8744cbbdfd72f7331d1ab4e3b82aef3d"
       },
       {
         "node_id": "n4",
@@ -35,7 +35,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:5ef0a150c9be54f83e393d57a934184d6f9100aea594b9c5ce43c76936a94e31",
+  "workflow_manifest_digest": "sha256:1d7597b60755e601b92e124fb7638c08e156fdb724e3750fb6dffe357af3d258",
   "declared_inputs": [],
   "steps_meta": [
     {

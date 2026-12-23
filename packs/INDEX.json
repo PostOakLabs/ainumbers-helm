@@ -1,7 +1,7 @@
 {
-  "pinnedSha": "7ec8216181bf63b73dd3c06558b0d72d0249eb12",
+  "pinnedSha": "bb8f719ce16a870f4ff31d365e7b064de33435ee",
   "generatedFrom": "hub/vendored/ocg/chaingraph.json",
-  "compiledCount": 424,
+  "compiledCount": 425,
   "chainlessCount": 8,
   "skippedCount": 2,
   "skips": [

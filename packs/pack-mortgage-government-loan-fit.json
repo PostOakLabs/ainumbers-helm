@@ -18,7 +18,7 @@
       {
         "node_id": "n2",
         "kernel_id": "art-225-va-funding-fee-residual",
-        "kernel_digest": "sha256:0a2c6c768159e004a4be516f27462520d1e1459d4323169d1530a336a0172053"
+        "kernel_digest": "sha256:52839265deb24dc2be97cf5989b855943fd76cb4f12f9b388b697b74f4ea2007"
       },
       {
         "node_id": "n3",
@@ -30,7 +30,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:6f12d798a56763dbe5f33993716021114a0031fdf75edabcd420b0edd4723409",
+  "workflow_manifest_digest": "sha256:cf8d52ad1fb7acb7a7b5d2947ce3ea5f409a94bedd81fce47d3266d6409a71a1",
   "declared_inputs": [],
   "steps_meta": [
     {

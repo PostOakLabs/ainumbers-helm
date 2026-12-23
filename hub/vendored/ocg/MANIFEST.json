@@ -1,18 +1,18 @@
 {
   "sourceRepo": "https://github.com/PostOakLabs/ainumbers.git",
   "license": "MIT License, Copyright (c) 2026 PostOakLabs (same license/holder as this repo; see this repo's own LICENSE for full terms; no third-party code in this vendored subtree)",
-  "pinnedSha": "7ec8216181bf63b73dd3c06558b0d72d0249eb12",
+  "pinnedSha": "bb8f719ce16a870f4ff31d365e7b064de33435ee",
   "vendoredPaths": [
     "chaingraph/kernels",
     "chaingraph/standard/SPEC.md",
     "chaingraph/standard/openchain-graph-v0.4.schema.json",
     "chaingraph/chaingraph.json"
   ],
-  "fileCount": 3434,
+  "fileCount": 3483,
   "files": [
     {
       "path": "chaingraph.json",
-      "sha256": "91021e70dd95bdbd3e7f3f2bf538e91a9a68f8566fbbcf8e5348899c0a33f71c"
+      "sha256": "6e12e1d1ddb660225491b4d99ccd4dfd76d059cbf03baba97e261c908b0a5881"
     },
     {
       "path": "kernels/__boundary_mr__/_mr-harness.mjs",
@@ -183,12 +183,16 @@
       "sha256": "e101fdd6a1a817a75de9b616f25cf94f26efa7d695dfb07bc1ad0d96ce530038"
     },
     {
+      "path": "kernels/__proptests__/_mr-pilot.discovery.mjs",
+      "sha256": "fa677e0d614b8c352f673933d8992df923687cec4e21cd543c3b47f8819a9e51"
+    },
+    {
       "path": "kernels/__proptests__/_pbt-common.mjs",
-      "sha256": "32caf35b67cbf725d1d00fbf242eef964eaa1a84b38f6e093f5b07b524c04d8d"
+      "sha256": "6ee054b7a58418fbdf275d9f7e4b5d3285160f9e5b7afbcf272af201d6076b98"
     },
     {
       "path": "kernels/__proptests__/_pbt-common.selftest.mjs",
-      "sha256": "05b3df5a17327ceebdf53f66b13c01bdb6a6228e7a2f392a28cba6ca6afe5d27"
+      "sha256": "13a118f34504a9304cb3200e5fc29196d4d31951a5817c96c19c012869536438"
     },
     {
       "path": "kernels/__proptests__/_rca-01-detmath-snapshot.mjs",
@@ -200,7 +204,7 @@
     },
     {
       "path": "kernels/__proptests__/503-canton-tokenization-readiness-diagnostic.proptest.mjs",
-      "sha256": "b6cc948115bac3327adc8137e784cbb48c32b17b47ea4a12f7756c7a61f780b2"
+      "sha256": "846b663177fab4c9c915cf5888872e07420c4cbde907342df85b252a4ba4de1c"
     },
     {
       "path": "kernels/__proptests__/504-settlement-risk-capital-optimizer.proptest.mjs",
@@ -296,7 +300,7 @@
     },
     {
       "path": "kernels/__proptests__/797-stablecoin-cash-equivalent-test.proptest.mjs",
-      "sha256": "7c6ee2c5c045b7a0d77f6dec7166ce28379906fe0970068884a08e3dbcb19e39"
+      "sha256": "f588282b978c06f40a9c6177e43a9ca825c408dcf66ed18d35c019e6271e894a"
     },
     {
       "path": "kernels/__proptests__/798-assess-sandbox-application-readiness.proptest.mjs",
@@ -412,7 +416,7 @@
     },
     {
       "path": "kernels/__proptests__/art-09-dora-incident-classifier.proptest.mjs",
-      "sha256": "036caabb9adccf4338f007358df99b3d51aeb72a364e2461f559a3b9dbaacce9"
+      "sha256": "d936fbc6ccff9aed9fce5505c4870f7344a91389e8ce41e8820b07c584f7a9e5"
     },
     {
       "path": "kernels/__proptests__/art-10-amla-transaction-typology-risk-scorer.proptest.mjs",
@@ -784,7 +788,7 @@
     },
     {
       "path": "kernels/__proptests__/art-183-irrbb-eve-shock-calculator.proptest.mjs",
-      "sha256": "b0917a6ccc71685ab3bc119ef29910ddedd569232bd5753a9b0eaa0f36bbf0f0"
+      "sha256": "f42ed7c34e5f5d993fcbc93d63d5a9a7b17c4117e96f7b7a5359a607b763a80e"
     },
     {
       "path": "kernels/__proptests__/art-184-irrbb-sot-eve-evaluator.proptest.mjs",
@@ -936,7 +940,7 @@
     },
     {
       "path": "kernels/__proptests__/art-218-qm-points-and-fees.proptest.mjs",
-      "sha256": "66c7c828819fc75b4478b126a794dd11b83d7be7e8e4b7f038d06feea8a509ec"
+      "sha256": "6746aa7310ae8d33daf5079080836335eca4d2375c2605a4ee6326054bd79fef"
     },
     {
       "path": "kernels/__proptests__/art-219-qm-apr-apor-spread.proptest.mjs",
@@ -968,7 +972,7 @@
     },
     {
       "path": "kernels/__proptests__/art-225-va-funding-fee-residual.proptest.mjs",
-      "sha256": "98cdaf88da035728be40045ef9806913f5f9ce416a38dd0fca3934e9fa94dd70"
+      "sha256": "009c84891ffc24447c0c0cc2f2a6935bbd16474bf7e42abeeaf8d6a8fc5de6f6"
     },
     {
       "path": "kernels/__proptests__/art-226-mismo-uldd-ulad.proptest.mjs",
@@ -1116,7 +1120,7 @@
     },
     {
       "path": "kernels/__proptests__/art-259-compute-multilateral-netting.proptest.mjs",
-      "sha256": "41f51b15882ce973456806b66e2409dfccd2fbabc39799747207a832d09b14d4"
+      "sha256": "707a289374245115a96929e65e2654379a087ed2ffce1775dea94d1736a96c2b"
     },
     {
       "path": "kernels/__proptests__/art-26-x402-payload-decoder-flow-simulator.proptest.mjs",
@@ -1256,7 +1260,7 @@
     },
     {
       "path": "kernels/__proptests__/art-29-dora-readiness-diagnostic.proptest.mjs",
-      "sha256": "3099f2d1220aa66223dc11a6b4cf861bc0986dfa4ec756bc93b165a7a3d53c76"
+      "sha256": "5b3eb20744924195f934e3bc556d4d975a1177228d1a4b525a6828ec6eb0fa27"
     },
     {
       "path": "kernels/__proptests__/art-290-check-linea-l2-finality-window.proptest.mjs",
@@ -1280,7 +1284,7 @@
     },
     {
       "path": "kernels/__proptests__/art-295-einvoice-jurisdiction-mandate-router.proptest.mjs",
-      "sha256": "0808728e8cb5a94a520dc4811c8410af255f1e4f32bd1490625087283c2c142c"
+      "sha256": "ae08f7061901ee932962a75da7172b7187a0d43d29035312b7806394e810e8a3"
     },
     {
       "path": "kernels/__proptests__/art-296-einvoice-transmission-receipt-builder.proptest.mjs",
@@ -1292,11 +1296,11 @@
     },
     {
       "path": "kernels/__proptests__/art-298-aca-affordability-safe-harbor.proptest.mjs",
-      "sha256": "3593d625b728eca65091dd40d17130f349658ecefe73c27e41e8fbe3dedf3d81"
+      "sha256": "b5be1b5a9aebc7fe7355d9bd585753088073fece1f03bd3a5791032e04428144"
     },
     {
       "path": "kernels/__proptests__/art-299-aca-esrp-exposure.proptest.mjs",
-      "sha256": "4717e532c2f07e54b713807d9bf9e4bb58c83078e3af6e2dc3289d41ada12851"
+      "sha256": "0527bc33b3e8660f18ca1926098f377e83d1ba536caee9fb0ad11a3bf9d98c74"
     },
     {
       "path": "kernels/__proptests__/art-30-agent-commerce-conformance-validator.proptest.mjs",
@@ -1764,7 +1768,7 @@
     },
     {
       "path": "kernels/__proptests__/art-428-cyber-incident-clock.proptest.mjs",
-      "sha256": "7c7f69b0a990ac58be1c8f5779c98695cd1a4cadbebcc6c45dce3b4b27660a0a"
+      "sha256": "eba068f03e7d2e6d14b15f2f53e9a913b46d2f9e12462a06ba6d5aeab86599ca"
     },
     {
       "path": "kernels/__proptests__/art-429-var-backtest-traffic-light.proptest.mjs",
@@ -1784,7 +1788,7 @@
     },
     {
       "path": "kernels/__proptests__/art-433-call-report-rcr-capital.proptest.mjs",
-      "sha256": "37f93f39f6be5fea11fa363bd4cee5ed046d6d6ffb3bc0ab7a5d7207f80b24e1"
+      "sha256": "3a4ff68241c189713ed66a10fa9a9e804c0b085c340702bb191367102da224cf"
     },
     {
       "path": "kernels/__proptests__/art-434-call-report-edit-check-gate.proptest.mjs",
@@ -1924,7 +1928,7 @@
     },
     {
       "path": "kernels/__proptests__/art-467-dora-incident-classifier.proptest.mjs",
-      "sha256": "fb2d7d3b7be2b4f356306a590d27b3f2606e3f572d8cfab0c4895dc1fc7021f9"
+      "sha256": "d883bb834309c664924cb859783183611890600a03e0912fff1f5018d7fc6278"
     },
     {
       "path": "kernels/__proptests__/art-47-arc-cctp-transfer.proptest.mjs",
@@ -2220,7 +2224,7 @@
     },
     {
       "path": "kernels/__proptests__/art-538-custody-segregation-ratio.proptest.mjs",
-      "sha256": "f4d0f82c3d348fc4340b427b80fa68733f33ca1d7105e9c6e6b4348064211187"
+      "sha256": "9f17a77df2c21ee3125c06b4a9fe0794b0db5bb97eabd66e58b530f81a95029f"
     },
     {
       "path": "kernels/__proptests__/art-539-asset-liability-coverage.proptest.mjs",
@@ -2232,7 +2236,7 @@
     },
     {
       "path": "kernels/__proptests__/art-540-por-liabilities-composer.proptest.mjs",
-      "sha256": "cd07a271b1ad1b0b3de31140ee3d600d26332da4b362aa9fbe97b0582ea0d36e"
+      "sha256": "6a0dea4c515a660dc992e5ab79dcbbc6841cdf7bda39081840aa1580f25a6e3d"
     },
     {
       "path": "kernels/__proptests__/art-541-best-execution-recompute.proptest.mjs",
@@ -2544,7 +2548,7 @@
     },
     {
       "path": "kernels/__proptests__/art-618-naic-clo-rbc-factor-calculator.proptest.mjs",
-      "sha256": "2ac35217ec39f7767b27741c13642c5841765ea077583475fcaf064aae01dbd8"
+      "sha256": "30aa9178c9271a19c67158f044e9d6f12981b5ee4cdc7e81c56002dea0d32e6b"
     },
     {
       "path": "kernels/__proptests__/art-619-ccd2-aprc-annex3-recompute.proptest.mjs",
@@ -2640,7 +2644,7 @@
     },
     {
       "path": "kernels/__proptests__/art-654-perp-funding-implied-yield.proptest.mjs",
-      "sha256": "7753b74749fa0e6d96c03b9490cc0979abef295775a568828bf21b5dda31f6ed"
+      "sha256": "89be83e2f3da30e093917d66c2a0001383c1408bca422138585b32a988dbf0ef"
     },
     {
       "path": "kernels/__proptests__/art-655-publish-market-mark-head.proptest.mjs",
@@ -2648,7 +2652,7 @@
     },
     {
       "path": "kernels/__proptests__/art-656-derivatives-margin-workbench.proptest.mjs",
-      "sha256": "240a582090371db79b54d4a2e931d7abac08b45cacbb1c53a13823b10d2bb400"
+      "sha256": "655f707df0c137a68d22d5bd60b7bd7e0bd1e8e2634c9e305738db5d25243dad"
     },
     {
       "path": "kernels/__proptests__/art-657-forecast-accuracy-scorer.proptest.mjs",
@@ -2800,7 +2804,7 @@
     },
     {
       "path": "kernels/__proptests__/art-699-x402-permit2-evidence-recomputer.proptest.mjs",
-      "sha256": "0ffffc63e175205112d3e24ba51bd47fe0557252bd3aaa7164c55c400f41cc57"
+      "sha256": "1d1ac8d9dc85a850a3d6e2377e2442c934a4808e776c6f8995e894b33d5c8370"
     },
     {
       "path": "kernels/__proptests__/art-70-cbam-default-value-resolver.proptest.mjs",
@@ -2820,7 +2824,7 @@
     },
     {
       "path": "kernels/__proptests__/art-703-mandate-authorization-gate.proptest.mjs",
-      "sha256": "43578df9bdbbda57168463eb1f24299fe05b36ae9eb8e936838a706eb892e783"
+      "sha256": "6d290f50e5736e541414f01373f23d8ece730e77fd701ac96c996688b22d65e2"
     },
     {
       "path": "kernels/__proptests__/art-704-ai-token-spend.proptest.mjs",
@@ -2921,6 +2925,10 @@
     {
       "path": "kernels/__proptests__/art-756-sales-ote-commission-analyzer.proptest.mjs",
       "sha256": "1132bcd3131b4aa86fbf9e8d66597408af9170a1b9f5e460766367ed3c4a5763"
+    },
+    {
+      "path": "kernels/__proptests__/art-757-dual-career-household-optimizer.proptest.mjs",
+      "sha256": "1164515737454c29222929fc62672bc975db5018c39365eb400b22213c6545cd"
     },
     {
       "path": "kernels/__proptests__/art-758-hdhp-ppo-break-even.proptest.mjs",
@@ -3052,7 +3060,7 @@
     },
     {
       "path": "kernels/__proptests__/art-807-erc3643-transfer-decision.proptest.mjs",
-      "sha256": "3551d1d07f5d9c51895ef86aec520ffbe06f155ce588849db05232d552786167"
+      "sha256": "df9eb312b20c77ed90009377e4a3b5f85efdd7233cdd93f45c52b5a18977df90"
     },
     {
       "path": "kernels/__proptests__/art-809-check-reserves-cover-outstanding-private.proptest.mjs",
@@ -3193,6 +3201,14 @@
     {
       "path": "kernels/__proptests__/art-86-tls-pki-migration-planner.proptest.mjs",
       "sha256": "0e2cf9922c8d96a4ebad55dd0a61eb5cbfa353128a5f1b02e88628d1e75876a0"
+    },
+    {
+      "path": "kernels/__proptests__/art-862-recompute-book-mtm.proptest.mjs",
+      "sha256": "b2c38203253167441ea65e6e926a42603eae5d2bdee5d1c5d50faba048f65358"
+    },
+    {
+      "path": "kernels/__proptests__/art-864-uk-crypto-application-clock.proptest.mjs",
+      "sha256": "0cc73a255c55ceaf801b42b7e2935efacea01466482e135d3e313125fee5e394"
     },
     {
       "path": "kernels/__proptests__/art-87-iso20022-pqc-readiness-checker.proptest.mjs",
@@ -4735,8 +4751,12 @@
       "sha256": "6ef0f8bb760d98878482a73e0053564b0dc44549806bd97172d290e98b6b57f6"
     },
     {
+      "path": "kernels/__vintages__/art-864-uk-crypto-application-clock.uses.json",
+      "sha256": "9a48479a53d0c6179c6628c1eb589373c8988f63bbb012cf4ad356e67a49fa13"
+    },
+    {
       "path": "kernels/__vintages__/check-vintages.mjs",
-      "sha256": "efc330204fa52574a474f5f333b7b4805b7bc44ad4b83146b6a4031e0b93d454"
+      "sha256": "571f5b567d2c3b578f3143cee00fb48f8394e98eca82d2a7ed5f64fc84905a9e"
     },
     {
       "path": "kernels/__vintages__/README.md",
@@ -4744,7 +4764,7 @@
     },
     {
       "path": "kernels/__vintages__/v3-baseline.json",
-      "sha256": "a3b0bea4ada8de9f8a4ca7ba41e28f47f81dc5105d860efedd313bfb6de5951f"
+      "sha256": "fef9aa25f075bb9aaeb915606948a5184493386485ec6f8b497eb66debc24e9b"
     },
     {
       "path": "kernels/_amort.bundle.authorship.json",
@@ -4936,7 +4956,7 @@
     },
     {
       "path": "kernels/503-canton-tokenization-readiness-diagnostic.kernel.mjs",
-      "sha256": "cd83aaa98a7055cdc55b74bf14d81e559e4797625a9796e5d8deaa43a9021157"
+      "sha256": "00243e33aa55cf3ec6808de0905889615c88a8788eeec5ada2619cbbca61fddf"
     },
     {
       "path": "kernels/504-settlement-risk-capital-optimizer.kernel.mjs",
@@ -5048,7 +5068,7 @@
     },
     {
       "path": "kernels/797-stablecoin-cash-equivalent-test.kernel.mjs",
-      "sha256": "de6a5d338d3e22fb37b68a9ee9707fc38c51ffe8839c61331e1db4f69579f3c0"
+      "sha256": "11c23bbd8c485162d47effc5973ecbf8c6a5775a90d5f725bbf9c9ebb3660181"
     },
     {
       "path": "kernels/797-stablecoin-cash-equivalent-test.mutation.json",
@@ -5192,7 +5212,7 @@
     },
     {
       "path": "kernels/art-09-dora-incident-classifier.kernel.mjs",
-      "sha256": "34a97e2f8bf698256758e5a961ca48865bc61479195b7fe14a950d2761f10bfc"
+      "sha256": "43aa657784cbfc8def80627323ed1ef6b23af868e51a9511fa96dd1af23d0610"
     },
     {
       "path": "kernels/art-10-amla-transaction-typology-risk-scorer.kernel.mjs",
@@ -5564,7 +5584,7 @@
     },
     {
       "path": "kernels/art-183-irrbb-eve-shock-calculator.kernel.mjs",
-      "sha256": "688cc0519d212cdc48f08b6a4d5ebce07750de7562edc9abad7f91202ba38bf9"
+      "sha256": "1034fa6e9f4c70c2c877001bed596482b32e9970fe067c9b33c6481b156224ff"
     },
     {
       "path": "kernels/art-184-irrbb-sot-eve-evaluator.kernel.mjs",
@@ -5736,7 +5756,7 @@
     },
     {
       "path": "kernels/art-218-qm-points-and-fees.kernel.mjs",
-      "sha256": "bf3100793d1d3480208df28e8a6e20238cb59334219cb7f49cfaf7d75995b726"
+      "sha256": "36f84e7ba68624513c874bfd09a6592f8744cbbdfd72f7331d1ab4e3b82aef3d"
     },
     {
       "path": "kernels/art-219-qm-apr-apor-spread.kernel.mjs",
@@ -5768,7 +5788,7 @@
     },
     {
       "path": "kernels/art-225-va-funding-fee-residual.kernel.mjs",
-      "sha256": "0a2c6c768159e004a4be516f27462520d1e1459d4323169d1530a336a0172053"
+      "sha256": "52839265deb24dc2be97cf5989b855943fd76cb4f12f9b388b697b74f4ea2007"
     },
     {
       "path": "kernels/art-226-mismo-uldd-ulad.kernel.mjs",
@@ -5916,7 +5936,7 @@
     },
     {
       "path": "kernels/art-259-compute-multilateral-netting.kernel.mjs",
-      "sha256": "b7089aa25886b5b582762b25cc7ac53e5df80ad74303d473ee1f0a86788e6b9d"
+      "sha256": "6ed47405352444d2e98f9b7fd5486afed2ced49a686e5d5dd65ef7e0e7b02e75"
     },
     {
       "path": "kernels/art-26-x402-payload-decoder-flow-simulator.kernel.mjs",
@@ -6072,7 +6092,7 @@
     },
     {
       "path": "kernels/art-29-dora-readiness-diagnostic.kernel.mjs",
-      "sha256": "2fc2a970c1e7b9f554cbc414c18f307b5b950e11931a9861c342ced9253b8f71"
+      "sha256": "60afff10bf20db3f84bbb918b826cc33dbd081201ecbd6ae81b1e02689a813fc"
     },
     {
       "path": "kernels/art-290-check-linea-l2-finality-window.kernel.mjs",
@@ -6108,11 +6128,11 @@
     },
     {
       "path": "kernels/art-298-aca-affordability-safe-harbor.kernel.mjs",
-      "sha256": "517e7ad37c5723b7df461c5830be597d989342422f3c60cad22e15cdcd8d7695"
+      "sha256": "22a80b6d301b03e2e72fdd148358f2ec4855bbfe907d845e7a5d8d4c42c5edfd"
     },
     {
       "path": "kernels/art-299-aca-esrp-exposure.kernel.mjs",
-      "sha256": "d07a15cc7c7b3da43db92b15595249dcb3e8a81ca73d2e0144172de35b6e410e"
+      "sha256": "b09182f4db191bb14731f80b99b1c0c82c053e534fcecbdaacc2030fce856eca"
     },
     {
       "path": "kernels/art-30-agent-commerce-conformance-validator.kernel.mjs",
@@ -6604,7 +6624,7 @@
     },
     {
       "path": "kernels/art-428-cyber-incident-clock.kernel.mjs",
-      "sha256": "6bbd5af5d5a8f8a001a6b5e62fde257a5a22943d218e038ce6c4ae78bb142c8e"
+      "sha256": "6f5bc263adbee20aed06ee695f06ca5b2cd0590c13964315d6c5c68803d210e9"
     },
     {
       "path": "kernels/art-429-var-backtest-traffic-light.kernel.mjs",
@@ -6624,7 +6644,7 @@
     },
     {
       "path": "kernels/art-433-call-report-rcr-capital.kernel.mjs",
-      "sha256": "c62ba6456819dce8756770a395024a9508cf9685dd9d3ca1409ebe2d6e01546c"
+      "sha256": "fad4a486bb246337f3bb0edbf3bf5a386ff79d704fbedd5fed54c4891a7a2a6a"
     },
     {
       "path": "kernels/art-434-call-report-edit-check-gate.kernel.mjs",
@@ -6768,7 +6788,7 @@
     },
     {
       "path": "kernels/art-467-dora-incident-classifier.kernel.mjs",
-      "sha256": "2f4fe65161e59aee68e9609258e251c1a571a671f2167a00a2d0dc1c514ac4a7"
+      "sha256": "21b86de2652fef9679bd836389347b59d3a8d622d7bc5f513c87d3be82b6335f"
     },
     {
       "path": "kernels/art-47-arc-cctp-transfer.kernel.mjs",
@@ -7088,7 +7108,7 @@
     },
     {
       "path": "kernels/art-538-custody-segregation-ratio.kernel.mjs",
-      "sha256": "8791e2f24a2de92cbb8f32606cebc9fae0e42650fa20eecd57129ecd6c2fd8a8"
+      "sha256": "6b260d49e8551ee7a721a44e954c6426d4b49da1bd80cb8b3e6275a40f6621e8"
     },
     {
       "path": "kernels/art-539-asset-liability-coverage.kernel.mjs",
@@ -7100,7 +7120,7 @@
     },
     {
       "path": "kernels/art-540-por-liabilities-composer.kernel.mjs",
-      "sha256": "563cc673f35c6b1c66e152e11a07460a4cfa55b51028b1dcea2c42733e1b10c5"
+      "sha256": "2f155ddcfaf876ce25ccca338448ea0f737de117f93505610c094719fb2260f3"
     },
     {
       "path": "kernels/art-541-best-execution-recompute.kernel.mjs",
@@ -7448,7 +7468,7 @@
     },
     {
       "path": "kernels/art-618-naic-clo-rbc-factor-calculator.kernel.mjs",
-      "sha256": "cb99858043a626cef3ee2982c902f5dc20456fe04034d70adf63b9a8177fd864"
+      "sha256": "b276ab0180f43c84228abc5e3ef91dac0d7b208f6e1288fa5a620a7dee6a3a21"
     },
     {
       "path": "kernels/art-619-ccd2-aprc-annex3-recompute.kernel.mjs",
@@ -7560,7 +7580,7 @@
     },
     {
       "path": "kernels/art-654-perp-funding-implied-yield.kernel.mjs",
-      "sha256": "1a7986042035938b1d91987d97e2c17a6b36146d4c214dbc02ef5507d324ebab"
+      "sha256": "6ee0d050b5c6e4c5a6ae0c810f27c501b63394cbe92a517b8b2654aab514b840"
     },
     {
       "path": "kernels/art-655-publish-market-mark-head.kernel.mjs",
@@ -7568,7 +7588,7 @@
     },
     {
       "path": "kernels/art-656-derivatives-margin-workbench.kernel.mjs",
-      "sha256": "12fe0722a13260d84d8ad2e4644effe9aae35bb42957be78c22392364d0eef53"
+      "sha256": "4fbd2e5c7c21a3b59ceebca274b7a1b752db9611c3d86cd80e2242494ea5da2c"
     },
     {
       "path": "kernels/art-657-forecast-accuracy-scorer.kernel.mjs",
@@ -7732,7 +7752,7 @@
     },
     {
       "path": "kernels/art-699-x402-permit2-evidence-recomputer.kernel.mjs",
-      "sha256": "0c36a136f75d75a9dbc83a6d6230e082a4d33eb3fb43c2c52de58b9dcc2b39f9"
+      "sha256": "c2895e7c77861730a6f1f61a60112007f1900a756740e836b72b33afafcca12a"
     },
     {
       "path": "kernels/art-699-x402-permit2-evidence-recomputer.mutation.json",
@@ -7877,6 +7897,10 @@
     {
       "path": "kernels/art-756-sales-ote-commission-analyzer.kernel.mjs",
       "sha256": "43c1924980d70e686d9a6f5c9bc05f1040fc5530cd6f31f7fb7f56b866430416"
+    },
+    {
+      "path": "kernels/art-757-dual-career-household-optimizer.kernel.mjs",
+      "sha256": "8f5b2da9598d9189d358d6b204ef11fc72a93d36b073efc724f321913b4f5093"
     },
     {
       "path": "kernels/art-758-hdhp-ppo-break-even.kernel.mjs",
@@ -8032,7 +8056,11 @@
     },
     {
       "path": "kernels/art-807-erc3643-transfer-decision.kernel.mjs",
-      "sha256": "8414998d60f89bb7841e516b0d9fedf7aa8038973a47ecf91876fc8105c6f899"
+      "sha256": "e9129dad58541f1aa86887c5e2f34a4a6fe5bf02c03af8797fb28a4cc5d802c0"
+    },
+    {
+      "path": "kernels/art-807-erc3643-transfer-decision.mutation.json",
+      "sha256": "2e20b344d8adeaa4dcf8bf61a44e5b4af60980ef890a634ce73431e4d29069c7"
     },
     {
       "path": "kernels/art-809-check-reserves-cover-outstanding-private.kernel.mjs",
@@ -8231,6 +8259,14 @@
       "sha256": "e85d6bf7a77f232f5abd1634ba2c1b56fdf0bb46db01403dc6bf55e317bfe718"
     },
     {
+      "path": "kernels/art-862-recompute-book-mtm.kernel.mjs",
+      "sha256": "282bc83d63d6c240cf2b1abffe44fb0ad446f9a055b47b3ad1c03fac75f35bb3"
+    },
+    {
+      "path": "kernels/art-864-uk-crypto-application-clock.kernel.mjs",
+      "sha256": "9fefbdbf948504e631723c956e6b92e9c870111013baf9d3cc8f640f4e2490e0"
+    },
+    {
       "path": "kernels/art-87-iso20022-pqc-readiness-checker.kernel.mjs",
       "sha256": "6e468a348055e83bb98d072b1f2879af2e98a5d8fcca76f119320f136edc0955"
     },
@@ -8368,7 +8404,7 @@
     },
     {
       "path": "kernels/fixtures/503-canton-tokenization-readiness-diagnostic.fixtures.json",
-      "sha256": "3bdba2208c65abe327b311a80407230bbce39e292f46275fbed773dcefd60fba"
+      "sha256": "a9c770cb462e11366297222809a81859adc0e4ff0c633ae2a8b0a22f4e0b1800"
     },
     {
       "path": "kernels/fixtures/504-settlement-risk-capital-optimizer.fixtures.json",
@@ -8504,7 +8540,7 @@
     },
     {
       "path": "kernels/fixtures/797-stablecoin-cash-equivalent-test.fixtures.json",
-      "sha256": "5f582e1ff53130d17f0bd0e2ea8c22573fcb9150d69f4093fda19d5aa2066f3c"
+      "sha256": "fa7c7c250d3912f55a802a0f5ee819c7b0e5d0639885cdded36f893a8bddba86"
     },
     {
       "path": "kernels/fixtures/798-assess-sandbox-application-readiness.fixtures.json",
@@ -8664,7 +8700,7 @@
     },
     {
       "path": "kernels/fixtures/art-09-dora-incident-classifier.fixtures.json",
-      "sha256": "ad7b1800b311c2bc1edfa74c5fdd89cd1a037e5c45dead8c764b1f5c57c6ebe7"
+      "sha256": "ed820e125ec60a53c20279ac39fd696305fcf576fcbfe39e2e9fa926050dc071"
     },
     {
       "path": "kernels/fixtures/art-10-amla-transaction-typology-risk-scorer.fixtures.json",
@@ -9036,7 +9072,7 @@
     },
     {
       "path": "kernels/fixtures/art-183-irrbb-eve-shock-calculator.fixtures.json",
-      "sha256": "da2606b6da32dcc089981dec958129be377d5a40af3c3addfb2411d548de46e1"
+      "sha256": "9ded22c395eea04821002cb9aef12a034dd31e2b186825c44fe4207db3c42e63"
     },
     {
       "path": "kernels/fixtures/art-184-irrbb-sot-eve-evaluator.fixtures.json",
@@ -9188,7 +9224,7 @@
     },
     {
       "path": "kernels/fixtures/art-218-qm-points-and-fees.fixtures.json",
-      "sha256": "e24bd157275c7d1a91136313c6e65f169d3551d6cd3d20b8395f8014807243db"
+      "sha256": "1173fa47209b9d34ec3a8aada8193843b23628aaff0dc637d9a2e7927e9e1d41"
     },
     {
       "path": "kernels/fixtures/art-219-qm-apr-apor-spread.fixtures.json",
@@ -9220,7 +9256,7 @@
     },
     {
       "path": "kernels/fixtures/art-225-va-funding-fee-residual.fixtures.json",
-      "sha256": "762c04a61c9c360ffa8493cdcd649758e9b6c9a37262b9969b32ad3e9e7d5727"
+      "sha256": "55430004f690610b45fe675bc1323edaf726e3996c9bd7c293d799bb57d4db01"
     },
     {
       "path": "kernels/fixtures/art-226-mismo-uldd-ulad.fixtures.json",
@@ -9368,7 +9404,7 @@
     },
     {
       "path": "kernels/fixtures/art-259-compute-multilateral-netting.fixtures.json",
-      "sha256": "ea1b539220c28b856ad38dcb4eb1647c5dd42f6d2e8f59441c14718f38f313b9"
+      "sha256": "662f3a92d408bbff989926f2390bbd47f2af636953b8100fba5b746ec41e9e0c"
     },
     {
       "path": "kernels/fixtures/art-26-x402-payload-decoder-flow-simulator.fixtures.json",
@@ -9504,7 +9540,7 @@
     },
     {
       "path": "kernels/fixtures/art-29-dora-readiness-diagnostic.fixtures.json",
-      "sha256": "cf23ee76b5ccc15118b1736a1723d05e861637b0de4576c5f0e6bc3f7a2a1ac2"
+      "sha256": "9a50a6dc5b9dc627d442361413bc0e2cc1455665280c8764a6887b6842f6a562"
     },
     {
       "path": "kernels/fixtures/art-290-check-linea-l2-finality-window.fixtures.json",
@@ -9540,11 +9576,11 @@
     },
     {
       "path": "kernels/fixtures/art-298-aca-affordability-safe-harbor.fixtures.json",
-      "sha256": "6a7858fbe2c6bbba995f324a3c85bad452e0307855cad5615d7d60a76db79f8c"
+      "sha256": "0685ecd4d425699526c1c4580f335db876505d4f37e04044541eacea10c2c186"
     },
     {
       "path": "kernels/fixtures/art-299-aca-esrp-exposure.fixtures.json",
-      "sha256": "954e35a915322a8321ce5a6b1df439e346b08fd759bfe0dea12ad7af03bc8e6b"
+      "sha256": "204f45d8ce883ee367e1fcf7f065147f95df5e7eb11feadc6ef8b3e933561d81"
     },
     {
       "path": "kernels/fixtures/art-30-agent-commerce-conformance-validator.fixtures.json",
@@ -10052,7 +10088,7 @@
     },
     {
       "path": "kernels/fixtures/art-428-cyber-incident-clock.fixtures.json",
-      "sha256": "143d63031c52b64b0bea0f97a34d96b9050bae14254644633b97892afca2d9d8"
+      "sha256": "8bffb313c7d36365d641c757218948ee697df8c45f3aa279caabe101f11bf3f2"
     },
     {
       "path": "kernels/fixtures/art-429-var-backtest-traffic-light.fixtures.json",
@@ -10072,11 +10108,11 @@
     },
     {
       "path": "kernels/fixtures/art-433-call-report-rcr-capital.fixtures.json",
-      "sha256": "1b07a4a5453f021d5439a26c510bffb7051beb0e8f61c3d426b876369961c60b"
+      "sha256": "abfee47264b64ebd425e5a628f82efd5ae7488682d888549934268e31caf0149"
     },
     {
       "path": "kernels/fixtures/art-434-call-report-edit-check-gate.fixtures.json",
-      "sha256": "6ab3ed96784374473d221723369cced91e95699aadd36b3a756b0c2600556b6e"
+      "sha256": "f9b118397640f674c0bb16fea7f7dd8aa6f89c87810ead021ef1dc08e95377b6"
     },
     {
       "path": "kernels/fixtures/art-435-bhc-schedule-hc-balance-sheet.fixtures.json",
@@ -10212,7 +10248,7 @@
     },
     {
       "path": "kernels/fixtures/art-467-dora-incident-classifier.fixtures.json",
-      "sha256": "c4bbd35a22b65f557b5b506eb43c33377412c765a89e8db5ccc116bf13728dd3"
+      "sha256": "75a11d89da2e0cb5f2db6c9b347799d6b7d3d3933a2f2cb29c9983f2a6e4ca43"
     },
     {
       "path": "kernels/fixtures/art-47-arc-cctp-transfer.fixtures.json",
@@ -10512,7 +10548,7 @@
     },
     {
       "path": "kernels/fixtures/art-538-custody-segregation-ratio.fixtures.json",
-      "sha256": "08b7e8c30be48e290e18ce649e109d5a402e47ee946f4fec5c3d41d4faf3cdcb"
+      "sha256": "52e29d57a794d0ce3160b035cb57d64ad1534bef21603d4ac8539c9f93ee5bf6"
     },
     {
       "path": "kernels/fixtures/art-539-asset-liability-coverage.fixtures.json",
@@ -10524,7 +10560,7 @@
     },
     {
       "path": "kernels/fixtures/art-540-por-liabilities-composer.fixtures.json",
-      "sha256": "a4d0583c3fc87ca31848094c3962c1119c83a33fc7dcff03fc50e86f90538ac8"
+      "sha256": "04be52104e225681a3a957721879bb9f4491520d5673ff5202a5c2057ca267de"
     },
     {
       "path": "kernels/fixtures/art-541-best-execution-recompute.fixtures.json",
@@ -10840,7 +10876,7 @@
     },
     {
       "path": "kernels/fixtures/art-618-naic-clo-rbc-factor-calculator.fixtures.json",
-      "sha256": "e32d3168cc36c1bbabbb9aaf03c87caf3c2abfb5596c0d2081c8233064d71150"
+      "sha256": "35e6a4ed9fc611f87729bc04a86c9a9ddd79fc61f1278717e045d0223ad3847a"
     },
     {
       "path": "kernels/fixtures/art-619-ccd2-aprc-annex3-recompute.fixtures.json",
@@ -10940,7 +10976,7 @@
     },
     {
       "path": "kernels/fixtures/art-654-perp-funding-implied-yield.fixtures.json",
-      "sha256": "628e3715fd003126895920f054e64a7ac226fe0fe3fe2a1a35b149b07f976542"
+      "sha256": "169391c687ef4e56787da0ca9715042abfcd894b0ef07e65811fa704427f2358"
     },
     {
       "path": "kernels/fixtures/art-655-publish-market-mark-head.fixtures.json",
@@ -10948,7 +10984,7 @@
     },
     {
       "path": "kernels/fixtures/art-656-derivatives-margin-workbench.fixtures.json",
-      "sha256": "dd9fe8651b223da5b33ab3e9539865ca1ae039b5bdca83c378841b68edda85a1"
+      "sha256": "634c76b0735a463cdb65ce895b4dbc54d80be51660a29a08d3d312e66ce025fb"
     },
     {
       "path": "kernels/fixtures/art-657-forecast-accuracy-scorer.fixtures.json",
@@ -11239,6 +11275,10 @@
       "sha256": "d1ec4719028d90b8ec66702e9972422636351bfc6816837ae43b3f0cddc1cf72"
     },
     {
+      "path": "kernels/fixtures/art-757-dual-career-household-optimizer.fixtures.json",
+      "sha256": "708d53bcc211f0c1688d225e9b0524f13cb681edb9a2af308d6bf7a54c80815c"
+    },
+    {
       "path": "kernels/fixtures/art-758-hdhp-ppo-break-even.fixtures.json",
       "sha256": "047671f867980f160859692916357cecb935808926c237585a0b180be13ed4a7"
     },
@@ -11368,7 +11408,7 @@
     },
     {
       "path": "kernels/fixtures/art-807-erc3643-transfer-decision.fixtures.json",
-      "sha256": "45edc7b47a66026833f0982ae1295fa781b431b7e70fbc2ada2ce4e652e845d2"
+      "sha256": "7bd9a2215d036008c3622d70acc12a74e2eccf4aff926690330aaa8802e2f871"
     },
     {
       "path": "kernels/fixtures/art-809-check-reserves-cover-outstanding-private.disclosure.json",
@@ -11543,6 +11583,14 @@
       "sha256": "a5e0a4d3a722cfd024534b1932578c5b8f4be2cb7d7796d2f7495bd517730709"
     },
     {
+      "path": "kernels/fixtures/art-862-recompute-book-mtm.fixtures.json",
+      "sha256": "61159de1aba4ed6cbd6570dbda8552b73a142061b345a5c04653ed8ab5c4160e"
+    },
+    {
+      "path": "kernels/fixtures/art-864-uk-crypto-application-clock.fixtures.json",
+      "sha256": "fdd5145ba2803ba406b19f31861b291f049f959898861ff332f06d694f6eb505"
+    },
+    {
       "path": "kernels/fixtures/art-87-iso20022-pqc-readiness-checker.fixtures.json",
       "sha256": "4d70b245c25a57efc03ce069fe8f3d51d961ddb716cc254db23af726bc33db9d"
     },
@@ -11600,119 +11648,175 @@
     },
     {
       "path": "kernels/fixtures/compute-proof/503-canton-tokenization-readiness-diagnostic.receipt.json",
-      "sha256": "f8067d20b576ac0034dfef9a5bc8c84736307de2b6143d90994aec154eee999a"
+      "sha256": "ecea3a698ff9fa3d0d6c01e41d35f45dd8738fb24f05d4e83bc2ff879ba7974f"
     },
     {
       "path": "kernels/fixtures/compute-proof/504-settlement-risk-capital-optimizer.receipt.json",
-      "sha256": "8a78adfe0e14ca754aca6b6997fb901851b04f51f978c99d0a242a8a66b60f90"
+      "sha256": "4e173ed120439ed2239c30be24dd7e8db43db0cf0b0ba9335b80f385176bd45c"
     },
     {
       "path": "kernels/fixtures/compute-proof/505-tokenized-collateral-eligibility-checker.receipt.json",
-      "sha256": "2f0adb0fc5acadb70912c4fa09744ae42ffa2b2034ddb7af4823ba694f3600a0"
+      "sha256": "1dc4a7ac944ccc9d86f8ca5f1ebb846f9fe7e7b9d3aadcb13307204f1e7746c9"
     },
     {
       "path": "kernels/fixtures/compute-proof/506-onchain-cash-leg-finality-checker.receipt.json",
-      "sha256": "2ccca472f31b6e4362ef2f02499f0cc6073fb8b3c2e353fdcd6b160b21ad1149"
+      "sha256": "15160600ddee466376bff0d89d4302511b0314a729a83bcb980853b6768ec00b"
     },
     {
       "path": "kernels/fixtures/compute-proof/507-canton-dvp-atomicity-validator.receipt.json",
-      "sha256": "11cdfb24152bc019a16573159d9aed8569423a90d80400b3531f5ee6ce4cb022"
+      "sha256": "e24e6b9ce5da75b1b999b3df1aaeaf2d91f0597fbb9d54b4311f7234f996b3d5"
     },
     {
       "path": "kernels/fixtures/compute-proof/508-repo-haircut-collateral-calculator.receipt.json",
-      "sha256": "621ab0ef925286f4dbc67283fae1a93d6e31168f8369b49c0c42de9654f57572"
+      "sha256": "cefe346413f28787cc08143d5dc2f4b3cc3ee93a07367643212e81eed7e6404e"
     },
     {
       "path": "kernels/fixtures/compute-proof/509-canton-party-allowlist-validator.receipt.json",
-      "sha256": "94c6fe554482cf3b296929c30a4798859190bf877481a97ebec338fc969c4e73"
+      "sha256": "b36d292da85dbae25938c7919cda3e641d698c400f18d20eaf6f3cdf8a45cbe3"
     },
     {
       "path": "kernels/fixtures/compute-proof/510-digital-asset-regulatory-classifier.receipt.json",
-      "sha256": "6ee4e96346398e02b2766a1a92af8701b1ef0512de0ed4364e49ea76162a1ca0"
+      "sha256": "25d525431c9685061348b75240b5d95e422a2fab54104a5d0f03055a1ead5ac3"
     },
     {
       "path": "kernels/fixtures/compute-proof/511-multi-currency-pvp-validator.receipt.json",
-      "sha256": "26fe20c4e1e3c65dcf8cd595025889f6caca1b162c530333c10933213491d2b6"
+      "sha256": "9e97c4f21577450116386b2c89cac806c1a8e06ff4eeb9e4f49c1b88710f134d"
     },
     {
       "path": "kernels/fixtures/compute-proof/512-tokenized-security-lifecycle-validator.receipt.json",
-      "sha256": "abd17cef40ad3937dc35a3115660d70994675ced7ab6b2ce74123eb579c19e91"
+      "sha256": "c7500108205160f03cabb4c3496058aafe0c35f2971b97d45abf9a11d842ca7c"
     },
     {
       "path": "kernels/fixtures/compute-proof/513-margin-call-collateral-mobilizer.receipt.json",
-      "sha256": "7cf467e8f6c52fe08925935eab0914ea662d92cb4ccd99ff838ed6dcb6aea438"
+      "sha256": "6d936f6b0a3ff4172502a27bd6bbc09f292d2677d09fa422680744a67d9e9cae"
     },
     {
       "path": "kernels/fixtures/compute-proof/514-tokenized-fund-collateral-validator.receipt.json",
-      "sha256": "ae5939ccaadaf86c98aced0883f2c47b8a815a7a8e951ad3d0b6e507cc6b1ddd"
+      "sha256": "e062155f442d36dc89ba0d5fe467679d5f6cadfabbc748c7f7721e01e5ac2468"
     },
     {
       "path": "kernels/fixtures/compute-proof/515-collateral-swap-eligibility-validator.receipt.json",
-      "sha256": "e3a431d8566b7dbc9bb6098363c750fbc64c0ad372fd6a119dda2672db61cbd4"
+      "sha256": "6fe5f89182cc41ade38e75faa3c3d2665689780c4aebe693ee8b62432222e6bc"
     },
     {
       "path": "kernels/fixtures/compute-proof/732-borrower-escrow-auditor.receipt.json",
-      "sha256": "2d1aaf40790cfe4d453193d68229a3358341dd31a23bc92c2edd1412509b23e2"
+      "sha256": "1587b754c1bcce50637e4ddece5c0a835af6cfe16645869ff906a20b8582b8e1"
     },
     {
       "path": "kernels/fixtures/compute-proof/733-servicing-compliance-clock.receipt.json",
-      "sha256": "22ed2c57d80e11e29c56f85fff49e858ad154a1f6469dd82632f5cb7e512f4ba"
+      "sha256": "7be4c6cfd187516e05a92a359d1af9621b40a9a1577f387493a96136f70811dd"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/783-emv-mpm-qr-validator.receipt.json",
+      "sha256": "6fcf28ff75263df61a2a876c39d0b139a920b615f6fee6e56b4313f877669bce"
     },
     {
       "path": "kernels/fixtures/compute-proof/784-cbr-data-return-validator.receipt.json",
-      "sha256": "e247890f8f04c29404e0f7d8be78021db26083e70b2f2358cc3eba8a74780902"
+      "sha256": "af999fd2462139a5b7f502570f2bf8349e0326baf2c67d4ea17179286165d05f"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/785-qr-golive-readiness.receipt.json",
+      "sha256": "6819a6e26f6eeea8ea6cad9c4e5f42d9e823fd86676b1a5562a43883dd411c3c"
     },
     {
       "path": "kernels/fixtures/compute-proof/787-corridor-cost-averages.receipt.json",
-      "sha256": "c6351a8569b550c4ce1af95a7cb208f785b5711cfdc4de76e2aea431ad669f56"
+      "sha256": "daae77903b5b321caa26695363f6270bb9158fd87e92a414ef52ed3e77f6a413"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/790-event-position-limit-check.receipt.json",
+      "sha256": "3880c6171462ad57e1ae276afff134477629217ebfddad0753a1cd2b78042561"
     },
     {
       "path": "kernels/fixtures/compute-proof/792-curator-vault-cap-auditor.receipt.json",
-      "sha256": "5a025543244fb74399273172dc0092d1b8c7037d71255d8e40c1c922cdabe208"
+      "sha256": "efaf95bd1eb70d95adf94dd5ff87fd74f6ab448bee24a0cfc4ffc1c7d5e01576"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/794-event-fee-recompute.receipt.json",
+      "sha256": "541fafa4e8b7c2a4d91b796fa5b5eb5e9f7869c49db028b5418e6478e7881195"
     },
     {
       "path": "kernels/fixtures/compute-proof/795-stablecoin-refund-dispute.receipt.json",
-      "sha256": "9c6287b8f5857ab0d19b5f4390083fc782daca8d19a980d1035197373a3d7293"
+      "sha256": "8f21824d83f51da9699faf57a4f5ecdb174e7ab64157b0769a857f7e72fdfa79"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/797-stablecoin-cash-equivalent-test.receipt.json",
+      "sha256": "8a466cc005cbd3284538aa1fed2c4fdfee3b23f0b6fde25b0e793d0315004b8e"
     },
     {
       "path": "kernels/fixtures/compute-proof/806-event-contract-terms-lint.receipt.json",
-      "sha256": "a1f2df91ccaed8c5d1d5e190832c0756f9af9b47666e3719aa5d0ec7afbe404b"
+      "sha256": "55f718b383fecd8a9fc3b3ecbdfe3207919284254416d43162b7fa975198163c"
     },
     {
       "path": "kernels/fixtures/compute-proof/808-lst-share-rate-reconciler.receipt.json",
-      "sha256": "64ecd8f0d9ee9a7b6ef39276df74d0d0f87746b3da215b1c49abc6b95fdf93ec"
+      "sha256": "0dc794f171ee6624debacec9347f358e6bdb0dd4cdc82185caa566322f6d9a36"
     },
     {
       "path": "kernels/fixtures/compute-proof/812-eth-staking-queue.receipt.json",
-      "sha256": "1ff69bf53edda811ae40ac1c36991ea0120d2a8647820b337cff48704cd22c27"
+      "sha256": "8dcfe223b61409f721502ee33613a05923861d86105c20249a39e1589c74e16a"
     },
     {
       "path": "kernels/fixtures/compute-proof/813-eth-staking-accounting.receipt.json",
-      "sha256": "ba5b9d25db613562c823d10c05c0f4fe3d62400f0c2fbd2c86f97323c012e767"
+      "sha256": "b5183319365495e429140662e66490978fd190f6644fba4d2f09d6ec879d4f08"
     },
     {
       "path": "kernels/fixtures/compute-proof/815-eth-fee-market.receipt.json",
-      "sha256": "ac1ed206955b460ab9a2399ed9bbe882bdd2c2f27ac8913afabcc144909ce89f"
+      "sha256": "5cf4b9e2a0cc28f2c9e199b06bd26cad2744e265a26151a5c50708d0662f73b9"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/817-eth-l2-stage-classifier.receipt.json",
+      "sha256": "54109d6daf2c1b16e777b095427cf4f4dc6e5ec874b05909da70bd4c2fc4574a"
     },
     {
       "path": "kernels/fixtures/compute-proof/822-zcash-supply-check.receipt.json",
-      "sha256": "da57476f286c2a07ab3416e7fe13761da37fb87a9114e52c7cfec64244564cdb"
+      "sha256": "b32128a1b6ae2599f799243d3722116a9fc93797977086ce3f5a0953e27ae4b5"
     },
     {
       "path": "kernels/fixtures/compute-proof/824-zip317-transfer-fee.receipt.json",
-      "sha256": "6a9f04663cdc28d2a54219b14f2f07678358b365528bb863a7d68e14b9ce3dbf"
+      "sha256": "3a838cb9b82d11149147f9b0f31f855714ac317d3bb61d3bd7f7cecd7defdd37"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/825-reconcile-ucp-checkout-totals.receipt.json",
+      "sha256": "c78e91121b3801f1514414ff610f00c6eb4baa28f3deaac0c62e049278c99252"
     },
     {
       "path": "kernels/fixtures/compute-proof/827-agent-cred-class-matrix.receipt.json",
-      "sha256": "86bf533519ab296f690357b33370a878350867826bcd06594e9f35869b222924"
+      "sha256": "9e96b5305a6d40c0e3e169f5452b7a3606a587b26022cd1f0658c637a3fd4654"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/829-safe-tx-hash-recompute.receipt.json",
+      "sha256": "8257f7296c577d6dc6db35d739fd236d343d0b9cd23d3198e9c12565f6fbe185"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/836-payment-services-activity-classifier.receipt.json",
+      "sha256": "adf9e452a369dcd06717354c5e27be7efe4cc741cc6c545d8266ae397dd3231c"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/838-control-frequency-sample.receipt.json",
+      "sha256": "168b30e3100b704a147ebf9bdf21d4bc77153532904c954e9db042d824661b68"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/841-planning-materiality.receipt.json",
+      "sha256": "3b51451ea3b00bf8b9ccef96050037dfd05e108f39c92068ea11a4894433f1c4"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/844-workload-identity-claims.receipt.json",
+      "sha256": "8bd6f1d9fadb50dadbf992ee7937528c02f5d024e17f500cb40bd9ea25d76822"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/845-je-period-lock-gate.receipt.json",
+      "sha256": "8520072f9f09d2c1b27b1d0280aeede16044c51254ddbfeaf450374ed1a0c02b"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/858-fill-quality-summary.receipt.json",
+      "sha256": "4924aee6fb4caff49862c43bbc7c9c837484393c844fb63e7f03900100ffc93c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-01-ap2-mandate-chain-validator.receipt.json",
-      "sha256": "191e90badc75424561f70fa52655d9eefb54c72fd2b7b54b7d50abc815327e48"
+      "sha256": "550bbf69fe7b87542e3b2bd0cffd4f58444dadead4665ba97f31a128c97a2c58"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-03-x402-settlement-modeler.receipt.json",
-      "sha256": "0799a01a44b3f6ee1b57f5384c9a269b95798ced4e6c4aa977ed75cf77d1faed"
+      "sha256": "ac0f07a5e18428c0947d47a3eb56d7fd4ed82966593d7525b6721046aa6fb1ac"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-04-agent-identity-attestation-checker.receipt.json",
@@ -11724,835 +11828,839 @@
     },
     {
       "path": "kernels/fixtures/compute-proof/art-06-genius-act-reserve-attestation.receipt.json",
-      "sha256": "1cc2e16b7770120fb58a5b9b337cb3d7b80c8eb819d391e3d52965568acc05b8"
+      "sha256": "b0bbdf2a03be5fda108d6976c4424f864d3cfd5f9a0d0732fbf4c199becd64be"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-09-dora-incident-classifier.receipt.json",
-      "sha256": "b00db0c98a79520cd04b7b6bee7648a78088398a3ff0d052d85d81ef31806db9"
+      "sha256": "a06fa4b1791d7eeed395bbbc224f1e8a6a42c0cab79768b49c367f36658e1977"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-100-mica-casp-authorization-readiness.receipt.json",
-      "sha256": "523dae5f81eab7f4989968c5895e7b55d62c916a1683d0b29a29b08e01b68ad2"
+      "sha256": "1e12e55dfdcb44c3d3bea12a1acdf55a62b202083859b854def2fdfa6882eaa0"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-101-mica-art67-own-funds-calculator.receipt.json",
-      "sha256": "311b6b84f85a31ba58389f6038317f3306c2c9801fe610aac2b4c234ed13be60"
+      "sha256": "54bfe0779b4ad771553d292b9cf0e986b628ecf5530af9c672ebd53cb4c18edd"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-102-crypto-asset-whitepaper-linter.receipt.json",
-      "sha256": "c42b093fdc2f4edbfaae9fda44f07d731b431968302266e49fbaec3ac0690604"
+      "sha256": "9c073cb573684bcbc4ec400a9ff28770b7f15241abc44a89026c2385ce65aef7"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-103-mar-crypto-surveillance-readiness.receipt.json",
-      "sha256": "eaffe16193c8ea48be43367aecb75a1f8bf2fbd33c92c3af7aede5e95aed119d"
+      "sha256": "419685baf197f3d3254f5d0cf76dc796907d95c3577d82ce7e45a3c1cda7bbff"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-104-tfr-travel-rule-batch-validator.receipt.json",
-      "sha256": "9fd6744e0ef6bbe17186e7526e5522529e779cce5faf32febc00ff9a3460462a"
+      "sha256": "360d42deeb4fc8fff9d422e165e155e9a9d579f9f16ac38d42441ef212263334"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-105-mica-token-service-scoper.receipt.json",
-      "sha256": "fef843697a12cb508f2339beba2414ccccc2c7a5fd9f44c012e9cdfdae1d5e5c"
+      "sha256": "bfe020c5867403ad5913646ca3e1dbb6a29e57e4e75cbe590b973daf45336e60"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-106-tempo-subscription-reconciler.receipt.json",
-      "sha256": "6e5e61ae87280c153a65aa9a2cc21fa814c7ed79e41bc639967a8c799f6d1ff8"
+      "sha256": "941fab0dd6ac255840e3822add3ced4e551f89d91bb3900a0e7a9feba58872f2"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-107-tempo-gas-economics.receipt.json",
-      "sha256": "ca36f41bd4824360376a7f1fc803f2f03eee5e9451c381e887a82570f68e4fc4"
+      "sha256": "8ea27df9a42ed7a7ff10cbb5443653dcec3557ac1f97eccaf196bce9e9f4a5ed"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-108-canton-selective-disclosure.receipt.json",
-      "sha256": "35eb42f2b56a3bb69c0b6413b29e6c9f036dde7a616090d893ff22fd85253d4e"
+      "sha256": "91933330f3aa0ed0545d5a5cae7408ba1ebd793aad286a0eb8671ebdbe4b80c5"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-109-dtc-tokenized-treasury.receipt.json",
-      "sha256": "33e36032af1752e24b4f47e6c5f3461f17e490ffeaf6f6ee274b3af885d172ae"
+      "sha256": "e1ec76230d81ba3abef9c20037308aa586678ccb157f3ff2ba43624d76b5b796"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-11-vop-batch-match-rate-analyser.receipt.json",
-      "sha256": "8df647be309da0e0f717fa1b69920ced82f65649cd626b13519b217a90e04cd3"
+      "sha256": "26286502d43e368d18e85296313017748ba74c6881f81c9dad90daffb08cfe35"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-110-arc-partner-stablecoin-onboarding.receipt.json",
-      "sha256": "0a637a62a436023db952339305786830cd4365eb6f77a63f2f4713f283e47539"
+      "sha256": "dc0f7ec37bc54acf5b90dbf5dabd60edb98048b36fb49552aea38229b3dc45c2"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-111-arc-corridor-jurisdiction-router.receipt.json",
-      "sha256": "63105173870d4cb84a34bf6510c186221ec503c900348dc02d482d10544b7c45"
+      "sha256": "407c1b718ef4da9512ce982ad163b3ed78b3e79ab665253576b5d5900c93dbdd"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-112-dscsa-transaction-statement-verifier.receipt.json",
-      "sha256": "b518b8b65a68deb848eabfdf294a7ecda99c671d1f496c97c76016e38f604af6"
+      "sha256": "1e64ceb78b32f022bfce8e0ecb1396fc0648b06dd158898e1830e14695cf0cec"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-113-saleable-returns-verifier.receipt.json",
-      "sha256": "6f2fafbf4a760ca2d9b2368ba27b93f8e10b1c02bc702732b36bb4e283ce0a2d"
+      "sha256": "8e03696306ab8a5efc521ad66d0155236ee576d7956179c33d3cca644d5cbdb1"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-114-suspect-product-quarantine.receipt.json",
-      "sha256": "e8933a44fea544d20eef70eaeef48b117b8c8833163faebc4059777efaab91a9"
+      "sha256": "9810d1ac77e445cf37b5116f6abe4c2520c4b9ba62d03bf6320937c176d91fde"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-115-dpp-data-carrier-validator.receipt.json",
-      "sha256": "831a106c6d49790c68e9ade5dba943b0915b957b2ac85b70ffe771039a0a76fa"
+      "sha256": "221905456caadc756c7e0a2b33f0217961b4f1b5890edd6d9aee9261fcd4e7b2"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-116-product-lineage-builder.receipt.json",
-      "sha256": "b74ee6afcffd27ce0e89f17211fed27d1a50f359bfaefb85f7579e60a8c65c76"
+      "sha256": "5cf31851c0cec953f280b4089155f7a7ae10a29fe248b09bc7cb3108e5989093"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-117-product-authenticity-verifier.receipt.json",
-      "sha256": "c5264742e9b29495c9fc9c7fec321144fb943798c9fea7394c7b269497fac9f5"
+      "sha256": "0f92cd385c2333abc1029bedcc4195020018410f2b0ad1815eb8af1295fe14ad"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-118-fsma204-cte-validator.receipt.json",
-      "sha256": "83ac2450acba3007ee542259090a31173e0d0a5363698247f0357b66f38572b7"
+      "sha256": "cb182a77f24935fc40169b68bf378da19b177e5ee49f053bb864761b834f14b6"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-119-traceability-lot-code-linker.receipt.json",
-      "sha256": "9e8ad05425869c850c46525a8da6e8e13b03adce6ed8702516fee682917e2099"
+      "sha256": "174b97d960aae71d316681cd0029813b18586b31b40fe265a0774c2871e263e0"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-12-acp-checkout-conformance-validator.receipt.json",
-      "sha256": "38a4b578e58c684e7947ab2888eaafb967f29be236ec4b481353b5d81f544bc9"
+      "sha256": "041b72c8eb1ff5e189050347ea51c3ec4a8cfcead234072651c4966d5f888e3e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-120-recall-trace-resolver.receipt.json",
-      "sha256": "5904d74746a2f64d5507fa600ca42c758469a80112bfecd3e0c2c8f4fe15703a"
+      "sha256": "9532960b0cb27d4f9c7e35635c24d8b0b2a53935d00321033778d9fc74426646"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-121-document-integrity-anchor.receipt.json",
-      "sha256": "d8e5394a51f4e5e4b1827af8b8b4ace2b09ba33e5743fa0230ca855a623ab34e"
+      "sha256": "c9b27b545a6b695e254c33e762c1acaac7d1d4adaeff1d5734901299f75f2e6d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-122-timestamp-attestation-verifier.receipt.json",
-      "sha256": "f0b30bb2f49875b83f002000b0982af414f8749e820291ab63b4d85cad91aa82"
+      "sha256": "77a22476e7727af0aad8450049f86d7853b457570b974c1b3b3f77253ac77a55"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-123-c2pa-manifest-validator.receipt.json",
-      "sha256": "c740ef8c28ebc27062acd36d5fe690f4d4442f809dbfa5dad668ea012bec3a58"
+      "sha256": "45f9b05aa833d848807ea3cafd075b2e43c7275239645e05432c43731c69c0e1"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-124-content-credential-signature-verifier.receipt.json",
-      "sha256": "4bbbcc3f5f3b23db9fa78706b0326fcf23af3c157ebd4077e7aec1052061c152"
+      "sha256": "f2e3c8d99efe6d09039b9f7431a785b6b9c63b9163fd83c8590ae055ba160c8b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-125-provenance-ingredient-tree-resolver.receipt.json",
-      "sha256": "28ebe3f51dabefcad7969165a5ca2e1a88cf4e3222bddb900485f19ff319067b"
+      "sha256": "3453fbaeecd762183b01fd49992f1e6a6783f49133b123e81a877fd37c306918"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-126-ai-act-art50-marking-checker.receipt.json",
-      "sha256": "85f69097cbc63acfaaaba859321e8946bc21c3c6dd503bf456b6107721a220e6"
+      "sha256": "eb0a5ea825a5a3af9ec9ded4ce2d2ac63cc7a56a77b380a1ea6d0e1fcdabc30e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-127-dual-layer-disclosure-verifier.receipt.json",
-      "sha256": "d07fd17bcfd8e30c8403cd6cd2431139b8a3a976877a6d56aafa4cd2beb15742"
+      "sha256": "07aeb3584d559f4b814994763dcfcadd1221b8aa7a7692c6cb12823d58c06526"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-128-content-binding-assertion-validator.receipt.json",
-      "sha256": "0a7e90563201f22bfdc45df3ef4327cb433fcd83ed4c00b51790ed83269e8111"
+      "sha256": "fa3e4dac8600eaa6deb1bfca465847036ea312c76dfce604a26376a6fed65d4d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-129-webbotauth-signature-verifier.receipt.json",
-      "sha256": "2a62fe09789b63e50c5acd96280a138eee37d49d4f07558ef89ddfb76ef1b88a"
+      "sha256": "8d0c825969a8f7828dcbf247f9fc5a927668f3eea2b8e450309757133788ebda"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-13-eudi-wallet-credential-readiness-checker.receipt.json",
-      "sha256": "4c9adf09296c8184c144407e33f63371dd5db7c5ee0729dff86f2ff70ca07765"
+      "sha256": "2496e36b9b3acffbda06033b0f53ce58c0d78f6bb77707da5c43d59c800df213"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-130-signature-directory-validator.receipt.json",
-      "sha256": "fb391b684a5903da9adda6753ea01eadd5bc67cb42b7091cc02af04a70c23a23"
+      "sha256": "4874ce6c729ebf4a292ed00d41075eaac0c159da0dab2d5f04bab6c245c2c5e3"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-131-signature-agent-card-validator.receipt.json",
-      "sha256": "46547a828ef6988ef55a192fc9f8ac7cb8312dc9fa4ed77ea524d6b4735c95da"
+      "sha256": "7fe5eb2a680171451cc094a5afe58987e5d2740cf33c50b784c94fefed45874a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-132-agent-key-rotation-auditor.receipt.json",
-      "sha256": "8a1f6d1049875cda5a7b3e80cbe40fe2e96fcfe8b6bd6f143bc9dfc353991da2"
+      "sha256": "3742b650617e81aa801304994359fc52869a261b93da624a953589c1379e9f0a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-133-agent-payment-rail-trust-crosswalk.receipt.json",
-      "sha256": "0690282218922b3e967e828239d540a9b9e1eed294b2e6d6282a10908d6886fb"
+      "sha256": "71617732cd1583373dfcdf642bc24ad5f7228a6865814a71c5c1d9d47372c680"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-134-agent-directory-publish-readiness.receipt.json",
-      "sha256": "71c89efb0882252f614bc446e2982776127a4b343b3187790c849c46035e8a53"
+      "sha256": "24910d69cdc51d653dcfdf0f5344850286321a8c7d6f10d9e887f883d45466e5"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-135-cyclonedx-sbom-validator.receipt.json",
-      "sha256": "0b094f5e2f4bef2348bd99afe8637e9ceb7d066569429df0aaf756a6bc3d04c6"
+      "sha256": "8406836c659c990bb2420ff7b59a514f62688f4ba817f11a79ce218b96f1bd5a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-136-slsa-provenance-verifier.receipt.json",
-      "sha256": "87245f5229736f19e1da190c1a532d74cfe2d13b92f4dd974a648f03e2185c09"
+      "sha256": "4513740a8bd39501cc35a2998b34f29d68eacc91913439301558893050530886"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-137-openvex-statement-validator.receipt.json",
-      "sha256": "f4294d8cd2be0b7182ea2df3adb5c8eee7bc22554008f71a91ff6df7d2c088d9"
+      "sha256": "7fd4e78300dddcc89240ee0ea643c93e244e2f7b38bac2abcbfd3c9827f6caba"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-138-spdx-sbom-validator.receipt.json",
-      "sha256": "9bf8ea05193e23e53f223e41545a03b022e0228e8036af48769d796dd8868670"
+      "sha256": "67675a7ed7e655b5a7c2d28c3b8c2a9e7ff293548fd6052fd4df99250d26f487"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-139-cra-annex1-completeness-checker.receipt.json",
-      "sha256": "979e10d31f5efe8dbbf23989273b54782711c9cad8e66f0ca70eaa6308a3ca91"
+      "sha256": "0972c64eecc6c1ff552f6151d53ccf61bed17bac44f88d69e81867ef885541e9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-14-psd3-psr-readiness-checker.receipt.json",
-      "sha256": "0a4a17a10a34383c3c7fdbfd7ce53cef0ccd4aa1fc57847076fa615cbc3f0d56"
+      "sha256": "7e3a6b585ed6cad885fbfaf781ee4fb62c75827385323b35b912ec45257db304"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-140-cra-vuln-reporting-readiness.receipt.json",
-      "sha256": "b377018b90a7c6d568a7526758c823e03b56cf0256b73aac528d69487cbb043f"
+      "sha256": "cc79c190cdc9632af40eff3151408438236e539496fd09d462243dc239725d96"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-141-nis2-entity-scope-classifier.receipt.json",
-      "sha256": "16a10ce9d05ec6c352949d042947ebb7a30fdcf9d47245f473db3329356d58f6"
+      "sha256": "1f575ad2a9ee932a3dde4604f8c8f9b0fd1e7876d026aac695219400dde06b52"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-142-nis2-art21-gap-checker.receipt.json",
-      "sha256": "8019d74d7beb3ef4f0727950e087e1d412a3c98b9b5059c46ae8f811acec7126"
+      "sha256": "a4ee775a4a05856cb9e81b945b3b1d7c54a43cd2147b7fd1263a9d8653616e4e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-143-nis2-penalty-exposure-calculator.receipt.json",
-      "sha256": "4ec72257f8561bd3c48209cb93e2678df059c7647dce75cfa97ffd355bbe0693"
+      "sha256": "2a38510546991a1df096faad4afbae428d12a18c4f590c23c5d712890bf397b8"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-144-nis2-incident-significance-scorer.receipt.json",
-      "sha256": "c43f27b950e9e5ca8a811950582f709759397f0d24c1c6560e0be1f82e8cfef4"
+      "sha256": "471a9c0b08500f83d2e91445dbbd133ffc33b63f79d578d64e05a059cfb4975d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-145-nis2-ict-supply-chain-diligence-scorer.receipt.json",
-      "sha256": "de79a37153ba27bafa3032790ff00055315a5569497a13328239a20fa46f365c"
+      "sha256": "81a9df0993c4bc5c3ca2087c54e7bb4b42b5d338076c20bb957739508c7bf873"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-146-nis2-governance-readiness-checker.receipt.json",
-      "sha256": "fe47d87ec45f4c3788507f8e6dade1dbf534aaf4da8cf605bd4b3a441eeeb31f"
+      "sha256": "f7e3b50e22c2f5f5104b301a1bb2c25fd04f6cb7dce6bd6afa19d43942c2be35"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-147-mcp-server-identity-attestation-validator.receipt.json",
-      "sha256": "00144cd452c1c913e8185a8fb17187570ead8663cefcd4c5044c513bb9d1293f"
+      "sha256": "3b51debb5c319abd6bd573b9aa80b0a26426819f8d38beae74662ba5d1e493e8"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-148-mcp-authorization-metadata-validator.receipt.json",
-      "sha256": "5db35c8878fee7f08f79d93aedf6b6b59aed972a510550ced5b7e5949c507049"
+      "sha256": "48376f438ba96298cefff0a0ef3ab829089703a9487f8ead110a42a9a0968f66"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-149-mcp-registry-entry-conformance.receipt.json",
-      "sha256": "80cef833da7ac64d8cc8498dfa81b46168bceffad380bd7961756fdcd60641af"
+      "sha256": "dd801a7c208e94e650d29a9f1580136cc68dd14f9e9576cae893a3db3833ede8"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-150-mcp-tool-scope-revocation-auditor.receipt.json",
-      "sha256": "0991ec64356453923f0c0d80882e731aa15d02045d7f0f75108842f7dc2f8802"
+      "sha256": "a5c1c73cd6d77dea24972862c14f97409289467272e7dbfebe7841f222c18a15"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-151-agent-obo-mandate-validator.receipt.json",
-      "sha256": "dd7eaea01c4405e7640db7b0d7afc77acd582691896c7419142a99a4f7df698d"
+      "sha256": "a086a9a86b56d58530bc671d0461228b29775043a889811219f20471920d623a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-152-mcp-task-lifecycle-validator.receipt.json",
-      "sha256": "f83d35efedfd8a8d8af1a0f0553a5504d1fece26763f0573f0ed2644bf2452ab"
+      "sha256": "2699261678db5bf2814332101b3aa3bf15c94c777c86dfd6076b508b9a9f27ca"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-153-emir-trade-report-field-validator.receipt.json",
-      "sha256": "8329565659d598eb12f4357925b7396dd4c62946b7d62b49542ba71edcf9e55a"
+      "sha256": "bd749a6f8ed584c0914659c46efed0adae7111f85a2bd7eb49c6d67cdbde1e31"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-154-emir-uti-completeness-checker.receipt.json",
-      "sha256": "afd6b4348b6d570d5e45e5e5ee07cefce35c17a2ef5f665b3131af4dd718645d"
+      "sha256": "8423d66db3d1576281746864f198b83b1111325c79ef5bea7f97aea5a7a3a28a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-155-emir-upi-validator.receipt.json",
-      "sha256": "4a527eeba994ceac1f2e576e21bc55faf708443a655a3424c5038851ac3a59b1"
+      "sha256": "9fb35d9db5a09a70461bfde756df5a9b3c108e7e7b6aad2d91fc7e5dbe3b8b3e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-156-emir-counterparty-pairing-reconciler.receipt.json",
-      "sha256": "aa57d4c391631f21008903e53828e9bbed06760f54c23aa7b1b9fabe9a785a95"
+      "sha256": "c991d7d86f2cece8f6a2d5cf34ebcd065c57758f3f8d2b5d5a3a91870ca0b7c6"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-157-emir-lifecycle-event-validator.receipt.json",
-      "sha256": "d87d9c6dd46111900ea07364ca336af23e12c23a00db6ec7dbcf22462267983a"
+      "sha256": "0267125ae6eb54a6448aaf171a8ea0a269b99cf188f9e8096c6d509b9ca4b787"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-158-emir-reporting-readiness-diagnostic.receipt.json",
-      "sha256": "9ede5eacbf37851d7261899e60b7157cb6df50cd48994a8a1616316e1fb1a24a"
+      "sha256": "a164ac71ffc482b47dac8e03602cb6a0a0833ff6227f2304d8d67bfb0c92c95e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-159-vida-einvoice-en16931-conformance-validator.receipt.json",
-      "sha256": "6e1f08731af354382bb471336695155285635a35853b1e450cb43ac86d733320"
+      "sha256": "f715b9bad1266c7bff309372bcab8384a52666d262aca196931a6b3d5ffeac2e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-160-vida-drr-transaction-reporter.receipt.json",
-      "sha256": "5edaab34dc0997d6be18d9ca093d15fb1e6fc08c4170053b196eca2e24a19818"
+      "sha256": "2d9151fb33fbc303a8f0c9e6585683a5d0f099797b4244b54a86181393e825d5"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-161-vida-recapitulative-statement-migration-assessor.receipt.json",
-      "sha256": "d48738e8002440e88bf83cc33b982beffe7f757c0f9533dc4035e9b042bb6637"
+      "sha256": "0e4a63af433425b8b955945dcecf371bd03c5f2e689b4dbb88ad47db33f784ce"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-162-vida-platform-deemed-supplier-classifier.receipt.json",
-      "sha256": "6331545cc50d70c3090375531c105b1d12c7287a945c9d9ac6299eb8ece8cb06"
+      "sha256": "3daa4ee497e61dae92751e320379f01404744c9f2d488fc949838cf06c521b55"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-163-vida-oss-registration-router.receipt.json",
-      "sha256": "0ead2aad5527316fca2c554869e896e331d3191f489c0372c57d638bf1111077"
+      "sha256": "6ab0653d7edb5a4ea4e46920031ec8c055e19da46de08a8234150a879ac93499"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-164-vida-compliance-readiness-diagnostic.receipt.json",
-      "sha256": "0e709f9f07f6cb4199ab846f03c92335b4aa2b123e79492091dff5a4c843910e"
+      "sha256": "7d03846942f69562f838665a9c6e6cf4dd01af5d05165185231018a90fc662e5"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-165-eudr-dds-field-validator.receipt.json",
-      "sha256": "74204c29a24ef0868c7543c0cd4b422db9e00555fcc9b321048e2f7995835303"
+      "sha256": "739ae06140d883746d0cdca1c761ba438b4d99b7499aeab4cee5e43823460317"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-166-eudr-geolocation-plot-validator.receipt.json",
-      "sha256": "5e56e1de58fc6388b3217119c02e7ea51842aafdad409cdc4f239da3a7031e4d"
+      "sha256": "c47d1c6c5ecc516f8194d98d1048173bfd95ccd152251f1858dfe8ca879d598b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-167-eudr-commodity-scope-classifier.receipt.json",
-      "sha256": "ef8b17eafb01b4c37da4937bda1730c3dc6bd98596c090294b3a24223073350a"
+      "sha256": "3f7d79811b289d25e0bc0b629bd062119ccdee9a60606648121742a7f05bbba9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-168-eudr-country-benchmark-risk-scorer.receipt.json",
-      "sha256": "e7f9f1ea6cc255e531b284f20886ac5edeb68d19620d1ba813fc0a4c13d09fd9"
+      "sha256": "6270ba43e3f7bb04ea0a262b1248ce1870e9ea94564b4dc253ed412455e1ef93"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-169-eudr-supply-chain-traceability-linker.receipt.json",
-      "sha256": "1f8ed8aa0bcf6a77d8e4f6b2f9677b52b4a1821b16fcddc0ab09ca4e3c23366e"
+      "sha256": "ca587007b7cf6914386240a1a26f2781fa7754650a5ac7ab233007ffc3782e9d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-170-eudr-readiness-diagnostic.receipt.json",
-      "sha256": "6f8e2df866a84d1efd577b3dca6bd019e9c6490a3209116119cc3657669cf2ab"
+      "sha256": "11f9e0ed661510b300364472e023a8581d85033dacec8435647c201a91d36f6c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-171-iso42001-aims-clause-conformance.receipt.json",
-      "sha256": "8405bfc514aeeef73ae962c64640d000d076c8be6a5b619cbfab0de6138d0869"
+      "sha256": "3ee1397e70e7e5363ff4b2d488a3ef7be84c0ec8344d6b5eac947a580b7cd648"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-172-ai-risk-impact-assessment-validator.receipt.json",
-      "sha256": "9350b65198801cec316799590630e56b58dc1d0c434ce492bb73814ebaf59c6d"
+      "sha256": "e09e3335a421e905020bb78e7b380eec8c6604ca0ce626ab715ed95f92a64dc5"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-173-ai-system-governance-classifier.receipt.json",
-      "sha256": "2f5202b64a7b13612bf3643d0160bf13440830b0da4c14aaccf8d63836a442fe"
+      "sha256": "e098706f04dc4d3fcc60e6c347d1dd0602bb7750f78be9f4a7ae680bea554253"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-174-nist-ai-rmf-function-mapper.receipt.json",
-      "sha256": "fe27dee978c1e2659f648c5deb149024d7c15d4c6dde72fe59fb3a74e0742a6d"
+      "sha256": "e3dfa036e2989e81fcada285b8b2cc4517b956f5d8f6760a55d9acb8b8511905"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-175-gpai-code-of-practice-conformance.receipt.json",
-      "sha256": "78fc7461c8537d62585afd66e8c6654e121586e9440cbdebc52b03081050af1d"
+      "sha256": "cea7c21b440c13cf4c1ff75a53e22fd4d766743ef8f75063e21f10ea6ce54530"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-176-ai-governance-readiness-diagnostic.receipt.json",
-      "sha256": "238f31c3bf860907b5cd3d63062eb107066c37ef84a26dfbd1beee57660ae7e4"
+      "sha256": "5cfdbac6653ecdfee61a9d1608bedcf45f61254f4ae121e4939e965cbfffb275"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-177-ifrs17-measurement-model-classifier.receipt.json",
-      "sha256": "79e917502302fea37fee877241cc64e9f4cb5a31532dcb331c2d876d3f71d49e"
+      "sha256": "7e3045c8622fe87986ef48e67883d3a1a59e4ef2cb62f2a70356372408fc4003"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-178-ifrs17-csm-rollforward-validator.receipt.json",
-      "sha256": "bf590ca6fd3b47e563f86a6759c77368e5daede1848566c44f9b1fa247f61134"
+      "sha256": "a16eff0c1f073280fa1aa3eee3838bb4b9eeb8e5cf2c0dcb4daba6e42d418f73"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-179-ifrs17-risk-adjustment-checker.receipt.json",
-      "sha256": "421109b3a9b40383b6cf1854ec678e16685fb14a6c2f3fc1083a702a81c30efb"
+      "sha256": "ad2c7bccdfe9946b83c7757fea5abef11b0eedae04f8955d4a3645b7c935e45e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-180-solvency2-scr-ratio-calculator.receipt.json",
-      "sha256": "067511f7400e51735082587776837a86252318705144f7c1bf2d0ddbc7f36091"
+      "sha256": "fdccb365739d9a621aac4b1d08c96efb28db8696905f27504c197c2bccf251ae"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-181-sii-ifrs17-reconciliation-bridger.receipt.json",
-      "sha256": "1b447fa27c386af57e82c889055a78ebd686958779c2b506e21efecdc5c1763f"
+      "sha256": "52c803d06395adc028319c6daf51a8a1b04cb7eb9c14a48edacb6c82076a52eb"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-182-insurance-reporting-readiness-diagnostic.receipt.json",
-      "sha256": "65a25b584e75f07d118c8b071e911bd3789ded857171768677413b4b511063ca"
+      "sha256": "9ceb710eb5a84f432462bea3a1e311c787d29228f68596dc50d84be1e5cdcc37"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-183-irrbb-eve-shock-calculator.receipt.json",
+      "sha256": "6ceefd68c87455f2ce6aa15a0ee90dc549494112f394258ba49fdd1b9ac24ccf"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-19-agentic-checkout-protocol-selector.receipt.json",
-      "sha256": "ffb4cd32f0c94e885c002c30a38c5dbabbcc732d9318bd43b649f193e27b4b7b"
+      "sha256": "3faafda27454366e72725effe7bd1aa984bd5dbd139f51c8826d91af5d26c74e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-195-creative-commons-license-chooser.receipt.json",
-      "sha256": "0241a18bbd3f570e489b8c970039b3c5c6b4b71f11e1cda93db3f035e0961efe"
+      "sha256": "79dfdb485701e878d2ebedf4e1f1a2e2e281c14ae5d4c0102964c47974b0a5af"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-196-cant-be-evil-license-selector.receipt.json",
-      "sha256": "814552e554909302456705604267fdc8ad02029e8ddda9978f4fa686fb474a36"
+      "sha256": "856e542c8947221c90e8ba43319e87a4cf6fac46ff500f13c06cb4fe55f73bab"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-197-pil-flavor-mapper.receipt.json",
-      "sha256": "a6f569da6e0c676f67fa155bc954e0181c9ce73f659d8be90352fd02700a14ac"
+      "sha256": "ef45fccac68e33e21700cdfa722321b74bb152446dbe564c7ffe2b86ff4ae078"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-198-cross-license-rights-comparator.receipt.json",
-      "sha256": "29738b92eb6947eba937872f1315ad6ab66cb1747633d4d42aab7429cbb7638b"
+      "sha256": "bf7844c1831828f75c59a20def4e0ccedf1b48a762ca0cfbdb1945abf89e136a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-199-license-election-certifier.receipt.json",
-      "sha256": "447814b8dea42930fac61930cd90a6fbfde548a2f94d91b7d1c3472409ca38b2"
+      "sha256": "e688301485462b8dee3caf17ed4d457a020004d6998d2c0da736ab3cf9a7030b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-20-acp-ucp-product-feed-conformance-auditor.receipt.json",
-      "sha256": "4b3d8b02aab5b3c067e4ce404f13184d236e95206c3950439e7b20e1ade71aed"
+      "sha256": "d57050583a09f4617112199353a398e965bce540ff973cf4914f65c39ff32d03"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-200-license-election-verifier.receipt.json",
-      "sha256": "e5ecdd24c4c6ce435b65a45d238d7316ffbbce5025b591259fb6911ff5cb6143"
+      "sha256": "51974254f9c57781045dcda2ea7db80e4582db011503f2acae63ad49c8a55d3a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-202-tdmrep-reservation-builder.receipt.json",
-      "sha256": "31999bdb7ec1c7609738717c3aa32cd278c1f8e682aadc1744698b80c59a8d8f"
+      "sha256": "ad9b38b9021e75658d1e02041f5c24c3bbcf484c18ffaa39a0d21475bbcd9a95"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-203-embedded-license-selector.receipt.json",
-      "sha256": "e5dc6fc3374f7d3dc4769a44fd6c601830bc5cee629099c8f629151bdf3cc68d"
+      "sha256": "e0ef2708d461b8a360a1820e49dcd084449633d8f194edf6c1319d8f6a9e881a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-204-license-compatibility-checker.receipt.json",
-      "sha256": "5c8b985ad70338555d77ed3408f2a8ba3e9633743786e1294ae9c29962a43a10"
+      "sha256": "a3a49c66b2f68148c67329f0123994f704b4726903685f8dabf33a05753e0842"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-205-license-terms-assembler.receipt.json",
-      "sha256": "3cad66f9dbe6f16d6106d8ee774096c3eecd7d05a796baa4963d0aa00d01f552"
+      "sha256": "9c78b05b9ce2d9134162c419b52c213d3556b54b5fa4b83f199f1fa00cf8cb06"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-206-rights-record-builder.receipt.json",
-      "sha256": "668a82fc9e919aa983294d2b221189ab3e41f5ec7890cf4e41961f0b8f039db6"
+      "sha256": "efe7eac0a8f7e688db76153ab282b464f6a6142aab5be8d0ed73bd03218fa5d4"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-207-attribution-string-generator.receipt.json",
-      "sha256": "0d982a3b41bb4c9351b45956beb72e25a36ef50ab99d137643141872abb98bc3"
+      "sha256": "b4652998985a2270415ab6946c6dc745ae0d204030f4a2f317e256f1c8a24bae"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-208-royalty-split-validator.receipt.json",
-      "sha256": "199c7a2e72dfdd57b2f2eabd3a539e249f27a804a2e466389c7b7f51a0a52bfe"
+      "sha256": "c7297931fa0704e48aa96f5fb22e4dfeb2d22d03224440ef2a176a76258cc631"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-209-nft-metadata-validator.receipt.json",
-      "sha256": "e338da1ba454d945667606161969651b0f15796c592a7cc8f994e17c31bc013f"
+      "sha256": "09609bb5c46fbd98e80ec228b89c3da9753e4b7e364c12b056be2f548f9984bf"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-21-agent-traffic-acceptance-policy-builder.receipt.json",
-      "sha256": "2fd753ac2dcc6436d6a3fe4363643f0a2d700842c9cb40482007b8c369756dd4"
+      "sha256": "2208534f20e00ec523476e4a13eb8e78bd14ed3434234fdc37bc53a73e343048"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-210-ipfs-cid-computer.receipt.json",
-      "sha256": "10a72bc84773a03f99e71db8dda1bef4a76a268b6d41d04db747c2d8f1b3f29e"
+      "sha256": "cc558e6bb3f5690a7dbdf5a28f177072723f685bb14652b3ab5afead414ad7a6"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-211-prediction-market-analyzer.receipt.json",
-      "sha256": "e121f59c8fa1e580b53ecd01ac47bb7c141fee4e0b5b33e8be35f7db5b18007a"
+      "sha256": "e4cc6b9d636f422f73bb1777698b6a1fc36add5c29f0d6a9b1e12aaaf115909f"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-212-prediction-market-arbitrage.receipt.json",
-      "sha256": "242ee7bb342fe37c48c3910ad63b981128c8eed6fb808a1d9a4eba343fa302c6"
+      "sha256": "de8adf1bc347ce292a9367488356c1c07e87ffad8184b8c2afc2f25a554aa5de"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-213-perp-liquidation-calculator.receipt.json",
-      "sha256": "f3c5e10273b317a2a36583b4c41722ae567a4dbe841d0cb8355040e4419978ef"
+      "sha256": "24f5b47872bb06a07b9d8cc21babf21ef199506f853fec8bc853a828a35ddcff"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-214-perp-position-lifecycle.receipt.json",
-      "sha256": "533c3c7ec7b686a94d4b38544984180608ca8d872f648045575a25aef3d9f86e"
+      "sha256": "e4d3a08d2ab98102b726519b8b959debe3033bb66ad9d7dceaec516c87251fa0"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-215-reg-z-appendix-j-apr.receipt.json",
-      "sha256": "6dfb9ee15c471fa1d180ab1d18e45c05aeba2cfe9f5efbba45b283c5f7c7903a"
+      "sha256": "458b1dd52f465996dfdb7b06dd104d807a02d1ad32e1c2ea2306af4c59652f1c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-216-trid-tolerance-cure.receipt.json",
-      "sha256": "4362debdc733d666f4f91d1fea09fe3a1c970811713377ddf05705d88ca6f421"
+      "sha256": "8b8e59aec9abd39f4f2c715dc9fc910806738bba01fdb6b79cb6d4ffc0796036"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-217-trid-apr-accuracy.receipt.json",
-      "sha256": "ab883dd879168eac09b7010f201d95ad40cc8ed38a68687c0149f91d47bcface"
+      "sha256": "d0fb7f3263bcd5d5c9494a1e6163c83532130402607d75eceed56ea44b24de2c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-218-qm-points-and-fees.receipt.json",
-      "sha256": "413db547391ac8b419f6cd8dbd1b0dcc244fe80e627d719c35d214efa236f50d"
+      "sha256": "56e9f9ce0a504ef8f99a5a76765ebd90ab6f528023d1cfabc02e71447c3bc9b6"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-219-qm-apr-apor-spread.receipt.json",
-      "sha256": "a3ddf60ecca4d8a6322045a51d0e2eaba9cbbb8f3084ae4883f86178db91ed41"
+      "sha256": "b85cce6ca901b5d0876a68e4a5b906c7c03d5c4d140f8bc4371a1c5e25e3f8d5"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-22-agentic-payments-protocol-comparator.receipt.json",
-      "sha256": "45fd2c388b779fab28c0dca945e4fe5ef9c56d915ac2051cabf8330d0dcdc0bf"
+      "sha256": "34efb88a623fb1e50ab16240eba50fa83ecb9d37d8945d2e30f34cef97518ee1"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-220-reg-z-threshold-lookup.receipt.json",
-      "sha256": "4967c16c1d96193766a229a922c38c85173dd6fe4b2e1ddeccb8742fedae4ed2"
+      "sha256": "785716374e0967421eb174021702b45b985b05a1a09b5ce7f87899af069e44c7"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-221-llpa-stack.receipt.json",
-      "sha256": "c4d3538b38cf612aea5afe94cee1347517870ead430e89e8f76bf07893a27ac9"
+      "sha256": "29e8ab5efb6bdc1e633fbbdf503f298765bcc758d860f7765f28811d77b96f0c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-222-agency-eligibility-matrix.receipt.json",
-      "sha256": "9919740bf01f62237255a2395afa86201a6f2700ef6b5088dfe8df88da1d11e6"
+      "sha256": "b7a5453b83a2ea59273adb8a148fd012babc4d7632b971c2c26f548c529c4ec8"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-223-conforming-loan-limit.receipt.json",
-      "sha256": "a10911053f0f5404d1db4d127b4651d00343f102aa0277627bb025cdb1020445"
+      "sha256": "7b69acc7af85a0ebe1f6174f011ade14101576e5c5266bafc3ca5d7800e26c31"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-224-fha-mip-eligibility.receipt.json",
-      "sha256": "9864b2cd110eeb2ae82d7bf9bbe07d3d8b0434fb783701e5a2dfceba2fe6cd0d"
+      "sha256": "8c857bb70556e26f502651b9043441b2fa24173e200c10b24b7fadcf7a750b3b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-225-va-funding-fee-residual.receipt.json",
-      "sha256": "3e8a712ba87f9650a829ee3755f8befcdcc1cc7dcc6a145f354bc23e69ec75fd"
+      "sha256": "04e10b46b22c3040b5e5f7925985152cb994becc7dcc078801a1f5825e3fec88"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-226-mismo-uldd-ulad.receipt.json",
-      "sha256": "aeeadb85e4fe5aa3001ddfa374e2906a505c9e947b49457231a09c41290568a4"
+      "sha256": "88466462646f52686df9e8630e4a4795d98010765cb06f6c369bf4500d90df2c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-227-validate-adverse-action-notice.receipt.json",
-      "sha256": "8ad9bb8bb3cc48007a5388fee69a90a20ae3b72768aa2b83b4ba2f7d0d6dc8ab"
+      "sha256": "a6a681f4391eacca88b729ed01626018d68ca74ad4b71ed2dba91eaf8c330ead"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-228-build-adverse-action-notice.receipt.json",
-      "sha256": "0170c09c395b4084ba604ab4ab60d1a967442fca94939fdd4ffa86f5061dd735"
+      "sha256": "bdfc6aee3b0010e0d138171757e1b6c49238e3a5dbeabb4eed66de3c1dbc4f2b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-229-compute-disparity-metrics.receipt.json",
-      "sha256": "7c03b9f09768953790fa023271e35ef5ad4336a8d581f2af4c3c9b1fdfd4cb0d"
+      "sha256": "3bca25cbbcc0dbd055abbe32d1a0dc3689eb9743323ebffc9ac124ca626a7670"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-23-visa-trusted-agent-protocol-inspector.receipt.json",
-      "sha256": "3bf3808d1e2b4660f0bbdec9a3301f1e9c409ff7de4a5b83ab81d1b6ea5564f3"
+      "sha256": "94d319072c1d9a97d51f777a217fa0b45becb92a9e2c85527831463a78b9de37"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-230-compute-hmda-rate-spread.receipt.json",
-      "sha256": "4d35e3d50a9211ecda638826505eda358886025aa556e42f5b647e19b46b81d4"
+      "sha256": "72e6f37ba64b6c7f4d02c7956999a5f5d16aee576df90e313720dfac4f9a7b20"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-231-compute-mla-mapr.receipt.json",
-      "sha256": "d904c25be14354d7e8117dc8cd93f5451166d4ab0133beccd01fc4f42f8d54c0"
+      "sha256": "4e2ff3c1ff50712c07b0def0c96b65aa720959606d3ca145cb115b6e84ef7616"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-232-compute-scra-rate-cap.receipt.json",
-      "sha256": "a841319df449f62a057ecbabc688605306127d3be66e2a38b56ec3bb4eb868ce"
+      "sha256": "3736dea4b4be258da1e47f040dfc76218720afddc6828391b81bcdb717659ecd"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-233-check-card-act-ability-to-pay.receipt.json",
-      "sha256": "c3431182efaffec7a2ee1ddea02b322d6fdb0c52af7cc37667913f43b8f2cb69"
+      "sha256": "8a626d9c3c5b7f97e9a92dbdf05332242762acf3bbdd3936ecd04d2d84f6fb99"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-234-test-hoepa-high-cost.receipt.json",
-      "sha256": "3a9492accddafa79349cd9f16ef6916fb13b9409eac2b7158b257896d1a07596"
+      "sha256": "f799f1e831ac8f694557f1bd74d51c1ee87b7e5a422632c2891c814d5126fff5"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-235-test-hpml-escrow.receipt.json",
-      "sha256": "945730c18f30b363c1b350d34d25f9e050f97bd3b9f7b3a43e3b38112baf5179"
+      "sha256": "855da2a83a14faa676badbdfe073ab4970249fb27f61322a2a0000a7f85a3296"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-236-build-ai-decision-log-record.receipt.json",
-      "sha256": "adf8a0bf29cead84b12be89bab4d6919433d7aac203b3c9035e60c243d3064ce"
+      "sha256": "8fd1538417925759a696a8ae3814f52743cccb04688f14f137fb237ffd86f186"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-237-validate-agent-audit-trail.receipt.json",
-      "sha256": "8af57e13beaf66eac6dc1db45748c7b2a5cafcb273ebe365b45d999a6f0a4c17"
+      "sha256": "31e14305d2228fc1eddca163888ed15e384d9d40605691d35db047120d54c52f"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-238-classify-annex3-decisioning-obligations.receipt.json",
-      "sha256": "2bfe9c7aa0b38445d1bc89d3779f0848f629427bc77e50c0894fef7ff09dfb32"
+      "sha256": "2e1dd0ed2388ff9d36267b5c182d4bc39e232213c977f7cd423bec8b38b01187"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-239-test-bifsg-bias-thresholds.receipt.json",
-      "sha256": "04bfb95e496868d4a6888edec20186ca68903d8254eddfff01f1679d44018849"
+      "sha256": "fe676885bfa516e03ecda24c6c6cc160fc24479c7e40d2cee132821287ff9248"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-24-mastercard-agentic-token-builder.receipt.json",
-      "sha256": "483205621791f2a71d84b11fbb48489d6bd544557285f28b3f82f2752cd2c78b"
+      "sha256": "5450a7f139a2acf13acb63197dbb4b02012b8395d7cfe886d0778bb5e4ae74db"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-240-assess-naic-ais-program-readiness.receipt.json",
-      "sha256": "5e7a9869ebbc5a22d13d8eee3adb9f0f2f84fd219617340bdff5a6192f9d2ca4"
+      "sha256": "f118cee12db33bee028283f7d5d2920d5fc301c703e17911654b2201336513ff"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-241-cbpr-structured-address-linter.receipt.json",
-      "sha256": "eb75a4040922e21d0ef8a77f8609ad9ef239669984af2108799c1afcd826ac72"
+      "sha256": "e053d351c80eead3dcb98584356135887f8676290241fbdafddfbb62a1078f02"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-242-pacs008-party-completeness-validator.receipt.json",
-      "sha256": "847537075d75f220982619a351bbbb316d4cdb2729a969ae3d752ff9f8918e1e"
+      "sha256": "30a641e662233207cb69d7faaace2b6e4a531d0dd76813b41ed0237c2fb24980"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-243-purpose-code-requirement-checker.receipt.json",
-      "sha256": "ae9929b61df90895284c059c8f9b5b24a2b4611d518c6542cfad346410268743"
+      "sha256": "0f8b0221e5f84ab881d24c7e2d8f0625f203dc5ad8147517aeca78c9d3a579f8"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-244-gpi-tracker-lifecycle-simulator.receipt.json",
-      "sha256": "231dbe6c5da96c248ada9dec949ce353551e6e9b0887a76ab22738bfff8bcdce"
+      "sha256": "cef962775de55f602122475c44105fdc790629f46b0690f467bce8a234a96bbe"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-245-mt-mx-translation-fidelity-scorer.receipt.json",
-      "sha256": "45d5c9186c868dbd2558929fd57d3dc815c6baa017b10f18f4df6fb0a40bf86a"
+      "sha256": "f6c14b314f57bebf36632ac8149d8478edddc45aee5f8a6a6af4da4d1f4821b0"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-246-lei-payment-binding-linter.receipt.json",
-      "sha256": "1b92a9ba4ec881866e1c98e9c97b59123bd572e724a6349a9cfd60cb54b07dd9"
+      "sha256": "b228067bb07d12f1495b047ce43f9a7a1909d9d97b85cb0c8dcb6fc2fe499a85"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-247-prevalidation-readiness-scorer.receipt.json",
-      "sha256": "6faf354581441b322f2cf881efc7c319f12d295ca92da3b31c5f204c5e79477e"
+      "sha256": "942c0a6ec3c6249bd30168bce7b6c89ac73f33cb5549fcd4bdb92ad4bc313d79"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-248-compute-remittance-disclosure.receipt.json",
-      "sha256": "5376a2b726f033c42b59f060ff19421f3d2f4e88a6c3329f26be56c3c8402d00"
+      "sha256": "c4ba26a7ef0bca159a0e15b4fb1f2a4fde92d41fb3891d32a0eeaebcdb210afd"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-249-compare-corridor-cost.receipt.json",
-      "sha256": "bb252b18e33d4b304a5f01c326ad6fc607111aa64465eec3c569b13f628610b0"
+      "sha256": "8b5d1fa9d9871da0bdd0e7c695fb98c1d5f2693dafc3b09869bf6df0732a0c26"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-25-a2a-agent-card-validator.receipt.json",
-      "sha256": "ee52eff47e18ea416a32890813e6089621779ef0aebb0cadbc07c1c3c155429a"
+      "sha256": "1e06324e6f11e88faa042947340563cd088828b3ba412300d353baf6d1caa9c1"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-250-model-stablecoin-corridor-economics.receipt.json",
-      "sha256": "96d132c28c853c091c1ea700ab772fa655bcbdbe6083089535a9e5167d14e986"
+      "sha256": "117d2da2fa622cc8cfab0968a1628d7bce587915624c53e745a2f26931c7b51c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-251-compute-parametric-trigger-payout.receipt.json",
-      "sha256": "5d2e8d430005d61aabef5b81b568cafd7966e8b8b7c97fc4d8a3c2782da4803e"
+      "sha256": "39329edfa090210a163d5a9cd0adc70a2abd3d6eba099a4a758b0fbbdc431be9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-252-validate-cat-bond-trigger-terms.receipt.json",
-      "sha256": "1f4a1438b035f97e0f1864f2d686605929372113f53a2c58ab37768cc5e5f9b2"
+      "sha256": "fe4a2748be3d9d8795922e20ff248c2e0ad8432a2a3ca071d6edfe29ae1fb211"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-253-run-illustration-selfsupport-test.receipt.json",
-      "sha256": "3f8f4fc86ced0a746880fb9cdcc6c8334a650800f1dd20ee26456041e00374dd"
+      "sha256": "0dcc94ba85d9c8ca1a861ea935195c8f4173310cd2eeb1b1770c5f1d298b93a9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-254-compute-rbc-action-level.receipt.json",
-      "sha256": "3364479e79174788d694f81e1d902d21b00bfffc8a143b4cbe6d00aa2b90b1b9"
+      "sha256": "dfa94c599d77574a060021d6fe1f82d50cfd6ffe7e209126e907ca50556c92fa"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-255-compute-lcm-rate-derivation.receipt.json",
-      "sha256": "cbdbaf58838b49b5e22696c012a842d9dcc884202b96dc9f22344f90ce0650c8"
+      "sha256": "078f2bfc4d0bb1c97561b645ca1330c6538fb6e875bfa699155f3fc8da1fd3cb"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-256-validate-openids-homeowners-record.receipt.json",
-      "sha256": "2a0cbeb9358fb2914d553d79ca434f066519450b747991841c61322192a8eea2"
+      "sha256": "722b37190a5404093e4db1206c176dc7d0961fd76d81daea31a0b2d8e2371731"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-257-calculate-claims-stp-economics.receipt.json",
-      "sha256": "12a7c03924daeef09e2b1cc5058c34048124c020a0a88a10b955d2f11d9ba018"
+      "sha256": "a2fd552d95b840107fd8336192df5b62a81cd4c3c1f36d4491df582124620736"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-258-parse-camt053-reconciliation.receipt.json",
-      "sha256": "c3ebff6344142e593af270081707a8c68241403ec5e32721a1a534456c0b892d"
+      "sha256": "6c3dafc1db74086993ca146d9f89bfd25a6ef20a3e056904f2d0603c1df026e1"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-259-compute-multilateral-netting.receipt.json",
-      "sha256": "ec51c18841660fe4a18f59091f2f4103a0468946ca00a0f676d34fceb6ae544a"
+      "sha256": "50ac0639535686a2a9e49bff4a07721ba6254dc8f2fc8c13b6942fb55f5d7a97"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-26-x402-payload-decoder-flow-simulator.receipt.json",
-      "sha256": "7dc49c0dda4a73404bc7723b668c095bfd639434bac5f697fecf6697ad325f80"
+      "sha256": "8c906a8172eb8e87d4c5bb34697a1d84a87146de0ad1cf477452dbd888e97fa3"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-260-allocate-ihb-interest.receipt.json",
-      "sha256": "1ad5a7d7c6d107b728d2d517be32b8b9813c90005a134dbe35189d4ee34b7c2b"
+      "sha256": "ba220500676a1690a5fea76c3478ed88385890f5b234bb342e6e60acfb0cd2f6"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-261-test-hedge-effectiveness.receipt.json",
-      "sha256": "33f1126c3d940efc7cd2fa5939f2de4ccc9b7cb3119729c7c2ee248cb747f09a"
+      "sha256": "21edf626b4c4838cc7437bdc96a88a8a730fbf6964abfa33a0098f9804323fc6"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-262-validate-ebam-acmt-flow.receipt.json",
-      "sha256": "92df861c03c0408bf06d9fa15d18faec3a0b0ecfe4177496624616c78fe860c8"
+      "sha256": "b1fc696edab821bc1c39f3afbbb35b6ef21bc80b3b7bdfea5ea1527bff582cda"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-263-score-cash-forecast-accuracy.receipt.json",
-      "sha256": "bb06eae224ff5198e0aa69ae25443c787bf93fc0e72b700d4c8de90bd4733afe"
+      "sha256": "7f64fbc674514bd919eac35e362d2068ccf0dae9ba355330d9d4fc1a37e009ad"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-264-validate-commission-hierarchy.receipt.json",
-      "sha256": "64bd211f2f8d6f71482c97a8422c82168e66b5b957058598844fa4bec4c2bf3f"
+      "sha256": "852686f62c4e197618be3ce1c0e2cf6c576ca9f4e5f77c2f451211f02f7b2914"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-265-amortize-asc606-commissions.receipt.json",
-      "sha256": "fa0bf50dcf0f371e676caa4b138d7b12aa9d0cddc598eaf824544c1cb34605ce"
+      "sha256": "f88aeb410ab534fa047bf1645ad83c5c1f1a7216b61f4cec995e40e7e8126283"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-266-reconcile-commission-statement.receipt.json",
-      "sha256": "bbeffdd1a4e3275935811c22d35e998f5c6b77b786ae426f5ef3df4d6f7e8ff7"
+      "sha256": "0b177ccf82ffe97a888a910cdea6a11669d056e3bc2b83969a25d5cc1b917c18"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-267-check-producer-license-reciprocity.receipt.json",
-      "sha256": "323b86f6d2d6efcb6dc47ea72c738607561fc8d44b34386daf12d1f02a43c308"
+      "sha256": "0d92e30caca10a9de22574f62d6866a8dcaa50bf58d6cd549713d02a156d269d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-268-compute-cdd-ownership-25pct.receipt.json",
-      "sha256": "0539785d683d54e650807d0bdd9ed35f987ec619eedc2e861a464e1c3c4ba0c5"
+      "sha256": "f176ac2bff997d65a5c9b540a941058ccc46278aab148ccde9bc32f7007cf314"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-269-validate-w8-series-structural.receipt.json",
-      "sha256": "e6b01f535764caa56540d366b94166d30518cb071f3423fcbfe76ce7a5ab5ffa"
+      "sha256": "2bb95118648254b81c94c61fa94a351e335cf8449c42189d829c8b176964bc55"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-27-agentic-readiness-diagnostic.receipt.json",
-      "sha256": "d7c5c2603038c039867334dcaea57a0e7f43fee541385776586a42eb5a629469"
+      "sha256": "c2f5408896fe65a6c098b3d0e69e87cf272175752ba2d5b46778dc2b87975f58"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-270-perp-funding-carry.receipt.json",
-      "sha256": "660cb764281a397bd0e7696cb95bc6d70b9dd2992a1225cb3a21b328ae470162"
+      "sha256": "e439be3e0c9d9d2d111d554627e997c26311f284d1828b5f9e91e98fe83b7db9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-271-defi-lending-health.receipt.json",
-      "sha256": "d74428eef980739c79c2859b85c478a07cfc1e8f19c34111034739475c80d2cc"
+      "sha256": "743d75180636f9ba4dcf4e3c6d7bf52323ae3c31ae74e190a0493abb88fbd58f"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-272-restaking-risk.receipt.json",
-      "sha256": "d5578592b25cc33675956d713c6e9c69ac718996c9e1f282077a9033f4ff6ad3"
+      "sha256": "7d088ff29d584a3bee7bde65830f215cf0f0df60fa4a2b1fa2db5f24e4ef80e9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-273-pendle-yield.receipt.json",
-      "sha256": "d087973f78c2a58200633f03c81493e857d3f77b38056dc6dab604c9d3a5beaa"
+      "sha256": "b4566a19b59f9c92d7da1f9267d6e9f481cfc898ec6b67dd2c72446fd58dada1"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-274-compile-work-mandate.receipt.json",
-      "sha256": "1d68f8718e7d1fd519149ecb49a5d31c98b734367fa3cb7ccd8d9d6d2cb81a78"
+      "sha256": "ff926c58383b8ea3d3e20b09aa49e11fddcb7c0f63f548c0511ab4a8fae740e7"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-275-genius-reserve-disclosure-checker.receipt.json",
-      "sha256": "4591862c4dd089dccba60831933ebd576e4048501fd4511e7935cf5121bbf86f"
+      "sha256": "6b94a86e64a671d59ad06be32a7c76a4ad23ba85c7448250dc69b27ce8753765"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-276-mutual-nda-composer.receipt.json",
-      "sha256": "77381adcdfa627d5dc6e356eaa58e0f306ec29c09bad0b04f4e08768377c7adc"
+      "sha256": "9842cc00bcd0343c20335401e44fea9166aa7d246e1cdc1bd13e2163326eb7f0"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-277-agreement-acceptance-binder.receipt.json",
-      "sha256": "03130e05472a707bd47daaef8a07ccd5adc9863125496e2acccab758f687828b"
+      "sha256": "05ff6fbc0a2904eeb3e06a6eb94153ad4445e230786ab99fac8eacea1fe3fa85"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-278-reputation-score-aggregator.receipt.json",
-      "sha256": "3e3ce59fd1d447e71c507cb7ac5a52d6d85e9ee3221236996a34c08487fb990c"
+      "sha256": "e3bbdeacf5c082ab71f263d2c1dab9a4114bc3a6315c5b4f78e9822867b94c73"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-28-mcp-server-deployability-diagnostic.receipt.json",
-      "sha256": "499808a5c67e9b84e53595575e7661193877b005375ef1ccfc5a74ad858ad1c8"
+      "sha256": "69897bdd6eba2c27f8917e350d8fb032ea300e603ba661a8a442d7e01d91131e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-287-revocation-status-verifier.receipt.json",
-      "sha256": "f4d1611da72a1aa2bdf2ceb30a2d804236835887d33b6e394dc677f4cddb4aab"
+      "sha256": "0a6241f30f916a412e5e2606247c6fd4dd259282666ebf95e38c83290cbcce45"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-29-dora-readiness-diagnostic.receipt.json",
-      "sha256": "86bc7ee46b11b6a5aacb7fb22c286d19ea935612a05000b1a0cbbe13187b9180"
+      "sha256": "79b50c14b77305c567eba930ce72329fc5c6f3a0fd64b135b89af2d7ab2fd81b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-293-einvoice-format-validator.receipt.json",
-      "sha256": "cb49b9c05f16cbcdfc89d57ca32d20024d3229f749749c46304adbbd3068f415"
+      "sha256": "c92366fb2c98cfc926080ff9d126d42d141a5e617a882684c6250354b96dfbae"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-294-einvoice-vat-calc-verifier.receipt.json",
-      "sha256": "c42df8a3f04304be13836ff26b387ef0fb2432ba01957b991ff37562be9af6ee"
+      "sha256": "5d054fa44301648d95f933309b2eb8978b9584132fd909dbe5737d7e7f00a449"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-295-einvoice-jurisdiction-mandate-router.receipt.json",
-      "sha256": "3eafc88338370a77f7e9ef3aa4c1448a72f789a714c6958e0a788a15e795e763"
+      "sha256": "7ed68fcc16bc2636eb0bd5d022405e4501ffc88f467c886e9c85745a76ba86a9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-296-einvoice-transmission-receipt-builder.receipt.json",
-      "sha256": "43d580aed18d4cdfabf3653e035a9333161b103755b98585a023bb857c06368a"
+      "sha256": "dfa2639c97818ed1815e92be7c01cc018244f491efd16e522b2517d6cbad2f89"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-298-aca-affordability-safe-harbor.receipt.json",
-      "sha256": "3b062ed0564f29f22aa1f0010d9047efcc696315019085a07b7980a089139ad0"
+      "sha256": "b15352c59e6bd27124b94013b228e75b0802e173d5afa48d28d1fbe575b48812"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-299-aca-esrp-exposure.receipt.json",
-      "sha256": "dc1c305f2d4ddc5f9e955088d4e3d6be702dcbb0326c4d75d74a0aae5db6c6dc"
+      "sha256": "7541ece3d96b0838f98b7894270f4ff5a8a0fee30a462292faa38a8c56116f61"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-30-agent-commerce-conformance-validator.receipt.json",
-      "sha256": "dc80a22572d5cabba9299e66f2dc96edeb77381a91a551dd8edd7a3ae23fb8df"
+      "sha256": "2488debaae7ec16fe1ccd20b67eecf7662bfc946bb4167d4c24128e596bc950d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-300-aca-226j-response-evidence-pack.receipt.json",
-      "sha256": "ec8aec5a37049b9a843d54b31ed879b5e0cd7bb8b3c780225fe0395c341f8d15"
+      "sha256": "acb18040b55501ac029d52be08b36e6315dc12b8f494bfe43409d5812ea25744"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-301-section125-ndt.receipt.json",
-      "sha256": "b5458d81a4c40f6501b3c0133f907b5bea7862e5971ae1b0a3059f751347dd21"
+      "sha256": "f702ce58b30177976f02fb83043ca47c09167e155246a3857aa37e47d3fc738f"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-302-401k-adp-acp-test.receipt.json",
-      "sha256": "76dd4c1810a2e5073fee33bc0352b1775e384cb3b87322e38fe860f6565d28c0"
+      "sha256": "e601ee48311f2a1a69aeb1dd598812431c5b4d0f8b3fb47354f7203d8acf30af"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-303-aiuc1-control-evidence-linter.receipt.json",
-      "sha256": "a087d8c41e9e2e7aa59e0c6eca15bd7b1a64841b9ae97dd80b257c3576d7f460"
+      "sha256": "7619822f2993c973c7ad4cf50ce45ea9b81f5a4e3bff6df10f7bd20b07447859"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-304-aiuc1-evidence-pack-assembler.receipt.json",
-      "sha256": "2ee7546cf6834940f3698af6b54a20b7086532236b61c26bc050b924893d6986"
+      "sha256": "808d62d175f8de9d37cd3f4667f8d0bb51575ebf344aa0b4bd3f61ef8238731d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-305-aiuc1-evidence-freshness-lint.receipt.json",
-      "sha256": "0ed431ddd036ed124bd516be9b4190effb9d44463542dc59c461f8953d764b63"
+      "sha256": "9e35a2d65cb7a5b97d41aaad01c6be6370d1209f21b9aec25c81fad3d64e1bc5"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-306-agent-insurability-evidence-scorer.receipt.json",
-      "sha256": "5ce0f22122c4c591a02d54278b41a591e6a765f54cc179101b04ebe69e8e0106"
+      "sha256": "d0bb8748587970ad83b6ef4667f03c155c84df82f909bf2ca8946cbbbeeecb32"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-307-claim-dispute-bundle-builder.receipt.json",
-      "sha256": "107277a3f8fdc83a8d24f7eb6369372e90491b3ee75ae55f831f737ca7f5db12"
+      "sha256": "79de1ff2ae7de2c68d5c5c23a0cec8aae994063995d17a3db479705a9cb11860"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-308-pld-disclosure-pack-builder.receipt.json",
-      "sha256": "6d1a13d85b70c53da63d88a4480246e53e81b1a3357b8e77cd95856e40e76f81"
+      "sha256": "366e5ee49cfca066e96e16d7ac58655ac4dba6be0cff91811e60a34705c50259"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-309-parametric-index-deriver.receipt.json",
-      "sha256": "cce31c0cbe37eeaf39152009da8a30d10d1e3aa1f1e85fc5555740f7d7112382"
+      "sha256": "a8ce4b718d8b640d50090126936907d4ba534151a48a9f209adb71b768a287d6"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-31-a2a-x402-extension-mandate-validator.receipt.json",
-      "sha256": "42ad02471344c395933b8881a7a2042f6bd07e912934d6fb1f57bd5e22bdb638"
+      "sha256": "27a521e0b1cb4c2c99140b4383d94f21c89951ac5fbd73f54a441bddd5ddbd07"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-313-traiga-exposure-assessor.receipt.json",
-      "sha256": "f6f47917b97f9f9ded88b4922f8756fa7f62e29fe18543458915d89726d3dd5d"
+      "sha256": "6568833ad48cfff45b8ac8a627fb53621b26b73158d4912b990a023b38a9ac1b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-314-traiga-safe-harbor-pack-builder.receipt.json",
-      "sha256": "4af80a5be44717d0d83e7f0cd0f878b8e323ed9988ece4f3ca101805663f4966"
+      "sha256": "3557775678cf17f7c254f6c30a844bc5c19f54fede1043b84f21f8f241542e8d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-315-ab2013-training-data-disclosure-linter.receipt.json",
-      "sha256": "a3aa068c4c62b9d03dbf879fd64576ee208a1fdc50bb60b4b92e07a757041840"
+      "sha256": "50fdf4f9b9ad5fd98cf0c49d32d1893e2675ea6121380dd420a61d5b2438b39e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-316-sb53-frontier-scope-checker.receipt.json",
-      "sha256": "0a0e4339c761f67f89f11dc988410568cb225a07bca2cd1cfc9b5cea53ff641f"
+      "sha256": "c55ac2bdfc3a82725b9d390381c669e6ab2f9985bc7b01254ea3bf3b7f048e94"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-32-a2a-agent-card-trust-chain-validator.receipt.json",
-      "sha256": "f7cd4f00ea247e0fb38594a3b93644d1480bf8518508648d1ab9620487608630"
+      "sha256": "15b9969c3e7b3b14c3a4ce1b0d36c6cf41bf84c2f00c0ce8cc319c27e47e081e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-33-mcp-server-self-attestation-pack.receipt.json",
-      "sha256": "d35af053584f1f721c4a9cbdb7db9724b67fce6da06dc263799ba01ea706495d"
+      "sha256": "a298eacfb927108f755860949ae135d291f036746388967f9cb6b80b2629d089"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-332-build-amortization-schedule.receipt.json",
@@ -12560,19 +12668,19 @@
     },
     {
       "path": "kernels/fixtures/compute-proof/art-339-compute-gross-to-net.receipt.json",
-      "sha256": "5998c57f22538f0b03f67ddffb5a68f13e72e8b407fa0c199e3a40eef35ffcad"
+      "sha256": "5d7dec6872859985d5e4a1da5384583ee70fe31bc4fe14e9e7231b3a4e682530"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-34-tempo-fit-diagnostic.receipt.json",
-      "sha256": "88732745bd57e4eeede76ca00d0cfdca20e7c848d50395e2faec4469f415292f"
+      "sha256": "d8f5c4a65936b9e792eec4dd8d8030d2086eba7587efc518bf7faa21ae612167"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-349-fedwire-structured-address-linter.receipt.json",
-      "sha256": "8c3c1af3b69a380788bb9fc81bfb58241e6d843525eab40d05de0836e3492b81"
+      "sha256": "4b6517a7179c18e6ca9cde2d5f3147580423aea63062710e764e47eff0aa08d0"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-35-tempo-payments-business-case.receipt.json",
-      "sha256": "604234cc980e908278ad2d5bcdaa3b0b3659122881b068b9db1193a9c654bd8d"
+      "sha256": "5f4ab4eda5aa5abe58c63420add4369d7fd8a854c036f53ae3f8bc0f74e9bf40"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-350-fedwire-address-sweep.receipt.json",
@@ -12580,23 +12688,23 @@
     },
     {
       "path": "kernels/fixtures/compute-proof/art-355-erba-standardized-rwa-calculator.receipt.json",
-      "sha256": "6c40c0ac9dfb0c849a1b12a175f1e965820dcb0adabd8d9e2b0060df4713c624"
+      "sha256": "64629fdbee4772eb51936d039da9073557eecf373ff2ff44a4ec047d78513fff"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-356-compute-oprisk-sma-2026.receipt.json",
-      "sha256": "7eda10de05236dba8de8cb972f6544f23be3a9d186c2c4d43cf85612aae5d867"
+      "sha256": "d6324eb3d7a6f344d8f9895159cc64a64dcfe1725ecf5135d7689b747fb41734"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-357-basel-2023-vs-2026-capital-delta-comparator.receipt.json",
-      "sha256": "d8e445200429688f104497b6d005b5fa3dfc6d35ffe8bb456bf1e244067dcc04"
+      "sha256": "4dcb7dd01f7e4944e132c23f76143576b5f037acccd45173ce1807630903835d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-358-simulate-output-floor.receipt.json",
-      "sha256": "c594ec13e83c1381528c3358f2d9940ea35168b63ac12f9113c12d0d42ad3850"
+      "sha256": "987a466b1c8ef63763125cd7aadc36165e269a81f726f1941de54a918eda20b4"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-36-tempo-mpp-agent-mandate.receipt.json",
-      "sha256": "99453044f1902630b57529bcb2d4a60b6f086e8b689ab80d704a03a9ba250207"
+      "sha256": "f8f72df0843f79546aec0f3a3b3477621432d2b003eb4d36e986de49f1587cf2"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-364-compute-lcr-nsfr-leverage.receipt.json",
@@ -12604,63 +12712,63 @@
     },
     {
       "path": "kernels/fixtures/compute-proof/art-369-run-rate-shock-ladder.receipt.json",
-      "sha256": "d0b29ed8cc4d9c816ee8e0428cbdac9816c7b60abc8b8931112683897902f82f"
+      "sha256": "a06402430316abc730fda39ea802c6967638f205f34dfc446c11ffd6ae8ae5d9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-37-tempo-stablecoin-issuance.receipt.json",
-      "sha256": "22173a20bfb31867f0422db1821a0f94bc4775947615a2049e2734190b3888c6"
+      "sha256": "57520e3c00ffa877b78dd78fcf36d52432ac93df8d76b4f3b18ab0187f751e9c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-370-supervisory-scenario-replay.receipt.json",
-      "sha256": "59a0854fbd88b65f8988e41d369bbdb2dffc7a3d9d1204777735698197361633"
+      "sha256": "25d41e3476452e9e264017a293239bf9748ddf1e07e0a300e387877e7425e63a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-371-simulate-var-monte-carlo.receipt.json",
-      "sha256": "fe865e7855847efe101966778c0b7a18c4d272471fb91437be91ebc43a02086e"
+      "sha256": "b1724373bb1d2b20fa3510f80a784c2246a473f54a0a47d3d6915f1ab26293c6"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-38-tempo-onchain-aml.receipt.json",
-      "sha256": "20818b20e41f0ae9fafb4b7e3cedfc9c3c4eea5340c14961daa83000dd31216a"
+      "sha256": "a9986fdedf328b55d88b3b5077e3014b1dc25247b63aecbe97cac302c271038f"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-39-tempo-zone-disclosure.receipt.json",
-      "sha256": "0103b38e34d88c7902061ef30e8e329e32266da20c87dbb710302aee3863aadf"
+      "sha256": "6f912eecefabdb55a660a5e1a4c10b9efe57aaa2de06e744f9247a635ba5bdb1"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-40-tempo-agentic-checkout.receipt.json",
-      "sha256": "b35276f2636746409e36f035218d1714d0ff06600d7d4297e53e90ed178e06d5"
+      "sha256": "af25bd972085f45b7b042485de4e86b9b6018e8b8623478df573bbe37ef293d8"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-41-tempo-validator-readiness.receipt.json",
-      "sha256": "55821f803b1d8026971a914a40367c6eecc524517ae72d46f7c78d2b0878276d"
+      "sha256": "fda59a0ce0e5dc6bb844cabcf1fb6ff1cbb72062be221931b9c9704fc4e2e98a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-42-arc-fit-diagnostic.receipt.json",
-      "sha256": "ec27643967e080da961aa82ff149c0d37b7729b520a8b9fc83782c8c658994cd"
+      "sha256": "f97317cac07f85587f4ef520f9e8edc16553c09a2e2bdc2f1b7fd37fd13973f2"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-43-arc-cpn-model.receipt.json",
-      "sha256": "b7e652ef152694666824ab5d512c469d9e5d937504f4698be05e427e1e8356aa"
+      "sha256": "a089f2ba0a1c0ac1b581c90d8d3a6acb107bc4098cbac712fea9ca9e3f7e7be4"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-437-fr2052a-inflow-outflow-classifier.receipt.json",
-      "sha256": "6224323cf072cc03a08bf727841d9384bd1520f8d0879bcb899e7300d6aea122"
+      "sha256": "7489c0286273c396fde3b7b6204d4c6d3d5cd56ac6ba08e3b34a74acb622de1d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-44-arc-stablefx-model.receipt.json",
-      "sha256": "bac1ea2a698ba554962c0af20cfe56169fc237bce05fe943fa53f49deffdd299"
+      "sha256": "299c5438477e9fcf52629e9f254f064a2b847e5a18c3700082ada026eaaec10a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-45-arc-xreserve-linter.receipt.json",
-      "sha256": "2b01345da87aa4cfe97663c77f98b90bc01acd4fab411068e4ea2e876b2f0ae8"
+      "sha256": "6b32f0c3e148e53b3835d28717490f39ea03aa4af2f4a7348c300f2bde93ce95"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-46-arc-paymaster-model.receipt.json",
-      "sha256": "3436bf479ae5a972a3e778da389105d200f85056987408fea35d60aa1f998779"
+      "sha256": "d481950f8007c7e723eba6c14c4e331ad4d92287d062ef4f9b7db108cf81108c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-47-arc-cctp-transfer.receipt.json",
-      "sha256": "659e280d7259ac4b0583487e42d6f9164ac0113828cae4132c9386b71eded8e8"
+      "sha256": "01b91b792def6985484f93e3c508196dc3d2301150c69404cd64f3f87877367b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-48-treasury-clearing-fit-diagnostic.receipt.json",
@@ -12672,15 +12780,15 @@
     },
     {
       "path": "kernels/fixtures/compute-proof/art-497-validator-change-control-receipt.receipt.json",
-      "sha256": "c1b5f0fb7ca812c98dc8f055fe7130323d4b0d57ecb66c50e54a599088df9849"
+      "sha256": "a4816b3a2d6f8b25c8c586896656cf93d6a107f158b6572979ce8c5400a998f1"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-499-check-safeguarding-reconciliation.receipt.json",
-      "sha256": "2fac8e8588cc94de73283c58c3dc2d1a618d9fbe2b11cb32ed835a287447cc9a"
+      "sha256": "ed63dbf46a3e437de302e7b338cbbb2a37b964ad8723f0178d950259d3c30a35"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-50-ficc-margin-netting-estimator.receipt.json",
-      "sha256": "77972bfdab12ffd40e0f833020ee61dcdff5d4e0c80cba57812e5585949cfaae"
+      "sha256": "d436e8ba8d1ecb9f3d34d0e14102bede902d676ad58f685cb03447a56cf0ccd0"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-51-cross-margining-benefit-estimator.receipt.json",
@@ -12688,19 +12796,19 @@
     },
     {
       "path": "kernels/fixtures/compute-proof/art-52-digital-trade-fit-diagnostic.receipt.json",
-      "sha256": "5431fa3ae21095bb4e446e87e317a7e5b77a961de87ca2fc1f86928e65762e7f"
+      "sha256": "d047b187d9d821a7d11c54ceeaed05fea2254b6e25f8a351f6482dc6da65f754"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-527-classify-ledger-consensus-finality.receipt.json",
-      "sha256": "7dc3aaa479bcc18ae0e7dd95c653f8683b678f6c9b4cf6c8eb38a34b5680938c"
+      "sha256": "4c4956218deceda486364c06d98ed2bc1ff0d97d2e7621754046cbad41d7f186"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-53-mletr-ebl-conformance-validator.receipt.json",
-      "sha256": "d9421206290538a646ae68cc04d54fc2706b543e55bf98370cd3c06691d9316f"
+      "sha256": "ef88e6084050ac8f2b9a3fb72a27f00c3f799452442334d0b44a37cd1ea7ccdb"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-54-digital-trade-rules-checker.receipt.json",
-      "sha256": "3744be87e4883ddb58eb702a70e6bc5378e722b65006365c53099d1a34ad714a"
+      "sha256": "1d5beb8c39dc1fb27ce6fb1110e7f8790aeb5cb2e29fb2264f31eefc8fe1c7b6"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-55-trade-document-provenance-verifier.receipt.json",
@@ -12708,523 +12816,611 @@
     },
     {
       "path": "kernels/fixtures/compute-proof/art-56-tokenized-settlement-fit-diagnostic.receipt.json",
-      "sha256": "fcdfc8ac92efd326a16b075c1facf34338a789937194fd653c2543ba77c72841"
+      "sha256": "d04c0e0de990b3eab7a4b9ff46a8c8c4ebdd6377f57c3508a399d885cb67c2a2"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-568-securitization-trustee-report-recompute.receipt.json",
-      "sha256": "98a633b329e43c0ee5c5a16d2d57b8343659f969533b866990829a65f5c26ea9"
+      "sha256": "c8aa6968132099b88769b195ac39010894982e4647c3210cb6c36cbe5674f278"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-57-deposit-token-compliance-validator.receipt.json",
-      "sha256": "b4eed0c61329f8003be362b27aa9a141c25052e0573cac7793d2ce6de3821c00"
+      "sha256": "3518e3e10da2343fcd50210e0f35309c08f62cc47681de6cffbc10d91facb088"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-571-lease-schedule-recompute-asc842-ifrs16.receipt.json",
-      "sha256": "6584474d3d8f93458dccd247deade6f59b1b67e3a0125953d51f7e8452c2a89d"
+      "sha256": "03e2961e173d84f395ad39414bdbb041e5807510563d7a008a67f61e3fe55776"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-572-multi-garnishment-stacking-recompute.receipt.json",
-      "sha256": "4f1dc1f53090e062555ba9daa7472fab0be4ed6f23c42a6371cf723f9c96ebf3"
+      "sha256": "e28f84f9e38ca032439efe2a408c0e604594c6eb9e6f07a632a43baf6519d7e5"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-573-section16b-short-swing-profit-recompute.receipt.json",
-      "sha256": "32fba1ce12724eb6400533e50db324d89050b6387bcd29e4a8f8e3fff8d42c98"
+      "sha256": "86ab68eb54e97219e0ccd01e0c1a0d446994f8f86a659abc59ef8124292f908c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-574-certified-payroll-prevailing-wage-recompute.receipt.json",
-      "sha256": "083400efa1af8a5f0b723635b52593c25ade958699cb6a3c5413ae8002b62c3c"
+      "sha256": "f6db69a55bb308f224e16b5e85bb6c598c2045f309f167c56882cc7a7886db91"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-58-cross-network-settlement-validator.receipt.json",
-      "sha256": "c6db9a38be67a4c2d82f414cfe3bf6079d0a7ada9130809f67849690189bbc3d"
+      "sha256": "99f9ae3e66a716c94d77a944edc2f7142afa20ac40f0994053b95614dc5636fe"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-584-proof-of-reserves-verifier.receipt.json",
-      "sha256": "12fde96fde500718bb0e24a781d015f50a8f6102055dffb54f06d57897e76b77"
+      "sha256": "9cd42f2f8063d13186fd929dd7eef0113b4d7aad07a71cbd679ab92c26459093"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-59-settlement-asset-finality-classifier.receipt.json",
-      "sha256": "3476aa051ce38024b54839ccb8c6447b4065a781092264e83f93685c96d34949"
+      "sha256": "7a0f71081fde1f2ff44ad304e1dd85805c5f44ec9cb5b0c3caa34e4b0b0f93b9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-592-x402-domain-nonce-window-checker.receipt.json",
-      "sha256": "c2fc50fdbd5e4dac3311e95753a7fe1038c86741962d3588c616750888d60265"
+      "sha256": "4d3e3ccd894efe331161b2336eae9df194216f468c9e2578e41f1322af0a691b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-593-webbotauth-nonce-replay-check.receipt.json",
-      "sha256": "9a8ef63f579babffdf84376f2a8bb3403997ee4488ded222c53ce6fca2366007"
+      "sha256": "e8924f90867188aea73e964f3093fb244f70b9c833877332f53c34e065578c7b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-594-tempo-mpp-voucher-receipt-verifier.receipt.json",
-      "sha256": "3da5fe7c7fff8b6fdb76903ba75abb61e6e099e591018be16e2ceee3ee4e8f0b"
+      "sha256": "6ecaa21799a250c7c7a8c59f9faf7e627634e14c351808419dd0e9335dc34990"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-598-input-attestation-verifier.receipt.json",
-      "sha256": "dab9910eead0f882d6e348615882484deb657750aa531f4002de228c842bf4ea"
+      "sha256": "511360e81b0328a5584bbb2ec8d4ee878d17b6d9705460f1c7be5899b54f6c4b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-60-agent-economy-runtime-fit-diagnostic.receipt.json",
-      "sha256": "384d5a42ee5b861438206420668c6a43919c5441be14cd2e9cbf2aac891b6b32"
+      "sha256": "222c18d113f472d93d64fdc3affd6c12426c05135cf9607acd728f87212051fb"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-604-erc8004-registry-entry-verifier.receipt.json",
-      "sha256": "be8291532aeb59b00ddb4374cadc61d4420a2d3a5410dc6339a936761c8b856b"
+      "sha256": "ffa0a8a776e890d297e2f2119b47636fa4cb04f1aee55e24cd1b683c990ae361"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-605-merkle-airdrop-proof-verifier.receipt.json",
-      "sha256": "176847385bdde94490353a48ef6552e33b34d186bb6746da18004989914a56af"
+      "sha256": "824efdb20a3ca21af7e431a3c6f1e70c08aaa9ad918d271782cc9b8c72b9f624"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-606-erc165-interface-id-verifier.receipt.json",
-      "sha256": "bcb9b31f04ec6c469997e8e3851db9a4685c1384a179c8a3f9f2a80504a982b2"
+      "sha256": "213c68eb7d281a79038b933ba7ba3a968dc532e3fb1bb3dbe58c7c8ae1cc23ef"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-608-erc2981-royalty-calculator.receipt.json",
-      "sha256": "4ea59d0bf2592e7f45e979d06a60f0f8cb1dcc8aeb7d8057038e028e1d3ce2b3"
+      "sha256": "b0d144d25bffb17a2e4f309bf3bf3b3b0c052630a0037035836b1687ca5015cc"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-61-x402-batch-settlement-reconciler.receipt.json",
-      "sha256": "aa176b3108a0f1a0287e89910fa95aad1e8648cc3f0a4b7e58eef344d1f5987f"
+      "sha256": "ae178122e3fdf47f4ee92f3cdf7858086a727a98783f2d3a3dc8003c2a24529c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-610-erc4626-vault-share-math.receipt.json",
-      "sha256": "b24192f170d279e52c37458c8a8c4da8ccde51b0250e5a7e9f1f3e207fefa9d7"
+      "sha256": "b5c26a2c9532cf7a571db21bd7aa5f97eefd85e46a9314c65dcdb0602ea822cd"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-611-erc7540-async-vault-request-accounting.receipt.json",
-      "sha256": "a58da3399bf6402692b026713b808babb1a5470bc7c03ea6e270e64a5c19a6b6"
+      "sha256": "e220930edd7793f7de2bfbd0c3e030dd02c84e6dd39ee947c0f19c4be71d14ec"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-62-ap2-payment-receipt-verifier.receipt.json",
-      "sha256": "502daf148a302c822faa0e116fd84c07924db96ca1cd111d268ea19f45c0b96f"
+      "sha256": "d3c78003b9a2d1a34a8f7001353397f8b96e539c9bed805ba960f8a162ff87aa"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-620-summa-mst-inclusion-checker.receipt.json",
-      "sha256": "0e1f63bf0817721ca12f78ce1d5c147d63f4234945766cb79b386aebd3e61a6a"
+      "sha256": "b5f61be8bde6367720966ee179d1bf720f908c764d1b73a54a1eb4294916cc77"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-63-agent-service-metering-modeler.receipt.json",
-      "sha256": "c6c2531852a24f831754f515c2d9147af76ed14d39e92af9c8568d820fd1b269"
+      "sha256": "7e99580effdeb3fc7132b1110d75816948a7ecfa38f4b050a82625a7d6c99f2a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-636-globe-transition-deferred-tax-tracker.receipt.json",
-      "sha256": "a8f2cddb0f9bbfeedce991aca1fced0a3c51b20837d5931256d97b646060b3cb"
+      "sha256": "e9d0cac77d17e936d9deee10e8c3b75e8cc586a794deb925435290e31d08dc8c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-64-ai-act-highrisk-fit-diagnostic.receipt.json",
-      "sha256": "43b1f54913260f025f1b2f923187a43c95c66b66313504e7332c55ad9165965c"
+      "sha256": "886d9c35fa5f87488ca374f3c11b32a9e3c89126d3bc80846699bbbc8d25ab17"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-649-publish-model-risk-head.receipt.json",
-      "sha256": "a86c2c37ff77f56698bcb1b4b0ac7079b11abde48beaac886300b9dd46491dcc"
+      "sha256": "b03e6acb33fd3059dbfa3ab00060718b7f8082d08a80e0599dd2046cae47845a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-65-ai-conformity-pack-builder.receipt.json",
-      "sha256": "8b215dcc5c4c5c504550791aec61cc7b92f23679916852857aee2905fa9d6c23"
+      "sha256": "de5c5ada977e78073320e0ee02d6e8c95d98d77007a898e3ab4703ca52d92b06"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-66-fria-postmarket-monitoring-builder.receipt.json",
-      "sha256": "094777fd2d0fbd00584124572e4228c647eecdcbd57e56fca34c6b2c5c22461f"
+      "sha256": "7e2ac2699ad9b561912f893e63726bcbd6156941eb526003fa2bb905314d2aef"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-663-apy-earned-recompute.receipt.json",
-      "sha256": "c29bc9150d870b3c6c02872452a7d14c207a7a0bc1b4fc84f0536b2485ae082e"
+      "sha256": "477f5e63b63304c285dbc9ed13329adbb76c51e71ef002120d5112c72a25feb6"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-665-gl-tieout-recompute.receipt.json",
-      "sha256": "6964a5a4ec1c92f8ac383b2e529b274a6facfd0b32ad8ff4bf7b9a04af60ed51"
+      "sha256": "c0f0d60821ac2da38abb1335218053effec3cc77865b1c75baeb399f8725584d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-67-agentic-ai-risk-classifier.receipt.json",
-      "sha256": "7c993022aa362e860dbd70217f7819afa6ed9cd26339036a6f489d4c32186555"
+      "sha256": "7f54a8f04d190d6489028a1d173e3452f46a2d2a77e18e79609e386c220c7024"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-670-examination-readiness-pack.receipt.json",
-      "sha256": "5d9176e579e7d2db2c88db67e32952e77661964bdaf1cc90608593e3246ad5f9"
+      "sha256": "17dd5358ac96910e37eaab7231842a4f7f4f6d16a26683a0bc4bad9c08d049e4"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-671-short-sale-locate-ssr-checker.receipt.json",
-      "sha256": "9076467279d6d8fa8e67bd5e9e660bfea2e00b795822232aed88413fef1a95ae"
+      "sha256": "3da9565c869449aead2836d3c661624b521d614a5483169d9626f519e160058c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-672-fx-funding-sequencer.receipt.json",
-      "sha256": "f59ac5f4ad00d7494213099b06541199b7bbeb08a94d53627043055e108fbeef"
+      "sha256": "e07ed364a7284469b8bf0a7631c19a36eeacae72085aadf51a8db9bb64007a80"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-673-lending-recall-prioritizer.receipt.json",
-      "sha256": "cab85a105d13c4340de4da8ad62e4c7e024608f7ec9e734990966d2209001a40"
+      "sha256": "4ee2259832e7186fc93d09cd98656c279399ae773102e14d17f70073a523eb75"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-677-whistleblowing-channel-clock.receipt.json",
-      "sha256": "1bceeab7098aed9dc1e314ee6fd36ca3f82c57b435ff0f6a334f437e1e57effc"
+      "sha256": "80218e489ba0497a16218425a28945957bbb35096aa0f27ae4534fff822bc615"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-678-consultation-response-tracker.receipt.json",
-      "sha256": "93046b83b0e9ded6379ec47ca204b0c5dac38d861d5257ccc05b189406c09bb9"
+      "sha256": "8fb626e49fcbd80683c9bc2c772b24f4616e106d4084c8e7f47481e56f66cb90"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-68-carbon-compliance-fit-diagnostic.receipt.json",
-      "sha256": "8dc96f5892178de0d4b83287870bd8cddeef3b140656f2de36a1b11f6fcf9af1"
+      "sha256": "78c993a4e3cc28bd1e6a065ddcb9db13a43ca23cf2deaf181814741bddb0c4bd"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-680-control-attestation-campaign-roll-up.receipt.json",
-      "sha256": "cdbfbad943a0a6ded040b0219824ff866f15eaf9c8c213f2db53d1645cfc3800"
+      "sha256": "336064b1a807e2fe22cdc1b5be565fdb77f77ba120c5c8594cd96b4f0f77178d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-681-best-execution-evidence-pack.receipt.json",
-      "sha256": "27cf13b9b618079887b6125566513a620f253029c0d952dc45122501d35584f0"
+      "sha256": "893b96f75f8e1ba9c11586bcdd652bf6d65986e3859fad9e8e7b9a7619b1654c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-682-rule-605-publication-composer.receipt.json",
-      "sha256": "514fd7b360b76deac09414b5f2c00644d4a27d5111b677860ccfddba99d39c84"
+      "sha256": "d9c8f5454d5e654ed3b5f5ca4d68a13f079644d42c69e76e6c16db8d331e86c9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-683-consolidation-cta-minority-interest.receipt.json",
-      "sha256": "e4102766873631e18b61e10863a115f98d79d26c0b79b951daf8ba5fc25b337d"
+      "sha256": "e87b5f2435646da2bec8c7e1f9fcc84fd6776b6f203f1832c988a6975606e028"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-684-intercompany-elimination-netting.receipt.json",
-      "sha256": "283d28f8b1a60b10a9fa98d9e269706fe7e96c48b6851f9ccbb3b556c4cae183"
+      "sha256": "f3bb23ec4555e88291d0cc416fd91e3e0383e8906a09f518323fde93d4078612"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-685-direct-indexing-fit-screen.receipt.json",
-      "sha256": "b39fc7f9f6e8dfa764b0b58116e42e5605bcde81a8fcbca50902c8449e2bf77c"
+      "sha256": "378d3e904154525265b90631bc441ca96b61f18d7116b07c1f049038500e174f"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-686-ltc-funding-comparator.receipt.json",
-      "sha256": "d528a8f677654aca3aedf6eee062dfb087661d3a6416fc50ed81b98ac68c3103"
+      "sha256": "c0e3b3a86860a00b33c97ad2efe4f9682c279327d46b1348b8fa6e9c3f4a2ad4"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-687-wash-sale-window-guard.receipt.json",
-      "sha256": "04941d6f58933306c38a142163ce1f8c0f4a4ef7c8856ae8624b2e5196dbac08"
+      "sha256": "ba9a703cf6c8bc7b42d7c43f54a4aa1bbc3df45469e8bf3f47f6142ca4c70f17"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-688-education-funding-gap-calculator.receipt.json",
-      "sha256": "2b4953663ebd8608e230e2a6abbbc77b0e783bfebf3921ff83c21eb1aeafe372"
+      "sha256": "bc876a074f50916d5598803b01815ebc99e6199b46206a5e65b304ebbd007ecb"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-689-pack-dependency-map.receipt.json",
-      "sha256": "7517e402114438210cd4266d3c1681ebd2f731696a2751e10ea0b875e447b879"
+      "sha256": "516abd0b78ea642ca1382990970af4065e4e8e39f71ff549c09dc5a10cef728f"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-69-cbam-embedded-emissions-calculator.receipt.json",
-      "sha256": "69897539d32ee44306659ac1a814f50056bd5e2ede28d914c5603cdbc3f4c2fd"
+      "sha256": "65114cd7b85849487845e0b30c74867472c6eae630bab635d8eedfe5a0eee074"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-691-regulatory-obligations-register.receipt.json",
-      "sha256": "13ceea8cd5f5ce5407f8d788f18e930bbb2ee1269a262efe362024175f5dd0fc"
+      "sha256": "52179cbed76b473c2c236699e33e7c6d77cd6d07d9b129b001e41b07d87590eb"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-692-close-posting-lineage.receipt.json",
-      "sha256": "e4ef0d6f08702da02dea7e0c0c8436f1220312777aed3572c73d79078eab9215"
+      "sha256": "377b8d34626b6acfff9daaa0b0a479234e60d3f8fdf2588d5c805bfc863d3082"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-699-x402-permit2-evidence-recomputer.receipt.json",
-      "sha256": "ec5fcf63461bd3ef4d27e545ca35a4dc21f62f726f2d3a8857b880ef4c4ec52d"
+      "sha256": "1a9b6947691b6e0533e13b6cb511309bc350d7887628923c1dac635c253d13b4"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-70-cbam-default-value-resolver.receipt.json",
-      "sha256": "e6ec8234d1bdd81e0a5335169b894acb37edf31917c672f2ba7b71aedf1e42e8"
+      "sha256": "645dd048fa4e197c2d6da350b3416b7739f03acadea91610c2177a6a1c63f5d8"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-700-authorization-payload-linter.receipt.json",
-      "sha256": "c06ded1e8b96a6295f5f28fcb4d2466557c3a5219ea1768821120f29e365f224"
+      "sha256": "2f60f64daf6903418ea61c9242917a5384cccabe232d232d58fdb3b37d037770"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-701-three-way-invoice-match.receipt.json",
-      "sha256": "18cb96d190e92fc1cbbb06a433dd4b273dda0b0d953f8d18f8c0218826f8bc3c"
+      "sha256": "92b15b03c46ac99010eb252cce1d8769514ec1dc782f44101296e5453204f59c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-702-runway-goal-path.receipt.json",
-      "sha256": "37d326fcea007cba7566c25c230d86974209653f03f7c866b0a3c35273ec8e29"
+      "sha256": "9d06757fd102d5ffd16bce028811c81ce0254bcc61809b98ece22f037fe546ac"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-703-mandate-authorization-gate.receipt.json",
-      "sha256": "f47602f53e6d0203b84071c8197b57a8cb6750e83baeb0e261652e363c2c88a1"
+      "sha256": "fa1ce2c22b33f7ca5ebe4ddcd8ebdba1e444ee440915ee39fb3e6096e25f0ea9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-704-ai-token-spend.receipt.json",
-      "sha256": "e366416173f3302b3215694dc281d63b1a42bdbfc79d48252ca1c250cc961e8a"
+      "sha256": "9174bf6e5b3601b65d89c16e6e709ac5cb55ce988d8b49caca239d83b530a55b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-705-bond-ladder-builder.receipt.json",
-      "sha256": "3d624c6e4ea739ba54c71f83076aed1e54aadadda5623758b3fddab067873079"
+      "sha256": "19d99dc1bfefd354ad10cba07fe2ea2eac7fdea1bdae698faca2f32716ad87bf"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-706-yield-curve-gspread.receipt.json",
-      "sha256": "3861d70f60661185759abdda539384f9532668a9be315b9fa7946035d7ba698d"
+      "sha256": "f0edc9ea581e018b7844e62bb91285cdf97f3c67ed17cc5ba488e6158b9fa904"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-708-v4-hook-permission-reconciler.receipt.json",
-      "sha256": "0154ebaff587ff4bc68f6b23017224d33cdaf3edea5aadb8f93a2c0d27ca5e42"
+      "sha256": "2ce184fb056b1a13d6f4b3ec4ca9fb4222504cd2e3b9a207837102d87eb45e2c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-709-v4-hook-fee-conformance.receipt.json",
-      "sha256": "383c94f0649b602ac10daeb381ef4419f023d785985672cd153dc78c196db68a"
+      "sha256": "22ca653b1d4eaf7f7a9bf10588a37789044979c0b847021809fd9c6859ba53db"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-71-cbam-certificate-cost-engine.receipt.json",
-      "sha256": "128f96f7ac30c2a471e7c57224dca32cab887c9b8ba81a333709521d62240496"
+      "sha256": "1778283fdd91856442f42b2949e1e4ca7ff4fc395697b243062d55fd257d3309"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-710-tsv-stoppage-concurrency.receipt.json",
-      "sha256": "f1e47d02b04f8d0e0bc53f02b2d4a0ffffca548f1b80f36ce806302866162932"
+      "sha256": "94ca6e9e5e8991fb14d62e86c6f03afec3c10efadadd1885f5c0471c193fec12"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-711-sco60-crypto-asset-exposure-classifier-v2.receipt.json",
-      "sha256": "fcac95bec07c604a8b2531d109008539502c0647673dd05c2f7999a1bf418dca"
+      "sha256": "1dac788472b901d67f53331fda832d810d1302e4e25584e86c5582a64242164b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-713-scorp-election-break-even.receipt.json",
-      "sha256": "c2482e8a2dada95e97d66bfa5ad62d2f635f0b6395994a423279368501a127ea"
+      "sha256": "9bd01bcbe7c92681228357288543d0fafec275cf031ee42e04500fd3d38a00e9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-715-token2022-transfer-fee-reconciler.receipt.json",
-      "sha256": "ae93fb49bb588c3cbbea750d5f3d510de9c73c5a7734d529a086c30d225a369d"
+      "sha256": "fffc70a746169e549068daf068cc1742eaffab8f6c5ebd30d5884733d2a4cb54"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-72-cbam-precursor-emissions-aggregator.receipt.json",
-      "sha256": "07cb631320fac368428e91f2df6c7767dfe56b0883efd8b462b4d546daeaef7f"
+      "sha256": "6a8c0ce30bb2801cad8515b05b4021736b0558be26dcbe61ea7863f9bb12c3ac"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-73-taxonomy-alignment-scorer.receipt.json",
-      "sha256": "58e52c2853d3a649c181e18afd4c1cf7322a68e61d63c5a8a9c81a6f6ee0226c"
+      "sha256": "a0873feb16adaae4acb17004b6fed3391ad8e09121446eaa00d5094e160d2ae8"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-734-force-placed-insurance-checker.receipt.json",
-      "sha256": "d0a8d31ace08596a597525edc3c8ae15dc4e42d8362d1495424195b007e24a19"
+      "sha256": "95e3ad3eaea7d96e60d21aeab71f8b6cd95a5b1124cd84cabc3248be66ff6f99"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-735-solana-dvp-prefund-verifier.receipt.json",
-      "sha256": "a24cd0aa57f5ff1c04f981b60dbc5ca0204f8751646fa5d274fbb71803c7a208"
+      "sha256": "5e578448300452fe9933a19e2a779cccaabf46a6637639c96de9b0448b553873"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-74-taxonomy-kpi-gar-aggregator.receipt.json",
-      "sha256": "fed5019a399c93c021714f79b95b731c4fac3484e53c88a12fd7fa37b2ea5516"
+      "sha256": "84ca0b637da67dee48869275f3c75d000a451f0cede92f38650b39a7803b5b52"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-749-solana-paychan-voucher-verifier.receipt.json",
-      "sha256": "e526f0a4a135c02dd041b77e0cb9f439a08a89f165543b0ba39b3dc4a67bf785"
+      "sha256": "e381008a1ec1ae1d28a4d21b41d378b1c85474557226518e97b5c35db4d51d89"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-75-eugb-factsheet-validator.receipt.json",
-      "sha256": "27443f5a36f00849e0ef1a764c1780a323a4e0b647675751fcb8ae3713755166"
+      "sha256": "01244e2ac1e658d95f72de85988f586b6d595bca2780e09c23884ee77973689f"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-750-diff-evidence-bundles.receipt.json",
-      "sha256": "d7ad2e6926039a6cad4bb2f9bb7f306a8b927576cb8f1c1f109acd136acfcce5"
+      "sha256": "e344be9c285b24741dac52bbe509ea29b2c9cfb0c472b3ea86510e3f906422c0"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-752-freelance-quarterly-estimated-tax.receipt.json",
-      "sha256": "4de1d40e2663c5a263378cca698ed5694ec04ca985c32157b3351330f2a4e243"
+      "sha256": "275495a323f59dbd3906aedbd3fa563cbd91b23a10c0a2889df127627fed178e"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-753-home-office-augusta.receipt.json",
+      "sha256": "1eea8151c0863ad8c4a26173a5b57e8da1f04b6f2da6f5224ad10caecddced79"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-754-equity-exit-waterfall.receipt.json",
-      "sha256": "599ec6b5995252975be9b30de4f4e1fc5331aedae3811c33645288a8dd41f845"
+      "sha256": "267be1af906298c4c11e73d5f6b470ed5b9a5b3fbc0a06ea5884077328c5ab20"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-756-sales-ote-commission-analyzer.receipt.json",
-      "sha256": "46e0201496877182379b473048ed0fab7ab17b280d947a13cdad07ec79c286c4"
+      "sha256": "c3533bbdd408940e6e7e583f78463adcee80cdf01f9d4f79f448d7bb63bb56cd"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-757-dual-career-household-optimizer.receipt.json",
+      "sha256": "bb7cccc25dd76236700bde792917867f6cc38917e2435734ab96e8aa453d44f4"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-758-hdhp-ppo-break-even.receipt.json",
-      "sha256": "7c3723e869574d018c7b2c81c0506d229b94d427fce95a64dfddb242d043f89a"
+      "sha256": "453e3853165040df26f34f34258cfba4a70c395a9cff191593fa716fe1cdd0b7"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-759-iso-amt-exposure-modeler.receipt.json",
-      "sha256": "31f8c74f7a1bf2636b3e00499a6270c786d30208e2c4163befe85d99d93aabf8"
+      "sha256": "d11772d49246ac2e0bd5d7fa504ce9ce6247cf72ea75dcd29e4a3625a6d44a6c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-76-climate-scenario-applicator.receipt.json",
-      "sha256": "6ec884e491c4372e633825edb32d5bd164bddd31e2c451776998254e5bf13328"
+      "sha256": "c9ad195d25968de8d071e465efd5a84048f1245068c69d43583c71c2abd82fcf"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-760-espp-break-even-optimal-sell.receipt.json",
-      "sha256": "9f44269018c30756e4f0d4fee8e5c9701e67becf575fe4d8f9302de3f9e4b013"
+      "sha256": "262a04677af15d8e48760737d298b63df43af6e72a4b63c0ac3adb6fadadd48e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-761-caregiver-income-impact.receipt.json",
-      "sha256": "8719ec29775a01bef54caafbd2aeffb8dd325cdc2bd70611db37fd05f0fb189d"
+      "sha256": "d2f657bdd56c306bc41f024d56793011899848dd1b38c890c92d74c193051e83"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-763-ai-displacement-risk-screener.receipt.json",
-      "sha256": "7f608dd26e09ec4782c1668425b2ee458eebaf0b8fa5a2d5cfbe31c3060cf863"
+      "sha256": "f3948202bc89365a2d9e40a88b6680435356d1e80339049ee937f9381295547e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-764-solo-401k-vs-sep-ira.receipt.json",
-      "sha256": "f6beb838809e1af2362b35ed4e4ee05599fa6d7fda31f6c9b2b2fafc71de6aa4"
+      "sha256": "ff2dc3ce0c0f45c60207d10bc06653a0171a8fafd0e5f24740e2aa05152949fa"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-765-dependent-care-fsa-cdctc-optimizer.receipt.json",
-      "sha256": "4cf3f467a83f462f806d437c59d6b0f938d3ced0273ead1a9ccbe5e98dfa2d4e"
+      "sha256": "a7580aaa0d789935a9a88375babe9c69877dfd9f4717aa96a0ba7e1c64c95149"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-766-parental-leave-income-gap.receipt.json",
+      "sha256": "149f3904f2bda55777ea609ec1079df7ed406d1a909f3f2136e6dfe8ef598e20"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-768-medicare-plan-comparison.receipt.json",
+      "sha256": "55704e08cf35bf8eeccdcd6387377f8dbcf8f92a02a67edc4d92f173dfe3ad1d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-769-medicare-oop-exposure.receipt.json",
-      "sha256": "5e4ddc7cb6324282147ee0c01f11325d5b78a1bf8f216e85e1a7d7bd5f81e4a7"
+      "sha256": "526448f0bcae2003e191a5ae3ee218f4115ad48992413a539efdbeb5bb3523c1"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-77-t1-settlement-readiness-diagnostic.receipt.json",
-      "sha256": "5c262b44644a85bad878eb23b74228ef317d6cd02f1cbecc5e8f2633a4712b53"
+      "sha256": "977c632be947857bc7fcd2fad9aa047e39a978b9db65b47252c3bef1d98dccc4"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-770-total-cost-of-homeownership.receipt.json",
-      "sha256": "1d8471d1499b202e10105bdc50af719d4da50df03d85aa6b0bf66ea0629a8380"
+      "sha256": "72159a49a8f9c95e3559116824375799f9f40baec7fd35fd33abc2b246d197cf"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-771-automation-payback.receipt.json",
-      "sha256": "df3a07acb1a6854995ceb38a37c893e43663fea5d18bc4cb4bb9f719c3eb09bc"
+      "sha256": "e5deed33ce02a805b70d10dcc1f007d83c38bbe658c015fa859aec1f42336c15"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-772-money-primitives-demonstrator.receipt.json",
-      "sha256": "a0b9f696692528ad541362f28f6514fe9d0cc1feb71933fa8d06c286f044965c"
+      "sha256": "223ac5a5ed731a470b1eb67769ec1c4336f7603d4381ebfc346d480f24eeda71"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-773-daycount-year-fraction.receipt.json",
+      "sha256": "8a9fad049db906ed751c95bf762b952ef8176cc1acd449e0e9ab34841336a3bf"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-774-beacon-seeded-fair-sampling-v2.receipt.json",
-      "sha256": "c73b1b8fea947c81d860178296afcbc61e8e8ff48bae6265fe2e468eedb862b1"
+      "sha256": "f574094a63561fd176dbeff04675b4ec6450772a15befb0508dc40d893908e82"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-776-paypal-dispute-deadline-evidence.receipt.json",
-      "sha256": "21491727dfa1257b5d41b084273e9d235db471017060546892f8e80996e53d73"
+      "sha256": "261e7ce3f05f9bf00e83ae73e3cba3a7b4157776500d2d911cc5c30ffa6690f8"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-777-psp-dispute-reason-crosswalk.receipt.json",
-      "sha256": "00ecf999ab9792bac6084af5772a8bc455db634b49b22a8397c85f61cbfbb727"
+      "sha256": "ceafa961a5d6e438fd26d384eb142f783855c9366da3f45b8575b39f7e51c0a8"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-778-token2022-withheld-fee-reconciler.receipt.json",
-      "sha256": "6e1e0da1d689ac1a7cb9c302a11831eb7864fdc635e405b2c543effc85be6bc8"
+      "sha256": "821b1dda1e210843d008ba2ff5116897945e1b80d0cf54f24e2b646d592abfd7"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-779-bnpl-plan-comparator.receipt.json",
-      "sha256": "5725a971514198fc1af6dd936eb946d4261b92294c45414c1ab9400094ea9bfa"
+      "sha256": "484e5b180b6e553f4b2c007d28e179dd4ea7e206c2fcb4b8026c211d75a209d7"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-78-csdr-penalty-calculator.receipt.json",
-      "sha256": "edd724303bd38a746a5a1841a6deb64910cf081d28b07270124f68bedd7d67aa"
+      "sha256": "efce855af3f0a090019514b3851a99c6a9970445cd81374ab7e46fd21f59cc78"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-780-solana-pda-ata-audit.receipt.json",
-      "sha256": "6367b680990ea8e2cce2bf65c33df630bface44ba6e97c844272fef56aceb16d"
+      "sha256": "384007ec0d5c90eccdeb9d2c9e92fedf4ddefedd4a46a7e503eef922aaa0fc34"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-782-modified-premium.receipt.json",
-      "sha256": "73a4a7a41e111440e815ace75f713e3f9aadcc74c68e138bcd056c3a86fe8941"
+      "sha256": "ed069382b3b967587defbe7c691098fcb493da97ce770f258bcc1a007df8ee62"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-788-csv-rfc4180-parser.receipt.json",
-      "sha256": "ce81ccafcfecda470755a990cf1d9c6dcc338034f56fa274efdf96cf72935092"
+      "sha256": "044cfa2b6350af94fd3c588bfdf9056e89e30d4660cc3ea1a6fff1259efe5c0a"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-789-stablecoin-admin-role-lint.receipt.json",
+      "sha256": "e6b9523bdcffaec23008480763aec40b95cc4503857edd1a2915f6a484bafcce"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-79-settlement-fail-predictor.receipt.json",
-      "sha256": "5c0ada306da330a7814f9eb3c2f0d500f52b810bb661647a21b5a8e17a7bbac0"
+      "sha256": "89fd4a1801af8ab40a9668cb8090362df7f50ce6044b38e28e11370613a7a4f4"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-791-check-je-multicurrency-balance.receipt.json",
+      "sha256": "fbeec5a83a70b486c63846f055ca482dd4042d868a81661607d2b13aac82ad9f"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-793-government-stablecoin-acceptance.receipt.json",
-      "sha256": "c28fb5a0fec4bd2ada71edce814d822690a44de7556e07c022331dab2140e8e3"
+      "sha256": "c571fa75f01eb838c2a9a801238b2d1c0a8c1ee514a300cc3304a4505c0f66fb"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-80-ssi-conformance-checker.receipt.json",
-      "sha256": "8d3f1fef6251ef0de4ee6a1d9af827df1bf5b53f4e2abbf82da594db39e722c0"
+      "sha256": "d5b0db0d51a63886155cea3be2843b67cb3b28ff5083bc5ac106487922cd2094"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-807-erc3643-transfer-decision.receipt.json",
-      "sha256": "5b317f296e5dcb5b7503b7174222aad051a08b711836315c9a05479b093ba1a0"
+      "sha256": "e249397da975efb1cf2e10b9950c2519a55fbd49bcc8d966952dd69e0660430d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-81-allocation-affirmation-conformance.receipt.json",
-      "sha256": "f8a7d37ab17ad72f1b655a3f83b0c8b59a925b6e50f88000510118caa3f45724"
+      "sha256": "0ec06bee51a95687e8db0c154fb9ea647a802a4284466afbfa74e63b5a86cfef"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-814-qf-pairwise-recompute.receipt.json",
-      "sha256": "211382d3ced82fa7512a49d66c6e9b13a97f875edeed362cc51f549073ea2f02"
+      "sha256": "4935739d50b7ca404ccc1524e0bdacf4b0cbc8ffc25890a9b20526c858d63533"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-816-eip3009-agent-spend-gate.receipt.json",
+      "sha256": "ba5c924c2a71edf470d6c5c4fd73f8f4d816c3c670f336a49174e55a7b5f2dd5"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-818-zcash-reg-classifier.receipt.json",
-      "sha256": "393b5dd3b45a75717cd1e128671a41036c6aaebe294361b3f226f9686f7a1d6d"
+      "sha256": "68bd01062baebc3fa80b9daf7ef0bb30cc8f5c8ffa83238dea2723d9243cc8df"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-819-ucp-request-constraints.receipt.json",
-      "sha256": "ce96c6a62678ef547317e770b78b624af2b1864c3c1c5c5a3397b2810f61f45d"
+      "sha256": "73b575f21d95575ceb96cbd5a01ac88ec87a67545b5cabbbd7dab156e84e5d4d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-82-securities-settlement-message-linter.receipt.json",
-      "sha256": "141ab736b9a112f0fb36c66d40b1ef007defac3730e57af01f996286f44d576b"
+      "sha256": "54a549ccf9ba40b32bdf42d375ae3087baea0555fb1781a921e2dcd8a469c4f9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-820-negotiate-ucp-capabilities.receipt.json",
-      "sha256": "babf3d0496f153580edbbc1b25432defcf9658480e1206735899e8e78122d6bb"
+      "sha256": "20eaa131d8770db52fcce2f99cffdcd0f1c2497d888ba94001087766aac2350c"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-826-authenticator-assurance-level.receipt.json",
-      "sha256": "d6d86c73b35401cf3ddb26f4e5689b9c0c1d019fdd45a7ca85733276b54daded"
+      "sha256": "e9387d2cbc85010551110fdd51462f08667da72d3ac09113d1d6455f44ec281d"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-828-reconcile-omnibus-token-position.receipt.json",
+      "sha256": "764cc4a0e0ea91d15b5b455171f570f1e91c216faca003df70fac2b91a52b1f5"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-83-buy-in-exposure-modeler.receipt.json",
-      "sha256": "84ce35291115b9c292daca8e925d2d46bced83d7d41d1f70289c9bd1cfc563c9"
+      "sha256": "2dab9fb9b86f2e377789529780cfa6f9052a227c80c5023268fd8d2399bf7da0"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-830-eip3009-spend-exposure-reconciler.receipt.json",
+      "sha256": "75da4dfb734c7fc4cc7bf1b514bdb94da2ffcb8411c4299f9f5399db1695251e"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-831-receipt-export-envelopes.receipt.json",
-      "sha256": "b4986436f504f6737a8c73aba448221efc6189eeb0bf2fb31c1ab28de14edabd"
+      "sha256": "3103b804c5cfcc9fa75dbd9c4d8f5021e43e281f30f972bc74afac7a8b7d5ff2"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-832-card-data-flow-scope.receipt.json",
+      "sha256": "4cfc95e446e4df0ac3df39a7d6ddaf944e415bc31a0d995f2d48277236ad68e3"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-833-lint-pan-sad-exposure.receipt.json",
+      "sha256": "887ba651d2c698e2006e674d95a9c0e4593f015aebc14dba954bb4500379f526"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-834-asc606-transaction-price-allocator.receipt.json",
+      "sha256": "d2c80f500d8f354be535e64caeaf03ef3c104d8d37c1f731fdbcd3c9d6040c96"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-835-bank-reconciliation-recompute.receipt.json",
+      "sha256": "a0489420bd9536c6f8cc8fc1c9ff9aaf15a7ef80e43dcabb58e6df4e6a44e750"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-839-statement-footing-crossfoot.receipt.json",
+      "sha256": "9902761da70d3f1598922b5c8f433f26f31c6adf9e59b6300952aef32d5ac149"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-84-settlement-efficiency-kpi.receipt.json",
-      "sha256": "0d14ad7a4f2fb4b818b09acf75149dbf052e8fbd8943a102180b45c4b1dd8f3c"
+      "sha256": "b1344f7672cdc45a73bc4771486ac9b3806253055522b43b4eca4241f7b53978"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-840-gl-flux-explainer.receipt.json",
+      "sha256": "b8198acf42f3a1820c034274323efc2c5867cb7663171f931d0644066e694047"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-842-soc-report-coverage-gap.receipt.json",
+      "sha256": "ee63d36f48a6e51b22462b25cc742e5346df856e7330601003b4bed49b4866c7"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-843-tap-message-validator.receipt.json",
+      "sha256": "b3ddae64899a4840f71e0f3740bba46b10eac8d987f42e4c736fba4865a0c450"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-847-cashleg-window-exposure.receipt.json",
+      "sha256": "febeefe1431e9da9ed726b516e4d849e2322cd41950222cbd6907bcadf2bc386"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-849-deferred-comp-457b.receipt.json",
+      "sha256": "33e65ad6dfb18cd0f8733096fd503f7ca5f81afd66c8544ab8d9d5e5dab070ac"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-85-pqc-timeline-fit-diagnostic.receipt.json",
-      "sha256": "bee3910b040382b42053a06f90cab61f391756a1960ade4348f40def483e180a"
+      "sha256": "cbc2f24d0f2984da11383f5a82254c271d5714351d155d893d7410988e432784"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-857-average-price-allocation.receipt.json",
+      "sha256": "43622a09cea2622fc7c9e13aa461d1c4440e7f69039ecccd50ab2e12873dfbe9"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-86-tls-pki-migration-planner.receipt.json",
-      "sha256": "19f07d39b756f5fe7d6d71fb405539194d90c0bf92b58cd2e2281a928fc15594"
+      "sha256": "4f1af1ff48b9bd66a6251cc6364af9d5b3d1f7bdde750ea139fc485111c48ea3"
+    },
+    {
+      "path": "kernels/fixtures/compute-proof/art-862-recompute-book-mtm.receipt.json",
+      "sha256": "8b76fafb8909e56a34745965f696149a976e4af7a2f4530d49b427a60a51a792"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-87-iso20022-pqc-readiness-checker.receipt.json",
-      "sha256": "99d1abea15e9a9c3c4e00264d31272bff220d310e2e028855e1d9f8349bb3af2"
+      "sha256": "8e43d7ddeb2653708e9be78d0dcbbc8bf2e4975f3f50bd0bf499be71f41895f8"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-88-fido-pqc-conformance-checker.receipt.json",
-      "sha256": "799d4d3ae501b52e56c10620e71b9d1e18f29f28224042206a61803f3b43594d"
+      "sha256": "1eb5a280219495c7cac7a7ae0de70acfe364145ff7dcdba4d6bbb43c3cf99499"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-89-blockchain-quantum-risk-classifier.receipt.json",
-      "sha256": "d88590db648ce32d2538f3b748aba880114e0d098433707eb711d6669df4d443"
+      "sha256": "4c22cc94fef2b3c87359e20490451b25421b267fce162b3bb7329bfecb790368"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-90-sanctions-screening-fit-diagnostic.receipt.json",
-      "sha256": "c351b44adc12683e6e92573be2e8489a43e1ae6278c11f8b5e0f6d8ec3db8276"
+      "sha256": "c8782e2a98f2cda18a824a7be7e021a57a00d6bf9d192769961509c0d985695a"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-91-ownership-50pct-aggregator.receipt.json",
-      "sha256": "3263233003f7e058da8646eabee1046184602f35ea26ad23ebcd100575e8c588"
+      "sha256": "f17ec51ce74a0bcbecea1ddcdcf58f82160557870ab0550bda27ce8c239ececb"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-92-screening-list-coverage-checker.receipt.json",
-      "sha256": "46a21bb3010add36fc604e8aacdbfdb838a464d9853493f7caf906ba05f7beb9"
+      "sha256": "26b254cdb5b5d75364ab0a17ef3e9a6f1ca711cdae91b7f555a8382fdbd54a9b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-93-fuzzy-match-calibration-scorer.receipt.json",
-      "sha256": "b6fbda27898169f6e80691e6d1b835297296084a4f439ec5557c22e7eb282bc5"
+      "sha256": "90193c5bb465fa03d00de3abc386b88f91f6bd75442ccbac73534a073e4b883d"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-94-eccn-dual-use-classifier.receipt.json",
-      "sha256": "46c17677fdb9da5c59e559c18340ce0da6580dbaf1dae19118f3fbe611f1d7db"
+      "sha256": "f8e152b1420aba5605fecdbc84897d502baf2c63a9e43219e78d78089daac537"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-95-circumvention-diligence-assessor.receipt.json",
-      "sha256": "6240b742d6bbe2da01c361a0d10aaf8c3290d9d94aa7c28fb6696eaf7cf33fb0"
+      "sha256": "80e81dfc7d899f794612edb65b28f6bce61a05b62af12459c39acf7521df8dbc"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-96-no-russia-clause-pack-builder.receipt.json",
-      "sha256": "302bbe56ff6a4a9948dafddee0faab4a0dec301dc7955d2a5176544df0f5c701"
+      "sha256": "344a68cfbb4e70bd40dbdb06a317744ba6144fafbae68340f5ede89c72e01a3b"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-97-sanctions-screening-quality-scorer.receipt.json",
-      "sha256": "8b8cb4db0f1ad21e84fe17bfb6726cc50b4942c8b9d04073cee09f2a35cb0cfb"
+      "sha256": "e69ff06a74765ee4c89fcc606342c3e4c9f0bf9bd7b9df1586736fc4ef99627f"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-98-mica-casp-fit-diagnostic.receipt.json",
-      "sha256": "634f763f048bf90a0965e32e625940c8065b821dca71eef40dfde97b9f9756a0"
+      "sha256": "b476c355cd96ad0c048c95355dec8568c8d2f5da7bdeee5f7cd927b40cb56798"
     },
     {
       "path": "kernels/fixtures/compute-proof/art-99-mica-transitional-deadline-router.receipt.json",
@@ -13232,19 +13428,19 @@
     },
     {
       "path": "kernels/fixtures/compute-proof/cry-04-merkle-batch-verifier.receipt.json",
-      "sha256": "d1975a2cdc21a3231893de292fad86b8710e742ffa4849f2c07f10fe57bf833f"
+      "sha256": "34cacb9486fdad177aec05bb8884881d3c86b16d8d536f4a186077721efce3c4"
     },
     {
       "path": "kernels/fixtures/compute-proof/cry-05-agent-action-audit-trail-aggregator.receipt.json",
-      "sha256": "388f51df2e7e5966b65d6cbe835317734d4f6399dddd99e2cf4da6743ff2f24e"
+      "sha256": "a5723f8fe5fef44a49f51dfdc0b5584c2000e463d4022740534330f632f59415"
     },
     {
       "path": "kernels/fixtures/compute-proof/ml-01-isolation-forest.receipt.json",
-      "sha256": "77ce10c5ff59c539021d317e276458016bf6d630503262ae7dc27f95d961df95"
+      "sha256": "5c5bb1b24e4fe13a7175a6c6fe2a548a9dbd16b8d38b2816368cde9e2c97cabd"
     },
     {
       "path": "kernels/fixtures/compute-proof/ml-03-timeseries-anomaly-detector.receipt.json",
-      "sha256": "7caf3fe9e780f59ba2e66eefcac4b615ba2a4d27cff1eac9bf4afb7300e6df38"
+      "sha256": "c8bedd378019df0e24dd4a25282be7dc65beccdf4756bdd6cea1ed5a82771f42"
     },
     {
       "path": "kernels/fixtures/compute-proof/PROVENANCE.md",
@@ -13252,19 +13448,19 @@
     },
     {
       "path": "kernels/fixtures/compute-proof/ptg-01-ap2-prompt-template-generator.receipt.json",
-      "sha256": "0b34f6fc520d466929ee96eb7e88f8a734fc41da3e7602b20af16f701b83579e"
+      "sha256": "dd97d21ab9cb6cd4f00b4921d74133e9caf8db5197e58f03d3edc1c9d738a521"
     },
     {
       "path": "kernels/fixtures/compute-proof/qfa-01-options-greeks.receipt.json",
-      "sha256": "9161539db92e725058d268d053a78cad903b3b6a7c21a7d9436921276ebb3a3a"
+      "sha256": "cf9383f5975304ab30de4a746a2c92d0735cc44bf49af4f237ef660d67ee16bd"
     },
     {
       "path": "kernels/fixtures/compute-proof/rca-01-frtb-ima-pre-validator.receipt.json",
-      "sha256": "261fb611f1bfeb629e1b3f9767b9f79eb154d88723b0fa3dda1d8b52873cdf3e"
+      "sha256": "5bf2d1c9af3461726038a84386fe0ccee8a8e5cad5df77a84a5280211f093213"
     },
     {
       "path": "kernels/fixtures/compute-proof/sim-07-open-banking-consent-flow-stress.receipt.json",
-      "sha256": "03179d1aa2630a87a394c44826a2c3a439320a76c12ca3333f7f394a0e38bd8f"
+      "sha256": "d1140d21695c3bbf1fce3d0e5bbb45719fd10d8b43ffa6a4b02fe1f80725e49c"
     },
     {
       "path": "kernels/fixtures/cry-01-zk-compliance-proof-generator.fixtures.json",
@@ -13496,7 +13692,7 @@
     },
     {
       "path": "kernels/index.mjs",
-      "sha256": "28d6932ed2672e6f155be87affa8d923a247bda7caf6415f349530265a07cce1"
+      "sha256": "32bb757400447fd465627c43d79345ace63c38b3d760b1e650d6e07b7cf6d951"
     },
     {
       "path": "kernels/inline-hash-equality.test.mjs",
@@ -13660,7 +13856,7 @@
     },
     {
       "path": "kernels/registry-lineage-records.json",
-      "sha256": "48d35dcc8e7619fda1a8405226232ef956a27403f29fb163e2ae7f98c581b632"
+      "sha256": "f6c4487eb972226a49dd943904bcc571b28a58436db3a8129692453bc1f30513"
     },
     {
       "path": "kernels/seed-replay.test.mjs",
@@ -13740,11 +13936,11 @@
     },
     {
       "path": "openchain-graph-v0.4.schema.json",
-      "sha256": "ccbc31d3a1bfb76af39693792133ce51f8ee75d0e6f56b540c76261f46f4e4d6"
+      "sha256": "165806491f7a1c0917fb03f6210c66a90999df76710ff44d69a04b382b8ec64f"
     },
     {
       "path": "SPEC.md",
-      "sha256": "c98fa06dea9858ac26301ea990afb1670da93ae75342598943d966cf8d266395"
+      "sha256": "37b2765b72de9ec5b40410b047032dc017c20b2a4ade61ca2f32e5d748b55dd6"
     }
   ]
 }
