@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-230-compute-hmda-rate-spread",
-        "kernel_digest": "sha256:bf8ab4e43a576fd89244c8f1a43a0adb3c8ae4fb433d163a90773584efe86b9b"
+        "kernel_digest": "sha256:33f284e038b596eed9f963b9c4b40d9ff173705ae1dd8c1df3b36acc63e159c5"
       },
       {
         "node_id": "n2",
@@ -25,7 +25,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:25f55248e948d0706027630c7faa9a7a7f63ce6cb9eb9d0673f2b120191e7082",
+  "workflow_manifest_digest": "sha256:7232f5c6075395aff13cbfa292c8063f889f6c830463366b41c03ca529e5c2ea",
   "declared_inputs": [],
   "steps_meta": [
     {

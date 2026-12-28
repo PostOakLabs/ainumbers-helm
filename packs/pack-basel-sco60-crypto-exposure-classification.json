@@ -13,14 +13,14 @@
       {
         "node_id": "n1",
         "kernel_id": "art-281-sco60-crypto-asset-exposure-classifier",
-        "kernel_digest": "sha256:27ca4b94e8f9b63be974894cab2c35fdb00b72b8c405455fead9dc3a6de0cdd9"
+        "kernel_digest": "sha256:2590e8978af8218211c4676f99c4fba8e53fcd8ecbb381b0aa22bddb88bd9ae8"
       }
     ],
     "connectors": [],
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:e7c174de6949a92e33a08b25ee489424776b1aed399e82ed18f6b28946e5064a",
+  "workflow_manifest_digest": "sha256:b3368d50912053d2c826ccc0806f7c73895248e0cf923ba67dde4c1f9694b71a",
   "declared_inputs": [],
   "steps_meta": [
     {

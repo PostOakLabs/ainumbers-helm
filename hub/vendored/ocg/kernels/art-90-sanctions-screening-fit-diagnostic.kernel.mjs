@@ -7,7 +7,9 @@
  *
  * Citations (verify before citing):
  *   OFAC 50% Rule guidance — SDN constructive blocking via aggregate ownership.
- *   BIS Affiliates Rule (15 CFR Part 744) — in force 29 Sep 2025.
+ *   BIS Affiliates Rule (15 CFR Part 744), 90 FR 47201 (30 Sep 2025), effective 29 Sep 2025 —
+ *   STAYED: suspended by 90 FR 50857 (12 Nov 2025) and the suspension extended by
+ *   91 FR 70789 (9 Nov 2026) through 10 Jan 2027. Not currently in effect.
  *   EU 20th sanctions package — 23 Apr 2026 (anti-circumvention + no-Russia clause).
  *   EU dual-use Reg. 2021/821 + Annex I update in force 15 Nov 2025.
  *   OFSI Consolidated List closure → UK Sanctions List sole authority 28 Jan 2026.
@@ -165,15 +167,15 @@ export function compute(pp) {
   // --- Routes ---
   const secondary = [];
   if (ownership_screening !== '50pct-aware')
-    secondary.push('sanc-ownership');
-  secondary.push('sanc-list-coverage');
+    secondary.push('sanctions-ownership');
+  secondary.push('sanctions-list-coverage');
   if (fuzzy_match_governance !== 'calibrated')
-    secondary.push('sanc-fuzzy-calibration');
+    secondary.push('sanctions-fuzzy-calibration');
   if (export_control_exposure !== 'none') {
-    secondary.push('ec-eccn-classify');
-    secondary.push('ec-circumvention');
+    secondary.push('export-control-eccn');
+    secondary.push('export-control-circumvention');
   }
-  secondary.push('sanc-screening-quality');
+  secondary.push('sanctions-screening-quality');
 
   const primary_recommendation =
     program_grade === 'A' ? 'Program meets standards — schedule annual review and re-validate ownership screening against BIS Affiliates Rule' :
@@ -195,7 +197,7 @@ export function compute(pp) {
     gaps,
     primary_recommendation,
     secondary_routes: secondary,
-    always_route: ['sanc-audit-pack'],
+    always_route: ['sanctions-audit-pack'],
     key_dates: {
       bis_affiliates_rule:  BIS_AFFILIATES_RULE_DATE,
       eu_20th_package:      EU_20TH_PACKAGE_DATE,

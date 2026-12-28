@@ -18,7 +18,7 @@
       {
         "node_id": "n2",
         "kernel_id": "art-436-bhc-schedule-hcr-capital",
-        "kernel_digest": "sha256:3eb8ae80e279ce36b74155e260a9f47adda9dd53dc62f3668ff6dd3a1e90b295"
+        "kernel_digest": "sha256:25db1e82d6e63f9e84a67e58bb1dd3368d3ade4af4f57aec69bb832c4535bb95"
       },
       {
         "node_id": "n3",
@@ -30,7 +30,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:46e4cc93d73cd9771f2744dbf1027ca450f7f1f0e136a4c6ba89c198f5e39a13",
+  "workflow_manifest_digest": "sha256:58914ede2666926cd9486293904195deda6ac12a7ff201a066dbbc36c73c2bd8",
   "declared_inputs": [],
   "steps_meta": [
     {

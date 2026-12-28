@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-538-custody-segregation-ratio",
-        "kernel_digest": "sha256:8791e2f24a2de92cbb8f32606cebc9fae0e42650fa20eecd57129ecd6c2fd8a8"
+        "kernel_digest": "sha256:6b260d49e8551ee7a721a44e954c6426d4b49da1bd80cb8b3e6275a40f6621e8"
       },
       {
         "node_id": "n2",
@@ -23,7 +23,7 @@
       {
         "node_id": "n3",
         "kernel_id": "art-540-por-liabilities-composer",
-        "kernel_digest": "sha256:563cc673f35c6b1c66e152e11a07460a4cfa55b51028b1dcea2c42733e1b10c5"
+        "kernel_digest": "sha256:2f155ddcfaf876ce25ccca338448ea0f737de117f93505610c094719fb2260f3"
       },
       {
         "node_id": "n4",
@@ -35,7 +35,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:4bd77f8da3f1a28094e5252fbf646b7e2b8736e0f897508eb32cb2da4bad6b59",
+  "workflow_manifest_digest": "sha256:ee76751e0debb262e99e1987c434b83d27feae3746521b4de11bffe2c8f35afd",
   "declared_inputs": [],
   "steps_meta": [
     {

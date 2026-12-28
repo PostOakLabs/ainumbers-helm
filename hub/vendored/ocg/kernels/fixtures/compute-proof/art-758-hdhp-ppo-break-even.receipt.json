@@ -2,11 +2,11 @@
   "type": "ZkVmReceipt",
   "system": "risc0",
   "receiptFormat": "groth16-bn254",
-  "imageId": "sha256:a1a0bc89b5b1febaeda3519f6dbade0fa5ac16beeb143c4e1b01689573567bc6",
-  "seal": "Cte5BVKhrQD7lZOKkrrnbYbPwxiOearLJoT9HX8er9soGJ3NHXShWySTwqcIvwoa83tLROV5UellZpBVjMXA6QsiYkocnnyy2a+LjEK3MgfMgCi6OPl+4N65H9iesc+YFyYmjj9fNsSxhW0id6glFt6Qo1J8OW74nKjvCLFDahUZrGkhMWziOc+i3KwICzdGQv7juDvpZem4VgzARNS89ByyzZKwmpjsyZc7K1DBdMbWj1Eh7kMMmo+IkqN28Ws4CfPiyyT8UKvsORnG3hkgyUGBPotnn8qhcG78NEx+GFol48qXb0YL1o1IP+tCdSYj5GKyzF17SS1MUyBsoXqCxA==",
+  "imageId": "sha256:bc07da19c899768781e91e439961b7c4da40bb103fcedba161f93fb5ccaa6d68",
+  "seal": "BiWJf+SWN1BezaY3jr7J7oaIu7JF3lYiZB32ZjuEdTMITVKvAf3L1hWFde9i23+J0qbHj0gWW2kjJLSgYDQtviFmu75kBzscg0zuwdvngdicNdD9SVFdTF9WutXrvqeCCTGOlmwtk4xhjsl4WZi5Lx73mbeDQk/+H/U4ficmJNEnUk7SRgFjh4cQoFLcdn5ptIFm1LHtEiL1Yzp8A8sXbwX1pPd07K7aKOv3jwKfWdZtizctUT8X2KtHbjmh7R1fFhEct6OoQVJQS7zRv2ND31YvKlX/DMJTUKC8a+1f4rgNhDohlFU0D6T/PluqQ/VFukMUnAMDYXLoVedW/Zc19w==",
   "journal": {
     "chaingraph_version": "0.4.0",
-    "kernel_digest": "sha256:f7ee5d3baff235297d8382e1aae987363d0a062aa075b9ba66df59a826c5bdbe",
+    "kernel_digest": "sha256:b8e130594ced7a26c277e494dd71ee6d091bf5ed600b51068db12684f4a82d37",
     "output": {
       "as_of": "2026-10-13",
       "break_even_spend": 0,

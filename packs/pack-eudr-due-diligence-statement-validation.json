@@ -23,14 +23,14 @@
       {
         "node_id": "n3",
         "kernel_id": "art-167-eudr-commodity-scope-classifier",
-        "kernel_digest": "sha256:40d480ee243c1129a894f873de670a195ee2a65e7057d3c68c734f66227fb2da"
+        "kernel_digest": "sha256:a79fd89e196ffad473a9abedbf4e8c33a2a024f3c92773d36f0ad6ff92fb4002"
       }
     ],
     "connectors": [],
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:5166339ceb47542d81031c50d97d6f3a847b80ea9e7b0ab467164d3624d04bc3",
+  "workflow_manifest_digest": "sha256:353ea8493147be2fbb4ad503134a55f9cd3039675be9f6710c3f683ec4e57a6d",
   "declared_inputs": [],
   "steps_meta": [
     {
