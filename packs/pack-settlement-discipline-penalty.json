@@ -1,7 +1,7 @@
 {
   "workflow_id": "pack-settlement-discipline-penalty",
   "name": "CSDR Penalty Calculation & Exposure",
-  "outcome": "W-A flagship. CSDR cash-penalty calculation incl. the Oct-2025 RTS rate increases (ART-78) -> settlement-efficiency / penalty-cost aggregation (ART-84) -> audit receipt (cry-05). Computes per-fail penalties and forward book exposure. Decision-support draft.",
+  "outcome": "ART-78 estimates CSDR cash penalties at the rates in the Annex to Delegated Regulation (EU) 2017/389. ART-84 aggregates settlement efficiency and modeled penalty costs; cry-05 provides the audit receipt. Estimates use caller-supplied fail inputs and durations and are not regulatory notices.",
   "spec_version": "ocg-control-plane@1",
   "manifest": {
     "manifest_version": "1",
@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-78-csdr-penalty-calculator",
-        "kernel_digest": "sha256:696b46349d69a4f615727264f5a7a59492a6dfc1eb9b73e631af142a6d436a80"
+        "kernel_digest": "sha256:5cf9066ee37f3643e03073de0e2464da2e119581eaf8e4c8d11fed501da5b5c2"
       },
       {
         "node_id": "n2",
@@ -30,7 +30,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:933ae347a45dee36fef196cfdf59b7c6df5ac0645881fd7a3012e4e9f42a61ff",
+  "workflow_manifest_digest": "sha256:1f34ce4fa3ee44c66d979636aa849cdd8ab4692eca7c7b2d4933ca4dd1b43104",
   "declared_inputs": [
     {
       "from": "art-77-t1-settlement-readiness-diagnostic",

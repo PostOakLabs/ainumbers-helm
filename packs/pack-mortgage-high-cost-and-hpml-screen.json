@@ -13,7 +13,7 @@
       {
         "node_id": "n1",
         "kernel_id": "art-234-test-hoepa-high-cost",
-        "kernel_digest": "sha256:55ffa3354198aee2a6c610962a6463ee8c8b54ae0f605f4f5f67b3501780d1d4"
+        "kernel_digest": "sha256:cb48e3115d0088a95b4a2e117c24ab0457141484faf604e704bf4c9d534a087c"
       },
       {
         "node_id": "n2",
@@ -25,7 +25,7 @@
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:70d40da8c3f54c57818873830ec389fa50ec8751bad27fcf0d8aeb3028406604",
+  "workflow_manifest_digest": "sha256:51cdba26ec2268cf09793537c8866a0cdcfee27c2420da43a2043c84d6249977",
   "declared_inputs": [
     {
       "from": "art-220-reg-z-threshold-lookup",

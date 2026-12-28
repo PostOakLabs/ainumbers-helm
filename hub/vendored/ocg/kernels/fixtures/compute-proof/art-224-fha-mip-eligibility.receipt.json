@@ -2,11 +2,11 @@
   "type": "ZkVmReceipt",
   "system": "risc0",
   "receiptFormat": "groth16-bn254",
-  "imageId": "sha256:a1a0bc89b5b1febaeda3519f6dbade0fa5ac16beeb143c4e1b01689573567bc6",
-  "seal": "F9EnDRXkPOm14zvQV1E0bkWMmUP9RkyCczZveW9CSjIORjkARL18R6CGALd8Lt+7B+K2dH0T3GDbcOIng1YHLgmnBWLY17q4WYCOjkQSlt/O9fKLEFKyTfypJF9ncb8fE59YhE0N2ntWm4oUVQG6rckroga/pgtS94z79btZ64sXXLuh8k2rTZp30xBUBvx+VR9aeXoLZd+B2ZgFRgUCRyUmEvTtfbzhQttvt4dVAdKQovySXsPTGslMgQtbxISREdycNfRTWE6pktk/wj1MpSP80NDXy44wrwiQa9asCA0W3atkPFf8HXToS4Ik2qKuC9DKKOdOqbGiHcp01C/gjw==",
+  "imageId": "sha256:bc07da19c899768781e91e439961b7c4da40bb103fcedba161f93fb5ccaa6d68",
+  "seal": "K3LFyjLNbIhnO8OyaXIt+gA7z1S1hirWW/awoTPlthQEMKS81PRhGrokzrMvqA0u3fmW33xglmb8YjWBmZFFfxoE6gfe2CzzTmkHvF0CgJ4j5X0qEjdKzRfYfv4d6bsIKf5u2c1IvBLL5XtSmL9xg4TQyby+LwnsjoUQWEKC8I8mraNskg6pq9H+2ApbhnIgIQCSipSW8jPvSAhb46e56SnzzEZAH4T7qhnNTknIt4K9PX5PSLp63gj/bqI18owbJgsyjCUw94i6pGv0hxpr5DYTblFzKnnolLnY0sm4Vt8XG7rdvdw6ueLPHHXSB1MiBNdOcQtpojF/9YNgTK4yJA==",
   "journal": {
     "chaingraph_version": "0.4.0",
-    "kernel_digest": "sha256:0188afefdc40d10dd5d1058b02fdf32126f50994c6cdfc0389f7e1cf93cfe295",
+    "kernel_digest": "sha256:a4dfe562d8c99e31965452447a4d39a76810fd607b0923019abf94c6cfa5d6a3",
     "output": {
       "annual_mip": {
         "annual_amount": 1650,
@@ -27,11 +27,11 @@
       "fico_eligible": true,
       "ltv_eligible": true,
       "max_ltv_pct": 96.5,
-      "note": "FHA MIP rates from ML 2023-05 (reduced rates effective Mar 2023). Verify current Mortgagee Letter schedule for any updates beyond 2025.",
+      "note": "FHA MIP rates from ML 2023-05 (reduced rates effective Mar 2023), as published in HUD Handbook 4000.1 Appendix 1.0 (03/20/2023); the $726,200 base loan threshold is that fixed figure. Not modelled: Streamline and Simple Refinance of FHA mortgages endorsed on or before May 31, 2009, Hawaiian Home Lands (Section 247) and Indian Lands (Section 248).",
       "pii_note": "All inputs processed locally in your browser. No data is transmitted.",
       "regulatory_basis": "12 USC 1709 (National Housing Act §203(b)); HUD Handbook 4000.1; 24 CFR Part 203",
-      "table_source": "HUD Handbook 4000.1 §II.A.8.p-q; HUD Mortgagee Letter 2023-05 (effective 2023-03-20); ML 2024-01",
-      "table_version": "HUD-MIP-ML2023-05-ML2024-01",
+      "table_source": "HUD Handbook 4000.1 §II.A.8.p-q; HUD Handbook 4000.1 Appendix 1.0 (03/20/2023); HUD Mortgagee Letter 2023-05 (effective 2023-03-20)",
+      "table_version": "HUD-MIP-ML2023-05",
       "ufmip": {
         "amount": 5250,
         "note": "Financed into loan amount (or paid at closing)",

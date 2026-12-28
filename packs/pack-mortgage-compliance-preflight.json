@@ -23,19 +23,19 @@
       {
         "node_id": "n3",
         "kernel_id": "art-218-qm-points-and-fees",
-        "kernel_digest": "sha256:bf3100793d1d3480208df28e8a6e20238cb59334219cb7f49cfaf7d75995b726"
+        "kernel_digest": "sha256:4cb5e8352d50a4707464a6bcd87777d372f4837933168d8e6ab901a6d5e34577"
       },
       {
         "node_id": "n4",
         "kernel_id": "art-219-qm-apr-apor-spread",
-        "kernel_digest": "sha256:9a3c7fb7f2a17cb3b8ba3e352f32b1d77d7d51093e23fa65165e7d3d594b106b"
+        "kernel_digest": "sha256:46e7e3eeca13cc6d48fdf71ec29fd29a1009dbbeb9c00246f81c9e7f860db325"
       }
     ],
     "connectors": [],
     "gates": [],
     "actions": []
   },
-  "workflow_manifest_digest": "sha256:5ef0a150c9be54f83e393d57a934184d6f9100aea594b9c5ce43c76936a94e31",
+  "workflow_manifest_digest": "sha256:e541c0266eb81f0ec3eef513fdeb3c22f9c11e59bc2e8278389f7d36d2574b13",
   "declared_inputs": [],
   "steps_meta": [
     {
